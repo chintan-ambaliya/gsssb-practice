@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="gu">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>કેલેન્ડર પ્રેક્ટિસ ટેસ્ટ</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#120d0b);--ink:light-dark(#111111,#f3ece8);--mut:light-dark(#5c5c5c,#b5aaa4);--line:light-dark(#e4e0dd,#3a2f2a);--soft:light-dark(#f6f3f1,#1d1613);--acc:#ff4a1c;--acc-ink:#ffffff;--ok:light-dark(#0f7a3d,#4cd486);--bad:light-dark(#c4210b,#ff7a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.55 'Hind Vadodara',system-ui,sans-serif;overflow-x:clip}
+h1,h2,.big{font-family:'Sofia Sans Condensed','Hind Vadodara',sans-serif;line-height:1.05;margin:0}
+button{font:inherit;color:inherit;cursor:pointer;min-height:44px;border-radius:10px}
+button:focus-visible,input:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.wrap{max-width:860px;margin:0 auto;padding:20px 16px 48px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body><div style="position:sticky;top:0;z-index:50;background:#1f2a44;padding:8px 14px;font:600 15px 'Hind Vadodara',sans-serif;display:flex;gap:16px;flex-wrap:wrap"><a href="../index.html#tests" style="color:#fff;text-decoration:none">← બધા ટેસ્ટ</a><a href="../notes.html#sec-6" style="color:#ffd27a;text-decoration:none">આ વિષયની નોંધ</a></div>
+<style>
+header{background:var(--acc);color:var(--acc-ink)}
+header .wrap{padding-block:18px 20px;display:flex;flex-wrap:wrap;gap:6px 20px;align-items:end;justify-content:space-between}
+header h1{font-size:clamp(32px,6vw,48px);font-weight:800}
+header p{margin:0;font-size:16px;opacity:.95}
+</style>
+<header><div class="wrap"><div><h1>કેલેન્ડર</h1><p>દરેક ટેસ્ટમાં નવા પ્રશ્નો · 4 વિકલ્પ · ટાઇમર · +1 / −0.25 ગુણ</p></div><p id="best"></p></div></header>
+
+<style>
+.card{border:2px solid var(--ink);border-radius:16px;padding:20px;background:var(--bg)}
+.lbl{font-weight:600;margin:18px 0 8px}
+.seg{display:flex;flex-wrap:wrap;gap:8px}
+.seg button,.chip{border:2px solid var(--line);background:var(--soft);padding:6px 16px;font-weight:600}
+.seg button[aria-pressed=true],.chip[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.go{background:var(--acc);color:var(--acc-ink);border:0;padding:10px 28px;font-weight:700;font-size:19px}
+.ghost{background:transparent;border:2px solid var(--ink);padding:8px 18px;font-weight:600}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.note{color:var(--mut);font-size:15px}
+.sw{display:flex;gap:10px;align-items:center;margin-top:14px;font-weight:600}
+.sw input{width:22px;height:22px;accent-color:var(--acc)}
+</style>
+<main class="wrap" id="app"></main>
+
+<style>
+.top{display:flex;flex-wrap:wrap;gap:10px;align-items:center;justify-content:space-between;margin-bottom:12px}
+.clock{font-family:'Sofia Sans Condensed',sans-serif;font-weight:800;font-size:34px;font-variant-numeric:tabular-nums}
+.clock.low{color:var(--bad)}
+.bar{height:8px;background:var(--soft);border-radius:8px;overflow:hidden;margin-bottom:18px}
+.bar i{display:block;height:100%;background:var(--acc)}
+.qn{color:var(--mut);font-weight:600;margin-bottom:6px}
+.q{font-size:20px;line-height:1.7;margin:0 0 18px}
+.q b{font-family:'Sofia Sans Condensed',sans-serif;font-size:28px;letter-spacing:.06em;font-weight:800}
+.opts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+@media(max-width:560px){.opts{grid-template-columns:minmax(0,1fr)}}
+.opt{display:flex;gap:14px;align-items:center;text-align:start;border:2px solid var(--line);background:var(--soft);padding:12px 14px;min-height:64px}
+.opt .k{flex:none;width:34px;height:34px;border-radius:50%;display:grid;place-items:center;border:2px solid var(--ink);font-weight:700}
+.opt .v{font-size:21px;font-weight:600;overflow-wrap:anywhere}
+.opt[aria-pressed=true]{border-color:var(--ink);background:var(--ink);color:var(--bg)}
+.opt[aria-pressed=true] .k{border-color:var(--bg)}
+.opt.ok{border-color:var(--ok);background:color-mix(in srgb,var(--ok) 16%,var(--bg));color:var(--ink)}
+.opt.ok .k{border-color:var(--ok)}
+.opt.bad{border-color:var(--bad);background:color-mix(in srgb,var(--bad) 14%,var(--bg));color:var(--ink)}
+.exp{margin-top:16px;padding:14px 16px;border-left:5px solid var(--acc);background:var(--soft);border-radius:0 10px 10px 0}
+.nav{display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between;margin-top:20px}
+.pal{display:grid;grid-template-columns:repeat(auto-fill,minmax(44px,1fr));gap:6px;margin-top:22px}
+.pal button{border:2px solid var(--line);background:var(--bg);font-weight:600;padding:0}
+.pal .done{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.pal .mk{border-color:var(--acc);box-shadow:inset 0 -5px 0 var(--acc)}
+.pal .cur{outline:3px solid var(--acc);outline-offset:1px}
+.leg{display:flex;flex-wrap:wrap;gap:14px;margin-top:10px;font-size:14px;color:var(--mut)}
+.leg span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:4px;margin-inline-end:6px;vertical-align:-2px;border:2px solid var(--line)}
+.leg .a::before{background:var(--ink);border-color:var(--ink)}.leg .m::before{border-color:var(--acc);box-shadow:inset 0 -4px 0 var(--acc)}
+</style>
+
+<style>
+.score{display:flex;flex-wrap:wrap;gap:8px 28px;align-items:end;margin-bottom:18px}
+.score .big{font-size:clamp(56px,12vw,96px);font-weight:800;color:var(--acc)}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(130px,1fr));gap:10px;margin:8px 0 22px}
+.stats div{background:var(--soft);border-radius:12px;padding:10px 14px}
+.stats b{display:block;font-family:'Sofia Sans Condensed',sans-serif;font-size:30px;font-weight:800;line-height:1.1}
+.types{display:grid;gap:10px;margin:6px 0 24px}
+.trow{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr) 3.5em;gap:10px;align-items:center;font-size:15px}
+.trk{height:14px;background:var(--soft);border-radius:8px;overflow:hidden}
+.trk i{display:block;height:100%;background:var(--ink)}
+.rv{border-top:2px solid var(--line);padding:16px 0}
+.rv .tag{font-weight:700}
+.rv .tag.ok{color:var(--ok)}.rv .tag.bad{color:var(--bad)}.rv .tag.sk{color:var(--mut)}
+.rv .q{font-size:18px;margin:6px 0}
+.rv .q b{font-size:22px}
+.rv .ans{font-size:16px}
+.rv .ans b{font-size:18px}
+</style>
+
+<script>
+{
+const R=n=>Math.floor(Math.random()*n), pick=a=>a[R(a.length)], rng=(a,b)=>a+R(b-a+1);
+const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
+const gcd=(a,b)=>{a=Math.abs(a);b=Math.abs(b);while(b){[a,b]=[b,a%b]}return a}, lcm=(a,b)=>a/gcd(a,b)*b;
+const NM=['અમિત','રવિ','મહેશ','કેતન','નીરવ','પાર્થ','સુરેશ','ધ્રુવ','હાર્દિક','વિવેક'];
+const FM=['રીના','પૂજા','નેહા','હેતલ','કાજલ','ભૂમિ','માનસી','પ્રિયા','શ્રુતિ','કોમલ'];
+const NAMES=[...NM,...FM];
+const names=k=>shuf(NAMES).slice(0,k);
+const rd=(v,d=2)=>{const p=10**d;return Math.round(v*p)/p};
+const fr=(n,d)=>{if(d<0){n=-n;d=-d}const g=gcd(n,d)||1;n/=g;d/=g;return d===1?`${n}`:`${n}/${d}`};
+const nf=v=>String(rd(v));
+// pack: ans + distractors → 4 unique options. fmt: unit string or function.
+function pack(ans,near,far=[],fmt='',opt={}){
+ const f=typeof fmt==='function'?fmt:v=>fmt?`${typeof v==='number'?nf(v):v} ${fmt}`:(typeof v==='number'?nf(v):String(v));
+ const isN=typeof ans==='number', intAns=isN&&Number.isInteger(ans);
+ const ok=v=>{if(v==null)return false;if(typeof v!=='number')return true;if(!isFinite(v))return false;if(!opt.neg&&v<=0&&!(opt.zero&&v===0))return false;if(intAns&&!opt.dec&&!Number.isInteger(v))return false;return true};
+ const A=f(ans),used=new Set([A]),pickL=[];
+ const add=v=>{if(pickL.length>=3||!ok(v))return;const s=f(v);if(used.has(s))return;used.add(s);pickL.push(s)};
+ const n=shuf(near),fa=shuf(far);
+ n.slice(0,2).forEach(add);fa.forEach(add);n.slice(2).forEach(add);n.forEach(add);
+ if(isN){const st=opt.step||Math.max(1,Math.round(Math.abs(ans)*0.1));for(let k=1;pickL.length<3&&k<40;k++)add(ans+(k%2?1:-1)*Math.ceil(k/2)*st)}
+ if(pickL.length<3)return{o:[],a:-1};
+ const o=shuf([A,...pickL]);return{o,a:o.indexOf(A)};
+}
+const Q=(g,q,p,e)=>p&&p.a>=0?{g,q,o:p.o,a:p.a,e}:null;
+// fixed option set (e.g. syllogism / DS), answer index into list
+const fixed=(list,ai)=>({o:list.slice(),a:ai});
+const try_=(f,n=400)=>{for(let i=0;i<n;i++){const r=f();if(r)return r}return null};
+const DAY=['રવિવાર','સોમવાર','મંગળવાર','બુધવાર','ગુરુવાર','શુક્રવાર','શનિવાર'];
+const MON=['જાન્યુઆરી','ફેબ્રુઆરી','માર્ચ','એપ્રિલ','મે','જૂન','જુલાઈ','ઓગસ્ટ','સપ્ટેમ્બર','ઓક્ટોબર','નવેમ્બર','ડિસેમ્બર'];
+const leap=y=>y%4===0&&(y%100!==0||y%400===0);
+const MD=y=>[31,leap(y)?29:28,31,30,31,30,31,31,30,31,30,31];
+const wd=(y,m,d)=>new Date(Date.UTC(y,m,d)).getUTCDay();
+const dstr=(y,m,d)=>`${d} ${MON[m]} ${y}`;
+const m7=x=>((x%7)+7)%7;
+const dayOpts=(a,extra=[])=>[DAY[m7(a+1)],DAY[m7(a-1)],DAY[m7(a+2)],DAY[m7(a-2)],...extra];
+function dayofQ(g){
+ const y=rng(1901,2030),m=R(12),d=rng(1,MD(y)[m]),a=wd(y,m,d);
+ const Y=y-1,c=Math.floor(Y/100)%4,r=Y%100,cOdd=[0,5,3,1][c],yOdd=m7(r+Math.floor(r/4));
+ let md=0;for(let i=0;i<m;i++)md+=MD(y)[i];const mOdd=m7(md+d);const tot=m7(cOdd+yOdd+mOdd);
+ const p=pack(DAY[a],dayOpts(a),[],'');
+ return Q(g,`${dstr(y,m,d)} ના દિવસે કયો વાર હતો / હશે?`,p,
+  `ઓડ દિવસ પદ્ધતિ (0 = રવિવાર): પૂરાં ${Y} વર્ષ = ${Math.floor(Y/100)*100} વર્ષ (${cOdd} ઓડ) + ${r} વર્ષ (${r} + ${Math.floor(r/4)} લીપ = ${yOdd} ઓડ). ${y}ના ${m?`${MON[m-1]} સુધીના ${md} દિવસ + `:''}${d} દિવસ = ${mOdd} ઓડ. કુલ ${cOdd} + ${yOdd} + ${mOdd} → ${tot} = ${DAY[a]}.`);
+}
+function shiftQ(g){
+ return try_(()=>{
+  const y=rng(1990,2030),m1=R(11),d1=rng(1,MD(y)[m1]);const m2=rng(m1+1,11),d2=rng(1,MD(y)[m2]);
+  const a=wd(y,m1,d1),b=wd(y,m2,d2);
+  const diff=(Date.UTC(y,m2,d2)-Date.UTC(y,m1,d1))/864e5;
+  const p=pack(DAY[b],dayOpts(b,[DAY[m7(b+(leap(y)?-1:1))]]),[],'');
+  return Q(g,`${y}ની ${d1} ${MON[m1]}ના રોજ ${DAY[a]} હતો. તો એ જ વર્ષની ${d2} ${MON[m2]}ના રોજ કયો વાર?${leap(y)&&m1<2&&m2>1?' (આ લીપ વર્ષ છે.)':''}`,p,
+   `બે તારીખ વચ્ચે ${diff} દિવસ. ${diff} ÷ 7 = શેષ ${diff%7}. ${DAY[a]} + ${diff%7} = ${DAY[b]}.`);
+ });
+}
+function afterQ(g){
+ const a=R(7),n=pick([rng(20,99),rng(100,400),rng(1000,3000)]),bef=R(4)===0;const b=m7(bef?a-n:a+n);
+ const p=pack(DAY[b],dayOpts(b,[DAY[m7(bef?a+n:a-n)]]),[],'');
+ return Q(g,`આજે ${DAY[a]} છે. ${n} દિવસ ${bef?'પહેલાં':'પછી'} કયો વાર હશે${bef?' (હતો)':''}?`,p,
+  `${n} ÷ 7 = શેષ ${n%7}. ${DAY[a]} ${bef?'−':'+'} ${n%7} = ${DAY[b]}. ઝડપી રીત: 7 ના ગુણિત છોડી દો, ફક્ત શેષ ગણો.`);
+}
+function repeatQ(g){
+ const y=rng(1990,2035);let z=y+1;while(!(wd(z,0,1)===wd(y,0,1)&&leap(z)===leap(y)))z++;
+ const p=pack(z,[y+6,y+11,y+28,y+5,y+7,y+12].filter(v=>v!==z),[],'',{});
+ return Q(g,`${y}નું કેલેન્ડર ફરી કયા વર્ષે બરાબર એવું જ હશે?`,p,
+  `બંને વર્ષનો 1 જાન્યુઆરી એક જ વાર અને બંને ${leap(y)?'લીપ':'સામાન્ય'} વર્ષ હોવાં જોઈએ. ${y} થી દરેક વર્ષના ઓડ દિવસ (સામાન્ય 1, લીપ 2) ઉમેરતાં સરવાળો 7 નો ગુણિત ${z}માં થાય. ઝડપી યાદ: લીપ વર્ષ → +28; લીપ પછીનું વર્ષ → +6; લીપ પહેલાંનું વર્ષ → +11; લીપથી 2 વર્ષ પછીનું → +11.`);
+}
+function oddQ(g){
+ const v=R(3);
+ if(v===0){const c=pick([100,200,300,400,500,600,800]),ans=[0,5,3,1][(c/100)%4];
+  const p=fixed(['0','1','3','5'],['0','1','3','5'].indexOf(String(ans)));
+  return Q(g,`${c} વર્ષમાં કેટલા ઓડ દિવસ હોય?`,p,`100 વર્ષ = 5, 200 = 3, 300 = 1, 400 = 0 ઓડ દિવસ (આ ચક્ર 400 વર્ષે ફરે). ${c} → ${ans}.`)}
+ if(v===1){const a=rng(1900,2000),b=a+rng(20,60);let n=0;for(let y=a;y<=b;y++)if(leap(y))n++;
+  const p=pack(n,[n+1,n-1,Math.floor((b-a)/4),n+2],[],'');
+  return Q(g,`${a} થી ${b} સુધીનાં (બંને વર્ષ સહિત) કેટલાં લીપ વર્ષ છે?`,p,`4 વડે વિભાજ્ય વર્ષ ગણો; સદીનું વર્ષ (1900 જેવું) 400 વડે ભાગે તો જ લીપ. જવાબ: ${n}.`)}
+ const y=rng(1950,2040),a=wd(y,0,1),b=wd(y+1,0,1);
+ const p=pack(DAY[b],dayOpts(b,[DAY[a]]),[],'');
+ return Q(g,`${y}ની 1 જાન્યુઆરીએ ${DAY[a]} હતો. ${y+1}ની 1 જાન્યુઆરીએ કયો વાર હશે?`,p,`${y} ${leap(y)?'લીપ વર્ષ છે, તેથી 2':'સામાન્ય વર્ષ છે, તેથી 1'} ઓડ દિવસ. ${DAY[a]} + ${leap(y)?2:1} = ${DAY[b]}.`);
+}
+const G={dayof:{n:'તારીખ પરથી વાર',f:dayofQ},shift:{n:'એક તારીખથી બીજી તારીખનો વાર',f:shiftQ},after:{n:'n દિવસ પછી / પહેલાં',f:afterQ},
+ repeat:{n:'સરખું કેલેન્ડર કયા વર્ષે',f:repeatQ},odd:{n:'ઓડ દિવસ / લીપ વર્ષ',f:oddQ}};
+
+const ALL=Object.keys(G);
+const valid=q=>q&&Array.isArray(q.o)&&q.o.length===4&&new Set(q.o).size===4&&q.a>=0&&q.a<4;
+function makeTest(set){
+ const out=[],seen=new Set(),cnt={};let bag=[];
+ for(let guard=0;out.length<set.n&&guard<3000;guard++){
+  if(!bag.length)bag=shuf(set.grp);const g=bag.pop();let q;
+  try{q=G[g].f(g)}catch(e){q=null}
+  if(!valid(q)||seen.has(q.q))continue;
+  if(G[g].cap&&set.grp.length>1&&(cnt[g]||0)>=G[g].cap*Math.ceil(set.n/20))continue;
+  seen.add(q.q);cnt[g]=(cnt[g]||0)+1;out.push(q);
+ }
+ return out;
+}
+/* ---------- state ---------- */
+let S={phase:'setup',set:{n:20,sec:45,grp:ALL.slice(),practice:false},qs:[],ans:[],mk:[],spent:[],idx:0,endAt:0,start:0,end:0};
+const $=id=>document.getElementById(id), app=$('app');
+const save=()=>{try{localStorage.setItem('p06-set',JSON.stringify(S.set))}catch(e){}};
+const getBest=()=>{try{return JSON.parse(localStorage.getItem('p06-best')||'null')}catch(e){return null}};
+const showBest=()=>{const b=getBest();$('best').textContent=b?`શ્રેષ્ઠ: ${b.s} / ${b.n} (${b.p}%)`:''};
+const fmt=ms=>{const s=Math.max(0,Math.ceil(ms/1000));return String(Math.floor(s/60)).padStart(2,'0')+':'+String(s%60).padStart(2,'0')};
+
+function startTest(qs){
+ S.qs=qs||makeTest(S.set);S.ans=S.qs.map(()=>-1);S.mk=S.qs.map(()=>false);S.spent=S.qs.map(()=>0);
+ S.idx=0;S.start=Date.now();S.endAt=S.start+S.qs.length*S.set.sec*1000;S.end=0;S.phase='test';last=Date.now();render();
+}
+function finish(){
+ if(S.phase!=='test')return;S.end=Math.min(Date.now(),S.endAt);S.phase='result';
+ const r=tally();const p=Math.round(r.score/S.qs.length*100);const b=getBest();
+ if(!b||r.score/S.qs.length>b.s/b.n){try{localStorage.setItem('p06-best',JSON.stringify({s:r.score,n:S.qs.length,p}))}catch(e){}}
+ showBest();render();window.scrollTo({top:0});
+}
+function tally(){
+ let c=0,w=0,sk=0;const by={};
+ S.qs.forEach((q,i)=>{const t=by[q.g]||(by[q.g]={c:0,n:0});t.n++;if(S.ans[i]<0)sk++;else if(S.ans[i]===q.a){c++;t.c++}else w++});
+ return{c,w,sk,score:+(c-w*0.25).toFixed(2),by};
+}
+
+/* ---------- views ---------- */
+function vSetup(){
+ const s=S.set;
+ return `<div class="card">
+ <h2 style="font-size:34px">નવી ટેસ્ટ</h2>
+ <p class="note">દરેક વખતે નવા, અલગ પ્રશ્નો બને છે. પરીક્ષાની જેમ સાચા જવાબના +1 અને ખોટા જવાબના −0.25 ગુણ.</p>
+ <div class="lbl">પ્રશ્નોની સંખ્યા</div>
+ <div class="seg">${[10,20,30,50].map(n=>`<button data-n="${n}" aria-pressed="${s.n===n}">${n}</button>`).join('')}</div>
+ <div class="lbl">દરેક પ્રશ્ન માટે સમય</div>
+ <div class="seg">${[30,45,60,90].map(n=>`<button data-sec="${n}" aria-pressed="${s.sec===n}">${n} સેકન્ડ</button>`).join('')}</div>
+ <div class="lbl">પ્રશ્નના પ્રકાર</div>
+ <div class="seg">${ALL.map(g=>`<button class="chip" data-g="${g}" aria-pressed="${s.grp.includes(g)}">${G[g].n}</button>`).join('')}</div>
+ <label class="sw"><input type="checkbox" id="practice" ${s.practice?'checked':''}> પ્રેક્ટિસ મોડ: જવાબ આપતાં જ સાચો જવાબ અને સમજૂતી બતાવો</label>
+ <div class="row" style="margin-top:22px"><button class="go" id="start">ટેસ્ટ શરૂ કરો</button>
+ <span class="note">કુલ સમય: ${fmt(s.n*s.sec*1000)} · કીબોર્ડ: 1-4 જવાબ, ← → પ્રશ્ન બદલો</span></div>
+ </div>`;
+}
+function vTest(){
+ const q=S.qs[S.idx],a=S.ans[S.idx],lock=S.set.practice&&a>=0,n=S.qs.length,left=S.endAt-Date.now(),tot=S.endAt-S.start;
+ const done=S.ans.filter(x=>x>=0).length;
+ return `<div class="top"><div class="qn">પ્રશ્ન ${S.idx+1} / ${n} · જવાબ આપ્યા: ${done}</div>
+ <div class="row"><span class="clock${left<60000?' low':''}" id="clock">${fmt(left)}</span><button class="go" id="submit" style="font-size:17px;padding:8px 18px">સબમિટ</button></div></div>
+ <div class="bar"><i id="tbar" style="width:${Math.max(0,left/tot*100)}%"></i></div>
+ <div class="card">
+ <div class="qn">${G[q.g].n}${S.mk[S.idx]?' · નિશાની કરેલ':''}</div>
+ <p class="q">${q.q}</p>
+ <div class="opts">${q.o.map((v,i)=>{let c='';if(lock){if(i===q.a)c=' ok';else if(i===a)c=' bad'}
+  return `<button class="opt${c}" data-o="${i}" aria-pressed="${!lock&&a===i}" ${lock?'disabled':''}><span class="k">${'ABCD'[i]}</span><span class="v">${v}</span></button>`}).join('')}</div>
+ ${lock?`<div class="exp"><b>${a===q.a?'સાચો જવાબ!':'ખોટો. સાચો જવાબ: '+q.o[q.a]}</b><br>${q.e}</div>`:''}
+ <div class="nav"><button class="ghost" id="prev" ${S.idx?'':'disabled'}>← પાછળ</button>
+ <div class="row"><button class="ghost" id="clear" ${a<0||lock?'disabled':''}>જવાબ કાઢો</button><button class="ghost" id="mark">${S.mk[S.idx]?'નિશાની હટાવો':'નિશાની કરો'}</button></div>
+ <button class="go" id="next" style="font-size:17px;padding:8px 22px">${S.idx<n-1?'આગળ →':'પૂરું કરો'}</button></div>
+ </div>
+ <div class="pal">${S.qs.map((_,i)=>`<button data-j="${i}" class="${S.ans[i]>=0?'done':''}${S.mk[i]?' mk':''}${i===S.idx?' cur':''}" aria-label="પ્રશ્ન ${i+1}">${i+1}</button>`).join('')}</div>
+ <div class="leg"><span class="a">જવાબ આપેલ</span><span class="m">નિશાની કરેલ</span><span>બાકી</span></div>`;
+}
+let onlyWrong=false;
+function vResult(){
+ const r=tally(),n=S.qs.length,used=S.end-S.start;
+ const rows=Object.entries(r.by).map(([g,t])=>`<div class="trow"><span>${G[g].n}</span><div class="trk"><i style="width:${t.c/t.n*100}%"></i></div><span>${t.c}/${t.n}</span></div>`).join('');
+ const list=S.qs.map((q,i)=>{const a=S.ans[i],st=a<0?'sk':a===q.a?'ok':'bad';if(onlyWrong&&st==='ok')return'';
+  return `<div class="rv"><span class="tag ${st}">${i+1}. ${st==='ok'?'સાચો':st==='bad'?'ખોટો (−0.25)':'છોડેલો'}</span> <span class="note">· ${G[q.g].n} · ${Math.round(S.spent[i]/1000)} સેકન્ડ</span>
+  <p class="q">${q.q}</p>
+  <div class="ans">તમારો જવાબ: <b>${a<0?'—':q.o[a]}</b> · સાચો જવાબ: <b>${q.o[q.a]}</b></div>
+  <div class="exp">${q.e}</div></div>`}).join('');
+ return `<div class="score"><span class="big">${r.score}</span><span style="font-size:22px;font-weight:600">/ ${n} ગુણ (${Math.round(r.score/n*100)}%)</span></div>
+ <div class="stats"><div><b>${r.c}</b>સાચા</div><div><b>${r.w}</b>ખોટા</div><div><b>${r.sk}</b>છોડેલા</div><div><b>${fmt(used)}</b>વાપરેલો સમય</div><div><b>${Math.round(used/1000/n)}</b>સેકન્ડ / પ્રશ્ન</div></div>
+ <div class="row" style="margin-bottom:24px"><button class="go" id="again">નવી ટેસ્ટ (નવા પ્રશ્નો)</button><button class="ghost" id="retry">એ જ ટેસ્ટ ફરી</button><button class="ghost" id="settings">સેટિંગ બદલો</button></div>
+ <h2 style="font-size:28px;margin-bottom:10px">પ્રકાર પ્રમાણે</h2><div class="types">${rows}</div>
+ <div class="row" style="justify-content:space-between"><h2 style="font-size:28px">સમીક્ષા</h2><label class="sw" style="margin:0"><input type="checkbox" id="onlywrong" ${onlyWrong?'checked':''}> ફક્ત ખોટા અને છોડેલા</label></div>
+ ${list||'<p class="note">બધા જવાબ સાચા છે.</p>'}`;
+}
+function render(){
+ app.innerHTML=S.phase==='setup'?vSetup():S.phase==='test'?vTest():vResult();
+}
+
+/* ---------- events ---------- */
+app.addEventListener('click',e=>{
+ const b=e.target.closest('button');if(!b||b.disabled)return;const d=b.dataset;
+ if(S.phase==='setup'){
+  if(d.n){S.set.n=+d.n}else if(d.sec){S.set.sec=+d.sec}
+  else if(d.g){const g=S.set.grp;const i=g.indexOf(d.g);if(i>=0){if(g.length>1)g.splice(i,1)}else g.push(d.g)}
+  else if(b.id==='start'){S.set.practice=$('practice').checked;save();startTest();return}
+  save();render();return;
+ }
+ if(S.phase==='test'){
+  if(d.o!==undefined){if(S.set.practice&&S.ans[S.idx]>=0)return;S.ans[S.idx]=+d.o;render();return}
+  if(d.j!==undefined){S.idx=+d.j;render();return}
+  if(b.id==='prev'&&S.idx>0){S.idx--;render()}
+  else if(b.id==='next'){if(S.idx<S.qs.length-1){S.idx++;render()}else finish()}
+  else if(b.id==='clear'){S.ans[S.idx]=-1;render()}
+  else if(b.id==='mark'){S.mk[S.idx]=!S.mk[S.idx];render()}
+  else if(b.id==='submit')finish();
+  return;
+ }
+ if(b.id==='again')startTest();
+ else if(b.id==='retry')startTest(S.qs);
+ else if(b.id==='settings'){S.phase='setup';render()}
+});
+app.addEventListener('change',e=>{
+ if(e.target.id==='onlywrong'){onlyWrong=e.target.checked;render()}
+ if(e.target.id==='practice'){S.set.practice=e.target.checked;save()}
+});
+addEventListener('keydown',e=>{
+ if(S.phase!=='test'||e.altKey||e.ctrlKey||e.metaKey)return;
+ const k=e.key.toUpperCase(),i='1234'.indexOf(k)>=0?'1234'.indexOf(k):'ABCD'.indexOf(k);
+ if(i>=0){if(!(S.set.practice&&S.ans[S.idx]>=0)){S.ans[S.idx]=i;render()}}
+ else if(e.key==='ArrowRight'&&S.idx<S.qs.length-1){S.idx++;render()}
+ else if(e.key==='ArrowLeft'&&S.idx>0){S.idx--;render()}
+});
+
+let last=Date.now();
+setInterval(()=>{
+ const now=Date.now();
+ if(S.phase==='test'){
+  S.spent[S.idx]=(S.spent[S.idx]||0)+(now-last);
+  const left=S.endAt-now,c=$('clock'),t=$('tbar');
+  if(c){c.textContent=fmt(left);c.classList.toggle('low',left<60000)}
+  if(t)t.style.width=Math.max(0,left/(S.endAt-S.start)*100)+'%';
+  if(left<=0)finish();
+ }
+ last=now;
+},250);
+
+window.claude?.hot?.snapshot(()=>S);
+const boot=d=>{
+ if(d&&d.phase){S=d}
+ else{try{const s=JSON.parse(localStorage.getItem('p06-set')||'null');if(s&&Array.isArray(s.grp))S.set={...S.set,...s,grp:s.grp.filter(g=>G[g])}}catch(e){}
+  if(!S.set.grp.length)S.set.grp=ALL.slice()}
+ last=Date.now();showBest();render();
+};
+window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
+}
+</script>
+</body>
+</html>
