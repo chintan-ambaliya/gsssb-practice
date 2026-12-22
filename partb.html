@@ -1,0 +1,1777 @@
+<!DOCTYPE html><html lang="gu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ભાગ B: ટેક્નિકલ વિષયો (120 ગુણ)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&display=swap" rel="stylesheet"><style>:root{--ink:#1f2a44;--acc:#c2410c;--bg:#faf7f2;--card:#fff;--line:#e6dfd3;--mut:#6b6457}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#222;font:17px/1.7 'Hind Vadodara',system-ui,sans-serif}
+a{color:var(--acc)}
+nav.top{position:sticky;top:0;z-index:20;background:var(--ink);display:flex;gap:18px;padding:10px 18px;flex-wrap:wrap}
+nav.top a{color:#fff;text-decoration:none;font-weight:600}nav.top .brand{color:#ffd27a;margin-right:auto}
+.hero{max-width:980px;margin:0 auto;padding:40px 20px 10px}.hero h1{font-size:34px;line-height:1.3;color:var(--ink);margin:0 0 10px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:6px 14px;border-radius:8px;font-weight:600}
+.btn.big{padding:12px 22px;font-size:19px}.btn.alt{background:var(--ink)}
+.feat{display:flex;gap:10px;flex-wrap:wrap;list-style:none;padding:0}.feat li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px}
+.tests{max-width:980px;margin:0 auto;padding:10px 20px 40px}.part{grid-column:1/-1;margin:18px 0 0;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:12px}
+.card .num{font-weight:700;color:#fff;background:var(--ink);border-radius:50%;min-width:34px;height:34px;display:grid;place-items:center}
+.card .nm{flex:1;font-weight:600;line-height:1.35}.acts{display:flex;flex-direction:column;align-items:center;gap:2px}.lnk{font-size:14px}
+.layout{display:flex;max-width:1200px;margin:0 auto}
+.toc{position:sticky;top:48px;align-self:flex-start;width:260px;max-height:calc(100vh - 60px);overflow:auto;padding:16px;font-size:14px;line-height:1.4;border-right:1px solid var(--line)}
+.toc a{display:block;color:#333;text-decoration:none;padding:3px 0}.toc a:hover{color:var(--acc)}
+.doc{flex:1;min-width:0;padding:20px 28px 60px;max-width:860px}.doc h1{color:var(--ink);line-height:1.3}
+.doc h2{color:var(--ink);border-top:2px solid var(--line);padding-top:18px;margin-top:40px;scroll-margin-top:56px}
+.doc h3{scroll-margin-top:56px}.doc table{border-collapse:collapse;margin:12px 0;display:block;overflow-x:auto}
+.doc td,.doc th{border:1px solid var(--line);padding:6px 10px;vertical-align:top}.doc th{background:#f1ebe0}
+details.ans{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 14px;margin:10px 0}
+details.ans summary{cursor:pointer;font-weight:600;color:var(--ink)}
+a.testbtn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:8px 18px;border-radius:8px;font-weight:600}
+a.testbtn::before{content:"▶ "}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:24px}
+@media(max-width:800px){.toc{display:none}.doc{padding:14px}.hero h1{font-size:26px}}
+</style></head><body><nav class="top"><a class="brand" href="index.html">GSSSB પ્રેક્ટિસ</a><a href="notes.html">રીઝનિંગ-ગણિત</a><a href="parta.html">બંધારણ-કોમ્પ્રિ.</a><a href="partb.html">ભાગ B ટેક્નિકલ</a><a href="index.html#tests">ટેસ્ટ</a></nav><div class="layout"><aside class="toc"><b>વિષયસૂચિ</b><a href="#આ-ડકયમનટ-વશ">આ ડૉક્યુમેન્ટ વિશે</a><a href="#b-1">1. Programming and Data
+Structures</a><a href="#પરગરમગ-ખયલ">1.1 પ્રોગ્રામિંગ ખ્યાલ</a><a href="#data-structures">1.2 Data structures</a><a href="#searching-sorting-complexity">1.3 Searching, sorting,
+complexity</a><a href="#શરટ-ટરક">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-2">2. Software Engineering</a><a href="#sdlc-અન-process-models">2.1 SDLC અને process models</a><a href="#requirements-design-project-management">2.2 Requirements,
+design, project management</a><a href="#testing-quality-maintenance">2.3 Testing, quality,
+maintenance</a><a href="#version-control-devops-secure-sdlc">2.4 Version control, DevOps,
+Secure SDLC</a><a href="#શરટ-ટરક-1">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-1">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-1">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-3">3. Application Development</a><a href="#web-technologies">3.1 Web technologies</a><a href="#apis">3.2 APIs</a><a href="#cloud-અન-modern-apps">3.3 Cloud અને modern apps</a><a href="#શરટ-ટરક-2">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-2">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-2">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-4">4. Databases</a><a href="#મળભત-ખયલ">4.1 મૂળભૂત ખ્યાલ</a><a href="#normalization">4.2 Normalization</a><a href="#sql">4.3 SQL</a><a href="#transactions-acid-cap-administration">4.4 Transactions, ACID,
+CAP, administration</a><a href="#શરટ-ટરક-3">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-3">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-3">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-5">5. Hardware and Software
+Licenses</a><a href="#software-licensing">5.1 Software licensing</a><a href="#hardware-warranty-amc-lifecycle-biosuefi">5.2 Hardware:
+warranty, AMC, lifecycle, BIOS/UEFI</a><a href="#શરટ-ટરક-4">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-4">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-4">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-6">6. Computer Networks</a><a href="#પરકર-topology-devices">6.1 પ્રકાર, topology, devices</a><a href="#transmission">6.2 Transmission</a><a href="#osi-અન-tcpip">6.3 OSI અને TCP/IP</a><a href="#ip-addressing">6.4 IP addressing</a><a href="#internet-services-emerging">6.5 Internet, services,
+emerging</a><a href="#શરટ-ટરક-5">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-5">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-5">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-7">7. Data Analytics</a><a href="#data-અન-analytics-પરકર">7.1 Data અને analytics પ્રકાર</a><a href="#warehouse-olap-bi">7.2 Warehouse, OLAP, BI</a><a href="#big-data">7.3 Big Data</a><a href="#શરટ-ટરક-6">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-6">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-6">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-8">8. Data Centre and Cloud</a><a href="#storage">8.1 Storage</a><a href="#high-availability-અન-disaster-recovery">8.2 High availability અને
+disaster recovery</a><a href="#virtualization">8.3 Virtualization</a><a href="#cloud-computing">8.4 Cloud computing</a><a href="#શરટ-ટરક-7">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-7">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-7">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-9">9. Cyber Security and
+Network Security</a><a href="#મળભત-ખયલ-1">9.1 મૂળભૂત ખ્યાલ</a><a href="#હમલ">9.2 હુમલા</a><a href="#સરકષ-ઉપય">9.3 સુરક્ષા ઉપાયો</a><a href="#ભરતન-સસથઓ-અન-કયદ">9.4 ભારતની સંસ્થાઓ અને કાયદા</a><a href="#શરટ-ટરક-8">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-8">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-8">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-10">10. e-Governance</a><a href="#મળભત">10.1 મૂળભૂત</a><a href="#platforms-અન-interoperability">10.2 Platforms અને
+interoperability</a><a href="#smart-governance-અન-dpi">10.3 Smart governance અને DPI</a><a href="#શરટ-ટરક-9">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-9">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-9">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-11">11. ગુજરાત અને કેન્દ્ર સરકારની IT/ITeS
+પહેલ</a><a href="#રષટરય-e-governance-તતર">11.1 રાષ્ટ્રીય e-Governance તંત્ર</a><a href="#ગજરતન-પહલ">11.2 ગુજરાતની પહેલ</a><a href="#નતઓ-અન-સસથઓ">11.3 નીતિઓ અને સંસ્થાઓ</a><a href="#શરટ-ટરક-10">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-10">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-10">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-12">12. Emerging Technologies</a><a href="#ai-ml-generative-ai">12.1 AI, ML, Generative AI</a><a href="#blockchain-iot-hpc-quantum-spatial">12.2 Blockchain, IoT, HPC,
+Quantum, Spatial</a><a href="#શરટ-ટરક-11">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-11">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-વભગ-12-અન-13">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ (વિભાગ 12 અને
+13)</a><a href="#b-13">13. ICT ના તાજેતરના પ્રવાહો</a><a href="#શરટ-ટરક-12">⚡ શોર્ટ ટ્રિક</a></aside><main class="doc"><h1>ભાગ B: ટેક્નિકલ વિષયો (120 ગુણ)</h1>
+<p>Dec 22, 2026 · @Chintan Ambaliya</p>
+<h2 id="આ-ડકયમનટ-વશ">આ ડૉક્યુમેન્ટ વિશે</h2>
+<p>ભાગ B માં 120 પ્રશ્નો, 120 ગુણ છે, અને તેમાં પણ અલગથી 40% (48 ગુણ) જરૂરી છે. 13
+વિષયોમાંથી પ્રશ્નો આવે છે. સમજૂતી ગુજરાતીમાં છે અને ટેક્નિકલ શબ્દો અંગ્રેજીમાં રાખ્યા છે,
+કારણ કે પેપરમાં પણ એ જ રીતે આવે છે.</p>
+<table>
+<colgroup>
+<col style="width: 23%" />
+<col style="width: 46%" />
+<col style="width: 30%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>જૂથ</th>
+<th>વિષયો</th>
+<th>તૈયારી</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>કોર કમ્પ્યુટર સાયન્સ</td>
+<td>1 પ્રોગ્રામિંગ-DS, 2 સોફ્ટવેર એન્જિનિયરિંગ, 4 ડેટાબેઝ, 6 નેટવર્ક</td>
+<td>સૌથી વધુ પ્રશ્નો; વ્યાખ્યા + ઉદાહરણ યાદ રાખો</td>
+</tr>
+<tr class="even">
+<td>એપ્લિકેશન અને ઇન્ફ્રા</td>
+<td>3 એપ ડેવલપમેન્ટ, 7 ડેટા એનાલિટિક્સ, 8 ડેટા સેન્ટર-ક્લાઉડ, 5
+લાઇસન્સ-હાર્ડવેર</td>
+<td>તુલના કોષ્ટકો (IaaS/PaaS/SaaS, OLTP/OLAP)</td>
+</tr>
+<tr class="odd">
+<td>સુરક્ષા અને સરકાર</td>
+<td>9 સાયબર સિક્યુરિટી, 10 ઈ-ગવર્નન્સ, 11 ગુજરાત અને ભારતની IT પહેલ</td>
+<td>સંક્ષિપ્ત રૂપ (acronyms) અને સંસ્થાઓ</td>
+</tr>
+<tr class="even">
+<td>નવું</td>
+<td>12 ઇમર્જિંગ ટેક, 13 તાજેતરના પ્રવાહો</td>
+<td>ખ્યાલ સ્તરે; તાજા સમાચાર પણ વાંચો</td>
+</tr>
+</tbody>
+</table>
+<p>દરેક વિષયમાં: મુખ્ય ખ્યાલ, ⚡ શોર્ટ ટ્રિક અને પ્રેક્ટિસ પ્રશ્નો (જવાબ ક્લિક કરવાથી
+ખૂલે).</p>
+<h1 id="b-1">1. Programming and Data
+Structures</h1>
+<h2 id="પરગરમગ-ખયલ">1.1 પ્રોગ્રામિંગ ખ્યાલ</h2>
+<ul>
+<li><p><strong>Control structures:</strong> sequence, selection (if,
+switch), iteration (for, while, do-while). do-while ઓછામાં ઓછું એક વાર
+ચાલે.</p></li>
+<li><p><strong>Functions:</strong> call by value (નકલ જાય) vs call by
+reference (સરનામું જાય). <strong>Recursion</strong> માં base case જરૂરી, નહીં
+તો stack overflow.</p></li>
+<li><p><strong>Arrays and strings:</strong> array index 0 થી; સતત
+memory; કોઈ પણ element સુધી O(1) access.</p></li>
+<li><p><strong>OOP ના 4 સ્તંભ:</strong> Encapsulation (data + methods એક
+class માં, private), Abstraction (જરૂરી જ બતાવવું), Inheritance (is-a, code
+reuse), Polymorphism (overloading = compile time, overriding = run
+time). ટ્રિક: <strong>A PIE</strong>.</p></li>
+<li><p><strong>Exception handling:</strong> try, catch, finally (હંમેશાં
+ચાલે), throw. Checked vs unchecked exceptions (Java).</p></li>
+<li><p><strong>Best practices:</strong> અર્થપૂર્ણ નામ, નાનાં functions,
+comments, DRY (Don’t Repeat Yourself), KISS, code review.</p></li>
+</ul>
+<h2 id="data-structures">1.2 Data structures</h2>
+<table>
+<colgroup>
+<col style="width: 21%" />
+<col style="width: 78%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Structure</th>
+<th>નિયમ / ઉપયોગ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stack</td>
+<td><strong>LIFO</strong>; push, pop; function calls, undo, expression
+evaluation</td>
+</tr>
+<tr class="even">
+<td>Queue</td>
+<td><strong>FIFO</strong>; enqueue, dequeue; printer, CPU scheduling;
+circular queue, deque, priority queue</td>
+</tr>
+<tr class="odd">
+<td>Linked list</td>
+<td>node = data + pointer; insert/delete O(1) (સ્થાન ખબર હોય તો), search
+O(n)</td>
+</tr>
+<tr class="even">
+<td>Tree</td>
+<td>root, leaf; n nodes માં n − 1 edges; binary tree માં દરેક node ને મહત્તમ
+2 child</td>
+</tr>
+<tr class="odd">
+<td>BST</td>
+<td>ડાબું &lt; root &lt; જમણું; <strong>inorder traversal = sorted
+order</strong>; search O(log n) સરેરાશ, O(n) worst</td>
+</tr>
+<tr class="even">
+<td>Heap</td>
+<td>complete binary tree; max-heap માં parent ≥ child; priority queue,
+heap sort</td>
+</tr>
+<tr class="odd">
+<td>Graph</td>
+<td>vertices + edges; BFS (queue વાપરે), DFS (stack/recursion વાપરે)</td>
+</tr>
+<tr class="even">
+<td>Hash table</td>
+<td>key → hash function → index; સરેરાશ O(1) search; collision: chaining,
+open addressing</td>
+</tr>
+</tbody>
+</table>
+<h2 id="searching-sorting-complexity">1.3 Searching, sorting,
+complexity</h2>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 13%" />
+<col style="width: 38%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Algorithm</th>
+<th>Best</th>
+<th>Average</th>
+<th>Worst</th>
+<th>નોંધ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Linear search</td>
+<td>O(1)</td>
+<td>O(n)</td>
+<td>O(n)</td>
+<td>unsorted ચાલે</td>
+</tr>
+<tr class="even">
+<td>Binary search</td>
+<td>O(1)</td>
+<td>O(log n)</td>
+<td>O(log n)</td>
+<td><strong>sorted array જરૂરી</strong></td>
+</tr>
+<tr class="odd">
+<td>Bubble / Insertion</td>
+<td>O(n)</td>
+<td>O(n²)</td>
+<td>O(n²)</td>
+<td>insertion: લગભગ sorted માં સારું</td>
+</tr>
+<tr class="even">
+<td>Selection</td>
+<td>O(n²)</td>
+<td>O(n²)</td>
+<td>O(n²)</td>
+<td>swaps ઓછા</td>
+</tr>
+<tr class="odd">
+<td>Merge sort</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>stable, extra memory O(n)</td>
+</tr>
+<tr class="even">
+<td>Quick sort</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(n²)</td>
+<td>in-place, વ્યવહારમાં ઝડપી</td>
+</tr>
+<tr class="odd">
+<td>Heap sort</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>in-place, not stable</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>ક્રમ (ઝડપી → ધીમું): O(1) &lt; O(log n) &lt; O(n) &lt; O(n log n)
+&lt; O(n²) &lt; O(2ⁿ) &lt; O(n!).</p></li>
+<li><p><strong>Dynamic programming:</strong> overlapping subproblems +
+optimal substructure; જવાબ યાદ રાખો (memoization / tabulation). ઉદાહરણ:
+Fibonacci, knapsack.</p></li>
+<li><p><strong>Design patterns:</strong> <strong>Singleton</strong> =
+class નો એક જ object (logger, config). <strong>Factory</strong> = object
+બનાવવાનું કામ એક method/class ને સોંપવું.</p></li>
+</ul>
+<h2 id="શરટ-ટરક">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>“Stack = થાળીઓનો ઢગલો (છેલ્લી મૂકી તે પહેલી ઉપાડો)”, “Queue = ટિકિટની
+લાઇન”.</p></li>
+<li><p>Binary search માં <strong>n = 1000 હોય તો વધુમાં વધુ ⌈log₂(1000 + 1)⌉
+= 10</strong> સરખામણી.</p></li>
+<li><p>Height h ના full binary tree માં nodes = 2^(h+1) − 1 (h = 0 થી
+ગણતાં).</p></li>
+<li><p>BFS → shortest path (unweighted), level order. DFS → topological
+sort, cycle detection.</p></li>
+</ul>
+<h2 id="પરકટસ">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>Function calls સંભાળવા કયું data structure વપરાય છે?</p></li>
+<li><p>1 થી 1000 ના sorted array માં binary search વધુમાં વધુ કેટલી સરખામણી
+કરે?</p></li>
+<li><p>BST નું inorder traversal શું આપે?</p></li>
+<li><p>Quick sort ની worst case complexity કેટલી?</p></li>
+<li><p>એક જ object બને તેવો design pattern કયો?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: પ્રોગ્રામિંગ અને DS</summary>
+<ol type="1">
+<li><p>Stack (call stack).</p></li>
+<li><p>10 (2¹⁰ = 1024 ≥ 1000).</p></li>
+<li><p>Sorted (ચડતો) ક્રમ.</p></li>
+<li><p>O(n²).</p></li>
+<li><p>Singleton.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b01.html">Programming
+and Data Structures પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-2">2. Software Engineering</h1>
+<h2 id="sdlc-અન-process-models">2.1 SDLC અને process models</h2>
+<ul>
+<li><p><strong>SDLC તબક્કા:</strong> Requirement → Analysis → Design →
+Coding → Testing → Deployment → Maintenance.</p></li>
+<li><p><strong>Waterfall:</strong> ક્રમિક, requirements સ્થિર હોય ત્યારે.
+<strong>V-model:</strong> દરેક તબક્કાની સામે testing. <strong>Spiral
+(Boehm):</strong> risk analysis પર ભાર, મોટા જોખમી project.
+<strong>Prototype:</strong> requirements અસ્પષ્ટ હોય ત્યારે.
+<strong>Incremental / Iterative</strong>, <strong>RAD</strong>.</p></li>
+<li><p><strong>Agile:</strong> નાના iterations, customer સાથે સતત સંપર્ક,
+બદલાવ સ્વીકાર્ય. Agile Manifesto (2001): individuals, working software,
+customer collaboration, responding to change.</p></li>
+<li><p><strong>Scrum:</strong> Roles: Product Owner, Scrum Master,
+Development Team. Artifacts: Product Backlog, Sprint Backlog, Increment.
+Events: Sprint (1-4 અઠવાડિયા), Sprint Planning, Daily Scrum (15 મિનિટ),
+Sprint Review, Retrospective.</p></li>
+</ul>
+<h2 id="requirements-design-project-management">2.2 Requirements,
+design, project management</h2>
+<ul>
+<li><p><strong>Functional</strong> (system શું કરે) vs
+<strong>Non-functional</strong> (કેટલું ઝડપી, સુરક્ષિત, ઉપલબ્ધ).
+<strong>SRS</strong> = Software Requirements Specification (IEEE 830).
+Techniques: interviews, questionnaire, use cases, prototyping,
+brainstorming.</p></li>
+<li><p><strong>Design:</strong> high cohesion, low coupling સારું.
+Architecture: layered (3-tier), client-server, MVC,
+microservices.</p></li>
+<li><p><strong>UML:</strong> Use case (actors + system શું કરે), Class
+(classes, attributes, relationships), Sequence (સમય પ્રમાણે messages).
+Structural vs Behavioral diagrams.</p></li>
+<li><p><strong>Project management:</strong> estimation (COCOMO, function
+points), scheduling (Gantt chart, <strong>PERT, CPM</strong>: critical
+path = સૌથી લાંબો રસ્તો = ઓછામાં ઓછો project સમય), risk
+management.</p></li>
+</ul>
+<h2 id="testing-quality-maintenance">2.3 Testing, quality,
+maintenance</h2>
+<ul>
+<li><p><strong>Levels:</strong> Unit → Integration → System → Acceptance
+(UAT). <strong>Alpha</strong> (developer સ્થળે), <strong>Beta</strong>
+(વાસ્તવિક users).</p></li>
+<li><p><strong>Black box</strong> (અંદરનો code જોયા વગર: equivalence
+partitioning, boundary value) vs <strong>White box</strong> (code
+coverage, path testing). <strong>Regression testing:</strong> ફેરફાર પછી
+જૂનું ચાલે છે તે ચકાસવું.</p></li>
+<li><p><strong>Verification</strong> = "શું product બરાબર બનાવીએ છીએ?" ;
+<strong>Validation</strong> = "શું બરાબર product બનાવીએ છીએ?"</p></li>
+<li><p><strong>QA</strong> (process સુધારે, અટકાવે) vs <strong>QC</strong>
+(product ચકાસે, શોધે). ISO 9001, CMMI (5 levels).</p></li>
+<li><p><strong>Maintenance પ્રકાર:</strong> Corrective (bug fix),
+Adaptive (નવા environment માટે), Perfective (નવા features/performance),
+Preventive.</p></li>
+</ul>
+<h2 id="version-control-devops-secure-sdlc">2.4 Version control, DevOps,
+Secure SDLC</h2>
+<ul>
+<li><p><strong>Git:</strong> distributed version control. clone, add
+(staging), commit, push, pull (= fetch + merge), branch, merge, rebase.
+<strong>Pull Request</strong> GitHub પર code review માટે.
+<strong>.gitignore</strong> ફાઇલો track ન કરવા.</p></li>
+<li><p><strong>Configuration management:</strong> baselines, change
+control.</p></li>
+<li><p><strong>DevOps:</strong> development + operations એક સાથે.
+<strong>CI</strong> (દર commit પર build + test), <strong>CD</strong>
+(continuous delivery / deployment). Tools: Jenkins, GitHub Actions,
+Docker, Kubernetes.</p></li>
+<li><p><strong>SSDLC:</strong> દરેક તબક્કે security: threat modelling
+(STRIDE), secure coding, SAST (code scan), DAST (ચાલતી app scan),
+penetration testing. “Shift left” = security વહેલું.</p></li>
+</ul>
+<h2 id="શરટ-ટરક-1">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>Spiral = <strong>Risk</strong>; Prototype = <strong>અસ્પષ્ટ
+requirement</strong>; Waterfall = <strong>સ્થિર
+requirement</strong>.</p></li>
+<li><p>Git ક્રમ: <strong>working directory → add → staging → commit →
+local repo → push → remote</strong>.</p></li>
+<li><p>Coupling <strong>ઓછું</strong>, cohesion <strong>વધુ</strong> = સારું
+design (“LC-HC”).</p></li>
+</ul>
+<h2 id="પરકટસ-1">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>Risk analysis પર સૌથી વધુ ભાર કયું model આપે છે?</p></li>
+<li><p>Daily Scrum સામાન્ય રીતે કેટલી મિનિટનું હોય?</p></li>
+<li><p>ફેરફાર પછી જૂનું ફંક્શન બગડ્યું નથી તે કયું testing ચકાસે?</p></li>
+<li><p>git pull કઈ બે ક્રિયાનું સંયોજન છે?</p></li>
+<li><p>Critical path શું દર્શાવે છે?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: સોફ્ટવેર એન્જિનિયરિંગ</summary>
+<ol type="1">
+<li><p>Spiral model.</p></li>
+<li><p>15 મિનિટ.</p></li>
+<li><p>Regression testing.</p></li>
+<li><p>git fetch + git merge.</p></li>
+<li><p>Project પૂરો કરવા લાગતો ઓછામાં ઓછો સમય (સૌથી લાંબો આધારિત
+રસ્તો).</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-1">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b02.html">Software
+Engineering પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-3">3. Application Development</h1>
+<h2 id="web-technologies">3.1 Web technologies</h2>
+<ul>
+<li><p><strong>Front-end:</strong> HTML (માળખું), CSS (દેખાવ), JavaScript
+(વર્તન). Frameworks: React, Angular, Vue. Responsive design: media
+queries, mobile-first.</p></li>
+<li><p><strong>Back-end:</strong> server, application logic, database.
+ભાષાઓ: Node.js, Python (Django, Flask), Java (Spring), PHP,
+.NET.</p></li>
+<li><p><strong>HTTP methods:</strong> GET (વાંચો), POST (બનાવો), PUT (આખું
+બદલો), PATCH (અંશ બદલો), DELETE. <strong>Status codes:</strong> 2xx સફળ
+(200 OK, 201 Created), 3xx redirect (301), 4xx client ભૂલ (400, 401
+Unauthorized, 403 Forbidden, 404 Not Found), 5xx server ભૂલ (500,
+503).</p></li>
+<li><p><strong>UI/UX:</strong> UI = દેખાવ અને નિયંત્રણો; UX = સમગ્ર અનુભવ.
+Usability, accessibility (WCAG), consistency, wireframe → mockup →
+prototype.</p></li>
+</ul>
+<h2 id="apis">3.2 APIs</h2>
+<table>
+<colgroup>
+<col style="width: 52%" />
+<col style="width: 47%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>REST</th>
+<th>GraphQL</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ઘણા endpoints (/users, /orders)</td>
+<td>એક endpoint (/graphql)</td>
+</tr>
+<tr class="even">
+<td>server નક્કી કરે કેટલો data</td>
+<td>client માંગે તેટલો જ data</td>
+</tr>
+<tr class="odd">
+<td>over-fetching / under-fetching શક્ય</td>
+<td>ઓછું</td>
+</tr>
+<tr class="even">
+<td>HTTP caching સરળ</td>
+<td>caching થોડું મુશ્કેલ</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>REST: stateless, resources, JSON સામાન્ય. <strong>API
+Gateway:</strong> authentication, rate limiting, routing એક
+જગ્યાએ.</p></li>
+<li><p><strong>JWT:</strong> header.payload.signature (Base64URL),
+stateless token; payload encrypted નથી, ફક્ત signed. <strong>OAuth
+2.0:</strong> authorization (બીજી app ને મર્યાદિત પરવાનગી, દા.ત. “Google
+થી login”); <strong>OpenID Connect</strong> = OAuth ઉપર
+authentication.</p></li>
+</ul>
+<h2 id="cloud-અન-modern-apps">3.3 Cloud અને modern apps</h2>
+<ul>
+<li><p><strong>Microservices:</strong> નાની, સ્વતંત્ર deploy થતી services;
+monolith ની વિરુદ્ધ. ફાયદો: અલગ scaling; પડકાર: networking,
+monitoring.</p></li>
+<li><p><strong>Docker:</strong> container = app + dependencies, OS
+kernel share કરે (VM કરતાં હળવું). Image → container.
+<strong>Kubernetes</strong> = containers નું orchestration.</p></li>
+<li><p><strong>Serverless (FaaS):</strong> server ની ચિંતા નહીં, event પર
+function ચાલે, ઉપયોગ પ્રમાણે ચાર્જ (AWS Lambda, Azure Functions).</p></li>
+<li><p><strong>Mobile:</strong> Native (Kotlin/Swift) vs cross-platform:
+<strong>Flutter</strong> (Google, ભાષા Dart) અને <strong>React
+Native</strong> (Meta, JavaScript).</p></li>
+<li><p><strong>PWA:</strong> web app જે install થઈ શકે, offline ચાલે. જરૂરી:
+<strong>HTTPS, Service Worker, Web App Manifest</strong>.</p></li>
+</ul>
+<h2 id="શરટ-ટરક-2">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>Status code: “<strong>2 ખુશ, 3 બીજે જાઓ, 4 તમારી ભૂલ, 5 અમારી
+ભૂલ</strong>”.</p></li>
+<li><p>401 = ઓળખ નથી (login કરો); 403 = ઓળખ છે પણ પરવાનગી નથી.</p></li>
+<li><p>Flutter → <strong>Dart</strong>; React Native →
+<strong>JavaScript</strong>.</p></li>
+</ul>
+<h2 id="પરકટસ-2">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>Resource ન મળે ત્યારે કયો HTTP status code?</p></li>
+<li><p>Client ને જોઈએ તેટલો જ data કઈ API શૈલી આપે?</p></li>
+<li><p>PWA ને offline ચલાવતો ઘટક કયો?</p></li>
+<li><p>Flutter કઈ ભાષા વાપરે છે?</p></li>
+<li><p>JWT ના ત્રણ ભાગ કયા?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: એપ્લિકેશન ડેવલપમેન્ટ</summary>
+<ol type="1">
+<li><p>404 Not Found.</p></li>
+<li><p>GraphQL.</p></li>
+<li><p>Service Worker.</p></li>
+<li><p>Dart.</p></li>
+<li><p>Header, Payload, Signature.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-2">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b03.html">Application
+Development પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-4">4. Databases</h1>
+<h2 id="મળભત-ખયલ">4.1 મૂળભૂત ખ્યાલ</h2>
+<ul>
+<li><p><strong>DBMS</strong> = data સંગ્રહ અને સંચાલનનું software.
+<strong>RDBMS</strong> = tables (relations), rows (tuples), columns
+(attributes); Codd ના નિયમો. ઉદા. MySQL, PostgreSQL, Oracle, SQL
+Server.</p></li>
+<li><p><strong>NoSQL પ્રકાર:</strong> Document (MongoDB), Key-value
+(Redis), Column-family (Cassandra), Graph (Neo4j). SQL = fixed schema,
+ACID, vertical scaling; NoSQL = flexible schema, horizontal scaling,
+ઘણીવાર BASE.</p></li>
+<li><p><strong>Keys:</strong> Super key ⊇ Candidate key (ન્યૂનતમ) →
+Primary key (એક, NULL નહીં, unique) ; બાકીના = Alternate key.
+<strong>Foreign key</strong> બીજા table ના primary key ને refer કરે
+(referential integrity). Composite key = એકથી વધુ columns.</p></li>
+<li><p><strong>Constraints:</strong> NOT NULL, UNIQUE, PRIMARY KEY,
+FOREIGN KEY, CHECK, DEFAULT.</p></li>
+<li><p><strong>Relationships:</strong> 1:1, 1:N, M:N (M:N માટે junction
+table). ER diagram: entity = લંબચોરસ, attribute = અંડાકાર, relationship =
+હીરો (diamond).</p></li>
+</ul>
+<h2 id="normalization">4.2 Normalization</h2>
+<table>
+<colgroup>
+<col style="width: 14%" />
+<col style="width: 85%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Form</th>
+<th>શરત</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1NF</td>
+<td>દરેક cell માં atomic (એક) કિંમત, repeating groups નહીં</td>
+</tr>
+<tr class="even">
+<td>2NF</td>
+<td>1NF + partial dependency નહીં (આખી key પર આધાર)</td>
+</tr>
+<tr class="odd">
+<td>3NF</td>
+<td>2NF + transitive dependency નહીં (non-key → non-key નહીં)</td>
+</tr>
+<tr class="even">
+<td>BCNF</td>
+<td>દરેક determinant candidate key હોય</td>
+</tr>
+</tbody>
+</table>
+<p>હેતુ: redundancy અને insert/update/delete anomalies ઘટાડવા.
+Denormalization = read ઝડપી કરવા જાણીજોઈને redundancy.</p>
+<h2 id="sql">4.3 SQL</h2>
+<table>
+<colgroup>
+<col style="width: 24%" />
+<col style="width: 75%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>પ્રકાર</th>
+<th>Commands</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DDL</td>
+<td>CREATE, ALTER, DROP, TRUNCATE, RENAME</td>
+</tr>
+<tr class="even">
+<td>DML</td>
+<td>SELECT, INSERT, UPDATE, DELETE</td>
+</tr>
+<tr class="odd">
+<td>DCL</td>
+<td>GRANT, REVOKE</td>
+</tr>
+<tr class="even">
+<td>TCL</td>
+<td>COMMIT, ROLLBACK, SAVEPOINT</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>DELETE</strong> (DML, WHERE સાથે, rollback શક્ય) vs
+<strong>TRUNCATE</strong> (DDL, બધી rows, ઝડપી) vs <strong>DROP</strong>
+(આખું table).</p></li>
+<li><p><strong>WHERE</strong> rows ને group પહેલાં ફિલ્ટર કરે;
+<strong>HAVING</strong> group પછી (aggregate સાથે). ક્રમ: SELECT … FROM …
+WHERE … GROUP BY … HAVING … ORDER BY.</p></li>
+<li><p><strong>Joins:</strong> INNER (બંનેમાં મેળ), LEFT (ડાબી બધી), RIGHT,
+FULL OUTER, CROSS (કાર્ટેશિયન m × n), SELF.</p></li>
+<li><p>Aggregate: COUNT, SUM, AVG, MIN, MAX. <strong>View</strong> =
+saved query (virtual table). <strong>Index</strong> = search ઝડપી,
+insert/update થોડું ધીમું (B-tree સામાન્ય).</p></li>
+<li><p><strong>Stored procedure</strong> (CALL, ઘણાં statements),
+<strong>Function</strong> (કિંમત પાછી આપે), <strong>Trigger</strong>
+(INSERT/UPDATE/DELETE થતાં આપમેળે ચાલે), <strong>Cursor</strong> (row-by-row
+પ્રક્રિયા).</p></li>
+</ul>
+<h2 id="transactions-acid-cap-administration">4.4 Transactions, ACID,
+CAP, administration</h2>
+<ul>
+<li><p><strong>ACID:</strong> Atomicity (બધું કે કંઈ નહીં), Consistency
+(નિયમો જળવાય), Isolation (સાથે ચાલતી transactions એકબીજાને ન નડે),
+Durability (commit પછી કાયમી).</p></li>
+<li><p><strong>CAP theorem:</strong> distributed system માં Consistency,
+Availability, Partition tolerance માંથી એક સાથે ફક્ત 2 મળે.</p></li>
+<li><p>Backup: full, incremental (છેલ્લા backup પછીનું), differential (છેલ્લા
+full પછીનું). Security: least privilege, roles, encryption, audit. Query
+optimization: indexes, EXPLAIN plan, SELECT * ટાળો.</p></li>
+</ul>
+<h2 id="શરટ-ટરક-3">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>“<strong>DDL = માળખું, DML = માહિતી, DCL = પરવાનગી, TCL =
+વ્યવહાર</strong>”.</p></li>
+<li><p>Normal forms: “<strong>The key (1NF), the whole key (2NF), and
+nothing but the key (3NF)</strong>”.</p></li>
+<li><p>CROSS JOIN માં rows = m × n; 5 અને 4 rows → 20.</p></li>
+</ul>
+<h2 id="પરકટસ-3">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>GRANT અને REVOKE કયા પ્રકારના commands છે?</p></li>
+<li><p>Aggregate પર શરત મૂકવા WHERE કે HAVING?</p></li>
+<li><p>Transitive dependency દૂર કરવાથી કયું normal form મળે?</p></li>
+<li><p>"બધું કે કંઈ નહીં" કયો ACID ગુણધર્મ છે?</p></li>
+<li><p>Table A માં 6 અને B માં 3 rows છે. CROSS JOIN માં કેટલી rows?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: ડેટાબેઝ</summary>
+<ol type="1">
+<li><p>DCL.</p></li>
+<li><p>HAVING.</p></li>
+<li><p>3NF.</p></li>
+<li><p>Atomicity.</p></li>
+<li><p>18.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-3">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b04.html">Databases
+પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-5">5. Hardware and Software
+Licenses</h1>
+<h2 id="software-licensing">5.1 Software licensing</h2>
+<ul>
+<li><p><strong>Proprietary:</strong> source code બંધ, ઉપયોગ માટે license
+(Windows, MS Office). <strong>EULA</strong> = End User License
+Agreement: વપરાશકર્તા અને vendor વચ્ચેનો કરાર (કેટલાં installs, copy નહીં,
+જવાબદારીની મર્યાદા).</p></li>
+<li><p>પ્રકાર: perpetual (કાયમી), subscription (દર મહિને/વર્ષે, SaaS),
+per-user / per-device, concurrent, site / volume license, OEM (નવા
+hardware સાથે), freeware (મફત, source નહીં), shareware / trial.</p></li>
+<li><p><strong>Open source:</strong> source code ઉપલબ્ધ, બદલી અને વહેંચી
+શકાય (OSI વ્યાખ્યા). Free software (FSF): 4 સ્વતંત્રતા: ચલાવવાની,
+અભ્યાસ/બદલવાની, વહેંચવાની, સુધારેલું વહેંચવાની.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 16%" />
+<col style="width: 23%" />
+<col style="width: 59%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>License</th>
+<th>પ્રકાર</th>
+<th>મુખ્ય શરત</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>GNU GPL</td>
+<td>Copyleft (strong)</td>
+<td>બદલેલું software વહેંચો તો source પણ GPL હેઠળ જ આપવો પડે</td>
+</tr>
+<tr class="even">
+<td>LGPL</td>
+<td>Weak copyleft</td>
+<td>library ને બીજા (બંધ) software સાથે link કરી શકાય</td>
+</tr>
+<tr class="odd">
+<td>MIT</td>
+<td>Permissive</td>
+<td>copyright notice રાખો; બાકી લગભગ બધું મંજૂર</td>
+</tr>
+<tr class="even">
+<td>Apache 2.0</td>
+<td>Permissive</td>
+<td>notice + ફેરફારની નોંધ; <strong>patent grant</strong> આપે છે</td>
+</tr>
+<tr class="odd">
+<td>BSD</td>
+<td>Permissive</td>
+<td>MIT જેવું</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hardware-warranty-amc-lifecycle-biosuefi">5.2 Hardware:
+warranty, AMC, lifecycle, BIOS/UEFI</h2>
+<ul>
+<li><p><strong>Warranty:</strong> ઉત્પાદક ખરીદી સાથે મફત આપે (ખામી
+સુધારવી/બદલવી). <strong>AMC</strong> = Annual Maintenance Contract:
+warranty પછી વાર્ષિક ફી. <strong>Comprehensive AMC</strong> = service +
+spare parts; <strong>Non-comprehensive</strong> = ફક્ત service (parts નો
+અલગ ખર્ચ).</p></li>
+<li><p><strong>Hardware lifecycle:</strong> Plan → Procure → Deploy →
+Operate/Maintain → Upgrade → Retire/Dispose (data નાશ કરીને, e-waste
+નિયમો). <strong>TCO</strong> = Total Cost of Ownership.</p></li>
+<li><p><strong>BIOS:</strong> જૂનું firmware, POST (Power-On Self-Test) કરે,
+MBR (2 TB સુધીની disk, 4 primary partitions). <strong>UEFI:</strong>
+આધુનિક, GPT (ખૂબ મોટી disks, 128 partitions), <strong>Secure
+Boot</strong>, graphical setup, ઝડપી boot.</p></li>
+</ul>
+<h2 id="શરટ-ટરક-4">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>“<strong>GPL = ચેપી (viral)</strong>: લીધું તો ખુલ્લું જ રાખવું”;
+MIT/Apache/BSD = છૂટવાળાં.</p></li>
+<li><p>Patent grant ની વાત હોય તો જવાબ ઘણીવાર <strong>Apache
+2.0</strong>.</p></li>
+<li><p>BIOS ↔︎ MBR, UEFI ↔︎ GPT + Secure Boot.</p></li>
+</ul>
+<h2 id="પરકટસ-4">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>કયું license બદલેલું software વહેંચતી વખતે source આપવું ફરજિયાત કરે
+છે?</p></li>
+<li><p>Spare parts સહિતનો AMC કયો?</p></li>
+<li><p>Secure Boot કયા firmware નું લક્ષણ છે?</p></li>
+<li><p>EULA નું પૂરું નામ?</p></li>
+<li><p>કયું license સ્પષ્ટ patent grant આપે છે?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: લાઇસન્સ અને હાર્ડવેર</summary>
+<ol type="1">
+<li><p>GNU GPL.</p></li>
+<li><p>Comprehensive AMC.</p></li>
+<li><p>UEFI.</p></li>
+<li><p>End User License Agreement.</p></li>
+<li><p>Apache 2.0.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-4">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b05.html">Hardware
+and Software Licenses પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-6">6. Computer Networks</h1>
+<h2 id="પરકર-topology-devices">6.1 પ્રકાર, topology, devices</h2>
+<ul>
+<li><p><strong>પ્રકાર (વિસ્તાર પ્રમાણે):</strong> PAN (Bluetooth) &lt; LAN
+(ઓફિસ) &lt; MAN (શહેર) &lt; WAN (દેશ/વિશ્વ, ઇન્ટરનેટ).</p></li>
+<li><p><strong>Topology:</strong> Bus (એક cable), Star (મધ્યમાં switch,
+સૌથી સામાન્ય), Ring, Mesh (n(n−1)/2 links, સૌથી વિશ્વસનીય), Tree,
+Hybrid.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 26%" />
+<col style="width: 18%" />
+<col style="width: 55%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Device</th>
+<th>OSI layer</th>
+<th>કામ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hub, Repeater</td>
+<td>1 Physical</td>
+<td>signal બધા port ને / signal મજબૂત કરે</td>
+</tr>
+<tr class="even">
+<td>Switch, Bridge, NIC</td>
+<td>2 Data Link</td>
+<td>MAC address પ્રમાણે frame મોકલે</td>
+</tr>
+<tr class="odd">
+<td>Router</td>
+<td>3 Network</td>
+<td>IP પ્રમાણે network વચ્ચે packets મોકલે</td>
+</tr>
+<tr class="even">
+<td>Gateway</td>
+<td>બધા layers</td>
+<td>અલગ protocols વચ્ચે અનુવાદ</td>
+</tr>
+<tr class="odd">
+<td>Modem</td>
+<td>1</td>
+<td>digital ↔︎ analog (modulation)</td>
+</tr>
+<tr class="even">
+<td>Firewall</td>
+<td>3-7</td>
+<td>નિયમ પ્રમાણે traffic રોકે/મંજૂર કરે</td>
+</tr>
+</tbody>
+</table>
+<h2 id="transmission">6.2 Transmission</h2>
+<ul>
+<li><p><strong>Twisted pair</strong> (UTP/STP, Cat5e/Cat6, RJ-45),
+<strong>Coaxial</strong> (cable TV), <strong>Optical fiber</strong>
+(પ્રકાશ, સૌથી વધુ bandwidth, EMI ની અસર નહીં; single-mode લાંબા અંતર,
+multi-mode ટૂંકા). Wireless: radio, microwave, infrared,
+satellite.</p></li>
+<li><p><strong>Bandwidth</strong> = મહત્તમ ક્ષમતા (bps),
+<strong>throughput</strong> = વાસ્તવિક ઝડપ, <strong>latency</strong> =
+વિલંબ. Simplex (TV), Half-duplex (walkie-talkie), Full-duplex
+(ફોન).</p></li>
+</ul>
+<h2 id="osi-અન-tcpip">6.3 OSI અને TCP/IP</h2>
+<table>
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 22%" />
+<col style="width: 67%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>OSI layer</th>
+<th>ઉદા. protocols / data unit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7</td>
+<td>Application</td>
+<td>HTTP, FTP, SMTP, DNS, DHCP</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Presentation</td>
+<td>encryption, compression, JPEG</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Session</td>
+<td>session સ્થાપના</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Transport</td>
+<td>TCP (reliable), UDP (ઝડપી) – segment</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Network</td>
+<td>IP, ICMP, routing – packet</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Data Link</td>
+<td>Ethernet, MAC – frame</td>
+</tr>
+<tr class="odd">
+<td>1</td>
+<td>Physical</td>
+<td>cables, bits</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>TCP/IP model: 4 layers (Application, Transport, Internet, Network
+Access). TCP: 3-way handshake (SYN, SYN-ACK, ACK).</p></li>
+<li><p><strong>Ports:</strong> FTP 20/21, SSH 22, Telnet 23, SMTP 25,
+DNS 53, DHCP 67/68, HTTP 80, POP3 110, IMAP 143, HTTPS 443, RDP
+3389.</p></li>
+<li><p><strong>DNS:</strong> નામ → IP. <strong>DHCP:</strong> આપમેળે IP આપે
+(DORA: Discover, Offer, Request, Acknowledge). <strong>NAT:</strong>
+private IP ↔︎ public IP. <strong>VLAN:</strong> એક switch પર અલગ તાર્કિક
+networks (802.1Q). <strong>QoS:</strong> voice/video ને
+પ્રાથમિકતા.</p></li>
+</ul>
+<h2 id="ip-addressing">6.4 IP addressing</h2>
+<ul>
+<li><p><strong>IPv4:</strong> 32 bit, 4 octets. Class A 1-126, B
+128-191, C 192-223, D 224-239 (multicast), E 240-255. 127.x.x.x =
+loopback.</p></li>
+<li><p><strong>Private ranges:</strong> 10.0.0.0/8, 172.16.0.0/12,
+192.168.0.0/16.</p></li>
+<li><p><strong>Subnet:</strong> /24 → 256 addresses, 254 usable hosts.
+Hosts = 2^(32 − prefix) − 2.</p></li>
+<li><p><strong>IPv6:</strong> 128 bit, hexadecimal, 8 groups; ::1 =
+loopback; NAT ની જરૂર લગભગ નહીં.</p></li>
+</ul>
+<h2 id="internet-services-emerging">6.5 Internet, services,
+emerging</h2>
+<ul>
+<li><p>Internet (સૌ માટે), Intranet (સંસ્થાની અંદર), Extranet (પસંદગીના
+બહારના partners). Web browser (client), Web server (Apache, Nginx, IIS).
+Email: SMTP (મોકલવા), POP3/IMAP (મેળવવા). <strong>VPN:</strong> જાહેર
+network પર encrypted tunnel.</p></li>
+<li><p><strong>Cellular:</strong> 1G analog, 2G GSM (digital voice,
+SMS), CDMA (code division), 3G (data, UMTS), 4G LTE (all-IP), 5G (eMBB,
+URLLC, mMTC; ખૂબ ઓછો latency).</p></li>
+<li><p><strong>Wi-Fi standards (IEEE 802.11):</strong> b/g (2.4 GHz), n
+(Wi-Fi 4), ac (Wi-Fi 5, 5 GHz), ax (Wi-Fi 6). Ethernet = 802.3,
+Bluetooth = 802.15.1. Security: WPA2, <strong>WPA3</strong> (સૌથી
+સુરક્ષિત).</p></li>
+<li><p><strong>SDN:</strong> control plane અને data plane અલગ, central
+controller. <strong>Network virtualization:</strong> એક physical network
+પર ઘણાં virtual networks. <strong>IoT:</strong> sensors +
+ઇન્ટરનેટ.</p></li>
+</ul>
+<h2 id="શરટ-ટરક-5">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>OSI નીચેથી: “<strong>Please Do Not Throw Sausage Pizza
+Away</strong>” (Physical, Data link, Network, Transport, Session,
+Presentation, Application).</p></li>
+<li><p>“Hub-1, Switch-2, Router-3”.</p></li>
+<li><p>Usable hosts = 2^(host bits) − 2: /26 → 2⁶ − 2 =
+<strong>62</strong>.</p></li>
+</ul>
+<h2 id="પરકટસ-5">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>HTTPS નો default port?</p></li>
+<li><p>Router કયા OSI layer પર કામ કરે છે?</p></li>
+<li><p>/27 subnet માં usable hosts કેટલા?</p></li>
+<li><p>આપમેળે IP address આપતો protocol?</p></li>
+<li><p>Mesh topology માં 6 devices માટે કેટલી links?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: નેટવર્ક</summary>
+<ol type="1">
+<li><p>443.</p></li>
+<li><p>Layer 3 (Network).</p></li>
+<li><p>2⁵ − 2 = 30.</p></li>
+<li><p>DHCP.</p></li>
+<li><p>6 × 5 / 2 = 15.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-5">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b06.html">Computer
+Networks પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-7">7. Data Analytics</h1>
+<h2 id="data-અન-analytics-પરકર">7.1 Data અને analytics પ્રકાર</h2>
+<ul>
+<li><p><strong>Structured</strong> (tables, SQL),
+<strong>Semi-structured</strong> (JSON, XML, logs),
+<strong>Unstructured</strong> (ઇમેજ, વિડિયો, ઇમેલ, ટેક્સ્ટ).</p></li>
+<li><p><strong>Lifecycle:</strong> Discovery → Data preparation → Model
+planning → Model building → Communicate results →
+Operationalize.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 17%" />
+<col style="width: 25%" />
+<col style="width: 56%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>પ્રકાર</th>
+<th>પ્રશ્ન</th>
+<th>ઉદા.</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Descriptive</td>
+<td>શું થયું?</td>
+<td>ગયા મહિને કેટલી અરજીઓ આવી</td>
+</tr>
+<tr class="even">
+<td>Diagnostic</td>
+<td>કેમ થયું?</td>
+<td>કયા જિલ્લામાં અરજી ઘટી અને કારણ</td>
+</tr>
+<tr class="odd">
+<td>Predictive</td>
+<td>શું થશે?</td>
+<td>આવતા મહિને કેટલી અરજી આવશે</td>
+</tr>
+<tr class="even">
+<td>Prescriptive</td>
+<td>શું કરવું?</td>
+<td>કેટલા કર્મચારી ક્યાં મૂકવા</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>e-Governance માં:</strong> ફરિયાદોના વલણ, લાભાર્થી ઓળખ, કર
+ચોરી શોધ, dashboards.</p></li>
+<li><p><strong>આંકડાકીય માપ:</strong> mean, median, mode, range,
+variance, standard deviation, correlation (−1 થી +1).</p></li>
+</ul>
+<h2 id="warehouse-olap-bi">7.2 Warehouse, OLAP, BI</h2>
+<table>
+<colgroup>
+<col style="width: 43%" />
+<col style="width: 56%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>OLTP</th>
+<th>OLAP</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>રોજિંદા transactions</td>
+<td>વિશ્લેષણ, રિપોર્ટ</td>
+</tr>
+<tr class="even">
+<td>normalized, તાજો data</td>
+<td>denormalized, ઐતિહાસિક data</td>
+</tr>
+<tr class="odd">
+<td>ઘણી નાની queries</td>
+<td>ઓછી, જટિલ queries</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>Data warehouse:</strong> subject-oriented, integrated,
+time-variant, non-volatile (Inmon). <strong>Data mart</strong> = એક
+વિભાગનું નાનું warehouse.</p></li>
+<li><p><strong>Schemas:</strong> <strong>Star</strong> (વચ્ચે fact table,
+આસપાસ denormalized dimensions), <strong>Snowflake</strong> (dimensions
+normalized), <strong>Fact constellation / Galaxy</strong> (ઘણા fact
+tables).</p></li>
+<li><p><strong>OLAP:</strong> roll-up (સારાંશ), drill-down (વિગત), slice
+(એક dimension સ્થિર), dice (ઘણા), pivot (ફેરવો). <strong>Data
+cube</strong> = બહુ-પરિમાણી દૃશ્ય.</p></li>
+<li><p><strong>ETL</strong> (Extract → Transform → Load) vs
+<strong>ELT</strong> (પહેલાં load, પછી અંદર transform; cloud/data lake
+માં).</p></li>
+<li><p><strong>Data mining:</strong> classification, clustering,
+association rules (market basket, Apriori), regression, anomaly
+detection. <strong>KDD</strong> = Knowledge Discovery in
+Databases.</p></li>
+<li><p><strong>BI:</strong> dashboards, reports (Power BI, Tableau).
+<strong>DSS</strong> = Decision Support System; <strong>MIS</strong> =
+Management Information System (નિયમિત રિપોર્ટ).</p></li>
+</ul>
+<h2 id="big-data">7.3 Big Data</h2>
+<ul>
+<li><p><strong>5 V:</strong> Volume, Velocity, Variety, Veracity
+(વિશ્વસનીયતા), Value.</p></li>
+<li><p><strong>Data lake:</strong> raw data કોઈ પણ સ્વરૂપમાં
+(schema-on-read); warehouse = સાફ, માળખાગત (schema-on-write).</p></li>
+<li><p>Tools: Hadoop (HDFS + MapReduce), Spark (in-memory, ઝડપી), Kafka
+(streaming).</p></li>
+<li><p><strong>Visualization:</strong> bar (સરખામણી), line (સમય સાથે),
+pie (ભાગ), scatter (સંબંધ), histogram (વિતરણ), heat map.</p></li>
+<li><p><strong>Data governance:</strong> data quality, ownership,
+metadata, privacy, access નિયમો.</p></li>
+</ul>
+<h2 id="શરટ-ટરક-6">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>Analytics ક્રમ: "<strong>શું → કેમ → શું થશે → શું કરવું</strong>".</p></li>
+<li><p>Star = <strong>એક સ્તર</strong>, Snowflake = <strong>ઘણાં
+સ્તર</strong>.</p></li>
+<li><p>OLTP = <strong>T</strong>ransaction (કાઉન્ટર), OLAP =
+<strong>A</strong>nalysis (રિપોર્ટ).</p></li>
+</ul>
+<h2 id="પરકટસ-6">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>"આવતા વર્ષે કેટલી માંગ રહેશે?" કયું analytics?</p></li>
+<li><p>JSON કયા પ્રકારનો data છે?</p></li>
+<li><p>Dimension tables normalized હોય તે schema કઈ?</p></li>
+<li><p>Big Data નો કયો V data ની વિશ્વસનીયતા દર્શાવે છે?</p></li>
+<li><p>Raw data ને મૂળ સ્વરૂપમાં રાખે તે શું?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: ડેટા એનાલિટિક્સ</summary>
+<ol type="1">
+<li><p>Predictive.</p></li>
+<li><p>Semi-structured.</p></li>
+<li><p>Snowflake.</p></li>
+<li><p>Veracity.</p></li>
+<li><p>Data lake.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-6">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b07.html">Data
+Analytics પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-8">8. Data Centre and Cloud</h1>
+<h2 id="storage">8.1 Storage</h2>
+<table>
+<colgroup>
+<col style="width: 30%" />
+<col style="width: 37%" />
+<col style="width: 31%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>પ્રકાર</th>
+<th>કેવું</th>
+<th>Access</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DAS (Direct Attached)</td>
+<td>server સાથે સીધું જોડાયેલું</td>
+<td>block, શેર નથી</td>
+</tr>
+<tr class="even">
+<td>NAS (Network Attached)</td>
+<td>LAN પર file server</td>
+<td><strong>file level</strong> (NFS, SMB/CIFS)</td>
+</tr>
+<tr class="odd">
+<td>SAN (Storage Area Network)</td>
+<td>અલગ ઝડપી storage network</td>
+<td><strong>block level</strong> (Fibre Channel, iSCSI)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>Object storage (S3 જેવું): મોટા unstructured data માટે.
+<strong>RAID:</strong> 0 striping (ઝડપ, સુરક્ષા નહીં), 1 mirroring, 5
+striping + parity (ઓછામાં ઓછી 3 disk), 10 = 1 + 0.</p></li>
+<li><p><strong>Backup:</strong> 3-2-1 નિયમ (3 copies, 2 અલગ media, 1
+offsite). Data lifecycle: create → store → use → share → archive →
+destroy.</p></li>
+</ul>
+<h2 id="high-availability-અન-disaster-recovery">8.2 High availability અને
+disaster recovery</h2>
+<ul>
+<li><p><strong>HA:</strong> redundancy, clustering, failover, load
+balancing. Uptime: 99.9% = વર્ષે આશરે 8.76 કલાક downtime; 99.99% = આશરે 52.6
+મિનિટ.</p></li>
+<li><p><strong>Fault tolerance:</strong> એક ભાગ બગડે તો પણ વિક્ષેપ વગર
+ચાલુ.</p></li>
+<li><p><strong>RPO</strong> (Recovery Point Objective) = કેટલો
+<strong>data</strong> ગુમાવવાનું સ્વીકાર્ય (સમયમાં). <strong>RTO</strong>
+(Recovery Time Objective) = કેટલા <strong>સમયમાં</strong> ફરી ચાલુ
+કરવું.</p></li>
+<li><p><strong>BCP</strong> = સંસ્થા ચાલુ રાખવાની કુલ યોજના;
+<strong>DR</strong> = IT ફરી ચાલુ કરવાનો ભાગ. DR sites:
+<strong>Hot</strong> (તરત તૈયાર, મોંઘું), <strong>Warm</strong>,
+<strong>Cold</strong> (ફક્ત જગ્યા, સસ્તું).</p></li>
+</ul>
+<h2 id="virtualization">8.3 Virtualization</h2>
+<ul>
+<li><p><strong>Hypervisor Type 1 (bare-metal):</strong> hardware પર સીધું
+(VMware ESXi, Hyper-V, KVM, Xen). <strong>Type 2 (hosted):</strong> OS
+પર (VirtualBox, VMware Workstation).</p></li>
+<li><p>Server, storage, network virtualization; ફાયદા: ઓછા servers, સારો
+utilization, ઝડપી provisioning, snapshots, live migration.</p></li>
+<li><p>VM = પોતાનું guest OS; container = OS kernel share (હળવું).</p></li>
+</ul>
+<h2 id="cloud-computing">8.4 Cloud computing</h2>
+<table>
+<colgroup>
+<col style="width: 10%" />
+<col style="width: 50%" />
+<col style="width: 38%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>તમે સંભાળો</th>
+<th>ઉદા.</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>IaaS</td>
+<td>OS, app, data</td>
+<td>AWS EC2, Azure VM</td>
+</tr>
+<tr class="even">
+<td>PaaS</td>
+<td>ફક્ત app અને data</td>
+<td>Google App Engine, Heroku</td>
+</tr>
+<tr class="odd">
+<td>SaaS</td>
+<td>કંઈ નહીં, ફક્ત વાપરો</td>
+<td>Gmail, Microsoft 365</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>NIST ના 5 લક્ષણો:</strong> on-demand self-service, broad
+network access, resource pooling, rapid elasticity, measured
+service.</p></li>
+<li><p><strong>Deployment:</strong> Public, Private, Hybrid, Community,
+Multi-cloud (ઘણા providers).</p></li>
+<li><p>ફાયદા: ઓછો CapEx, scaling, ઉપલબ્ધતા. પડકાર: security, vendor
+lock-in, data sovereignty (data દેશની અંદર રાખવાનો નિયમ), internet પર
+આધાર.</p></li>
+<li><p><strong>MeghRaj (GI Cloud):</strong> ભારત સરકારની cloud પહેલ
+(MeitY), સરકારી apps માટે. <strong>Government Community Cloud
+(GCC):</strong> MeitY દ્વારા empanel થયેલા cloud providers પાસેથી સરકારી
+વિભાગો માટે અલગ સુરક્ષિત cloud.</p></li>
+<li><p><strong>Platforms:</strong> AWS (Amazon), Azure (Microsoft), GCP
+(Google), OpenStack (open source private cloud), VMware
+(virtualization).</p></li>
+<li><p><strong>Emerging:</strong> Edge computing (data ની નજીક
+processing), Green data centre (<strong>PUE</strong> = કુલ વીજળી ÷ IT
+વીજળી; 1 ની નજીક = સારું), AIOps, <strong>SDDC</strong> (compute, storage,
+network બધું software થી નિયંત્રિત).</p></li>
+<li><p>Data centre tiers (Uptime Institute): Tier I (મૂળભૂત) થી Tier IV
+(સંપૂર્ણ fault-tolerant).</p></li>
+</ul>
+<h2 id="શરટ-ટરક-7">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>“<strong>NAS = File, SAN = Block</strong>”.</p></li>
+<li><p>“<strong>RPO = Point = કેટલો data, RTO = Time = કેટલો
+સમય</strong>”.</p></li>
+<li><p>Pizza ઉદાહરણ: IaaS = સામગ્રી મળે, ઘરે બનાવો; PaaS = બનેલું ઘરે આવે; SaaS
+= રેસ્ટોરન્ટમાં ખાઓ.</p></li>
+</ul>
+<h2 id="પરકટસ-7">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>Block level storage આપતું અલગ network કયું?</p></li>
+<li><p>વધુમાં વધુ કેટલો data ગુમાવી શકાય તે કયો માપ દર્શાવે?</p></li>
+<li><p>Hardware પર સીધું ચાલતું hypervisor કયા પ્રકારનું?</p></li>
+<li><p>Gmail કયા cloud service model નું ઉદાહરણ?</p></li>
+<li><p>ભારત સરકારની cloud પહેલનું નામ?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: ડેટા સેન્ટર</summary>
+<ol type="1">
+<li><p>SAN.</p></li>
+<li><p>RPO.</p></li>
+<li><p>Type 1 (bare-metal).</p></li>
+<li><p>SaaS.</p></li>
+<li><p>MeghRaj (GI Cloud).</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-7">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b08.html">Data
+Centre and Cloud પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-9">9. Cyber Security and
+Network Security</h1>
+<h2 id="મળભત-ખયલ-1">9.1 મૂળભૂત ખ્યાલ</h2>
+<ul>
+<li><p><strong>CIA triad:</strong> Confidentiality (ફક્ત અધિકૃત વ્યક્તિ જુએ;
+encryption), Integrity (બદલાય નહીં; hashing), Availability (જરૂર પડે મળે;
+DDoS તેને નબળું પાડે). વધારાના: Authentication, Non-repudiation (નાના પાડી ન
+શકાય, digital signature).</p></li>
+<li><p><strong>Threat</strong> (સંભવિત જોખમ),
+<strong>Vulnerability</strong> (નબળાઈ), <strong>Risk</strong> = Threat ×
+Vulnerability × Impact. <strong>Exploit</strong> = નબળાઈનો ઉપયોગ.
+Zero-day = પેચ ન હોય તેવી નબળાઈ.</p></li>
+</ul>
+<h2 id="હમલ">9.2 હુમલા</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 66%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>હુમલો</th>
+<th>અર્થ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Virus</td>
+<td>બીજા program સાથે જોડાઈ ફેલાય, ચલાવવો પડે</td>
+</tr>
+<tr class="even">
+<td>Worm</td>
+<td>પોતે network પર ફેલાય (host ની જરૂર નહીં)</td>
+</tr>
+<tr class="odd">
+<td>Trojan</td>
+<td>સારું દેખાતું program, અંદર નુકસાનકારક</td>
+</tr>
+<tr class="even">
+<td>Ransomware</td>
+<td>files encrypt કરી નાણાં માંગે (WannaCry 2017)</td>
+</tr>
+<tr class="odd">
+<td>Spyware / Keylogger</td>
+<td>ગુપ્ત રીતે માહિતી/keystrokes ચોરે</td>
+</tr>
+<tr class="even">
+<td>Phishing</td>
+<td>નકલી ઇમેલ/સાઇટથી માહિતી મેળવવી; Spear (ખાસ વ્યક્તિ), Whaling (ઉચ્ચ
+અધિકારી), Vishing (ફોન), Smishing (SMS)</td>
+</tr>
+<tr class="odd">
+<td>Social engineering</td>
+<td>મનોવૈજ્ઞાનિક છેતરપિંડી (pretexting, baiting, tailgating)</td>
+</tr>
+<tr class="even">
+<td>Botnet</td>
+<td>ચેપી મશીનોનું ટોળું, નિયંત્રણ C&amp;C server થી</td>
+</tr>
+<tr class="odd">
+<td>DoS / DDoS</td>
+<td>સેવાને અઢળક traffic થી બંધ કરવી (Availability પર હુમલો)</td>
+</tr>
+<tr class="even">
+<td>Password attacks</td>
+<td>brute force, dictionary, credential stuffing, rainbow table</td>
+</tr>
+<tr class="odd">
+<td>SQL injection, XSS</td>
+<td>web app માં દૂષિત input</td>
+</tr>
+<tr class="even">
+<td>MITM</td>
+<td>વચ્ચે બેસીને સંવાદ સાંભળે/બદલે</td>
+</tr>
+</tbody>
+</table>
+<h2 id="સરકષ-ઉપય">9.3 સુરક્ષા ઉપાયો</h2>
+<ul>
+<li><p><strong>Encryption:</strong> Symmetric (એક key: AES, DES) vs
+Asymmetric (public + private key: RSA, ECC). <strong>Hashing:</strong>
+એક-દિશા, integrity માટે (SHA-256; MD5 અસુરક્ષિત). Password salt + hash માં
+સાચવો.</p></li>
+<li><p><strong>Authentication</strong> (તમે કોણ?) vs
+<strong>Authorization</strong> (તમે શું કરી શકો?). <strong>MFA
+factors:</strong> જાણો છો (password), પાસે છે (OTP/token), છો
+(biometric).</p></li>
+<li><p><strong>IAM / IDAM</strong>, Access control: DAC, MAC,
+<strong>RBAC</strong> (role પ્રમાણે). Least privilege.</p></li>
+<li><p><strong>Firewall</strong> (packet filter, stateful, NGFW, WAF),
+<strong>IDS</strong> (શોધે અને alert) vs <strong>IPS</strong> (શોધે અને
+રોકે). VPN, Endpoint security (antivirus, EDR), Wi-Fi (WPA3).</p></li>
+<li><p><strong>Zero Trust:</strong> “never trust, always verify”;
+network ની અંદર પણ દરેક request ચકાસો.</p></li>
+<li><p><strong>PKI:</strong> CA digital certificate (X.509) આપે; public
+key + ઓળખ જોડે. ભારતમાં <strong>CCA</strong> (Controller of Certifying
+Authorities). HTTPS = TLS certificate.</p></li>
+<li><p><strong>SOC</strong> (24×7 monitoring), <strong>SIEM</strong>
+(logs એકત્ર કરી વિશ્લેષણ), Incident response: Prepare → Identify → Contain
+→ Eradicate → Recover → Lessons. Digital forensics: chain of custody.
+<strong>VAPT</strong>, ethical hacking (પરવાનગી સાથે).</p></li>
+<li><p><strong>OWASP Top 10 (2021)</strong> માં પ્રથમ: Broken Access
+Control; પછી Cryptographic Failures, Injection. Secure coding: input
+validation, parameterized queries, output encoding.</p></li>
+</ul>
+<h2 id="ભરતન-સસથઓ-અન-કયદ">9.4 ભારતની સંસ્થાઓ અને કાયદા</h2>
+<table>
+<colgroup>
+<col style="width: 35%" />
+<col style="width: 64%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>સંસ્થા</th>
+<th>કામ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CERT-In</td>
+<td>રાષ્ટ્રીય incident response એજન્સી, MeitY હેઠળ, IT Act કલમ 70B</td>
+</tr>
+<tr class="even">
+<td>NCIIPC</td>
+<td>Critical Information Infrastructure નું રક્ષણ, કલમ 70A (NTRO હેઠળ)</td>
+</tr>
+<tr class="odd">
+<td>NIC-CERT</td>
+<td>NIC ના સરકારી networks માટે</td>
+</tr>
+<tr class="even">
+<td>NCCC</td>
+<td>રાષ્ટ્રીય સાયબર કોઓર્ડિનેશન સેન્ટર: સાયબર જોખમની સમગ્ર નજર</td>
+</tr>
+<tr class="odd">
+<td>Cyber Swachhta Kendra</td>
+<td>botnet સફાઈ અને malware વિશ્લેષણ કેન્દ્ર (CERT-In)</td>
+</tr>
+<tr class="even">
+<td>I4C</td>
+<td>Indian Cyber Crime Coordination Centre, ગૃહ મંત્રાલય; હેલ્પલાઇન
+<strong>1930</strong>, cybercrime.gov.in</td>
+</tr>
+<tr class="odd">
+<td>Cyber Surakshit Bharat</td>
+<td>MeitY ની જાગૃતિ અને CISO તાલીમ પહેલ</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>IT Act 2000</strong> (સુધારો 2008): કલમ 43 (નુકસાન માટે
+વળતર), 66 (કમ્પ્યુટર ગુના), 66C (ઓળખ ચોરી), 66D (વેશપલટો કરી છેતરપિંડી), 66E
+(ગોપનીયતા ભંગ), 66F (સાયબર આતંકવાદ). Digital signature ને કાનૂની
+માન્યતા.</p></li>
+<li><p><strong>DPDP Act 2023:</strong> Data Principal (નાગરિક), Data
+Fiduciary (ડેટા રાખનાર), consent, Data Protection Board of India; દંડ ₹250
+કરોડ સુધી.</p></li>
+<li><p>National Cyber Security Policy <strong>2013</strong>. આંતરરાષ્ટ્રીય:
+<strong>ISO/IEC 27001</strong> (ISMS), NIST Cybersecurity Framework
+(Identify, Protect, Detect, Respond, Recover; 2.0 માં Govern), GDPR (EU),
+Budapest Convention.</p></li>
+<li><p><strong>Cyber hygiene:</strong> મજબૂત અને અલગ passwords + password
+manager, MFA, updates, backup, અજાણી લિંક/જોડાણ ન ખોલો. KPI ઉદા.: patch
+સમય, phishing click rate, MTTD/MTTR.</p></li>
+</ul>
+<h2 id="શરટ-ટરક-8">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>Encryption → Confidentiality; Hashing → Integrity; DDoS →
+Availability.</p></li>
+<li><p>“<strong>IDS જુએ છે, IPS રોકે છે</strong>”.</p></li>
+<li><p>Virus ને host જોઈએ, Worm ને નહીં. ફોન = Vishing, SMS =
+Smishing.</p></li>
+<li><p>70A = NCIIPC, 70B = CERT-In.</p></li>
+</ul>
+<h2 id="પરકટસ-8">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>Hashing CIA ના કયા ઘટકને ટેકો આપે છે?</p></li>
+<li><p>રાષ્ટ્રીય સાયબર ક્રાઇમ હેલ્પલાઇન નંબર?</p></li>
+<li><p>અને ફોન દ્વારા થતું phishing?</p></li>
+<li><p>DPDP Act કયા વર્ષનો છે?</p></li>
+<li><p>શોધીને હુમલો અટકાવે તે system?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: સાયબર સિક્યુરિટી</summary>
+<ol type="1">
+<li><p>Integrity.</p></li>
+<li><p>1930.</p></li>
+<li><p>Vishing.</p></li>
+<li><p>2023.</p></li>
+<li><p>IPS.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-8">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b09.html">Cyber
+Security પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-10">10. e-Governance</h1>
+<h2 id="મળભત">10.1 મૂળભૂત</h2>
+<ul>
+<li><p><strong>e-Governance</strong> = ICT દ્વારા સરકારી સેવાઓ અને માહિતી
+આપવી. ઉદ્દેશ: પારદર્શિતા, ઝડપ, ઓછો ખર્ચ, ભ્રષ્ટાચાર ઓછો, નાગરિક
+કેન્દ્રી.</p></li>
+<li><p><strong>Good governance ના સિદ્ધાંતો (UN):</strong> ભાગીદારી,
+કાયદાનું શાસન, પારદર્શિતા, જવાબદારી, પ્રતિસાદ, સર્વસમાવેશ, અસરકારકતા, સહમતિ.
+<strong>SMART</strong> governance: Simple, Moral, Accountable,
+Responsive, Transparent.</p></li>
+<li><p><strong>Models:</strong> G2C (નાગરિક: પાસપોર્ટ, પ્રમાણપત્ર), G2B
+(વ્યવસાય: GST, GeM, પરવાના), G2G (સરકાર વચ્ચે: e-Office, PFMS), G2E
+(કર્મચારી: HRMS, પગાર), B2C (વ્યવસાય → ગ્રાહક).</p></li>
+<li><p><strong>Digital India:</strong> શરૂઆત <strong>1 જુલાઈ
+2015</strong>; 3 દર્શન ક્ષેત્ર: દરેક નાગરિક માટે ઉપયોગી ડિજિટલ માળખું, માંગ પર
+શાસન અને સેવા, નાગરિકનું ડિજિટલ સશક્તિકરણ; <strong>9 સ્તંભ</strong>.</p></li>
+<li><p><strong>Service delivery:</strong> CSC (Common Service Centre)
+ગામડાંમાં સેવા કેન્દ્ર; SDC (State Data Centre), SWAN (State Wide Area
+Network) અને CSC = NeGP નાં 3 મૂળભૂત માળખાં.</p></li>
+</ul>
+<h2 id="platforms-અન-interoperability">10.2 Platforms અને
+interoperability</h2>
+<ul>
+<li><p><strong>API Gateway:</strong> એક પ્રવેશદ્વાર, auth, rate limit.
+<strong>API Setu:</strong> ભારત સરકારનો રાષ્ટ્રીય API પ્લેટફોર્મ.
+<strong>Open API Policy</strong> (2015). <strong>EDI</strong> = સંસ્થાઓ
+વચ્ચે પ્રમાણિત દસ્તાવેજ વિનિમય.</p></li>
+<li><p><strong>IndEA</strong> (India Enterprise Architecture): સરકારી IT
+માટે સમાન માળખું (“One Government”). <strong>MDDS</strong> = Metadata and
+Data Standards. <strong>ServicePlus</strong> = metadata આધારિત ઓનલાઇન
+સેવા આપવાનું framework (કોડ વગર નવી સેવા).</p></li>
+<li><p><strong>Grievance:</strong> CPGRAMS (કેન્દ્રની ફરિયાદ પોર્ટલ),
+ગુજરાતમાં SWAGAT.</p></li>
+<li><p><strong>IT governance:</strong> IT ને સંસ્થાના લક્ષ્ય સાથે જોડવું.
+<strong>COBIT 2019</strong> (ISACA): governance (EDM) અને management
+ઉદ્દેશો, 40 objectives. ITIL = IT service management.</p></li>
+</ul>
+<h2 id="smart-governance-અન-dpi">10.3 Smart governance અને DPI</h2>
+<ul>
+<li><p>Smart Cities Mission (2015), સ્માર્ટ વિલેજ, e-Health (eSanjeevani
+ટેલિમેડિસિન, ABHA health ID), e-Education (DIKSHA, SWAYAM), e-Employment
+(National Career Service), e-Agriculture (e-NAM બજાર, Soil Health Card).
+GIS: Bhuvan (ISRO), PM Gati Shakti.</p></li>
+<li><p><strong>DPI (Digital Public Infrastructure) / India
+Stack:</strong> ઓળખ (Aadhaar), ચુકવણી (UPI), ડેટા (DigiLocker, consent
+framework).</p></li>
+<li><p><strong>Payments:</strong> UPI (NPCI, 2016), AePS (Aadhaar આધારિત
+નાણાં ઉપડ, બાયોમેટ્રિક), NETC (FASTag ટોલ), BHIM, RuPay, BBPS.</p></li>
+<li><p><strong>Aadhaar:</strong> 12 અંક, UIDAI, બાયોમેટ્રિક (આંગળી, આઇરિસ) +
+વસ્તી માહિતી; e-KYC. <strong>DigiLocker:</strong> ડિજિટલ દસ્તાવેજ વૉલેટ
+(કાનૂની માન્ય). <strong>Entity Locker:</strong> સંસ્થાઓ/વ્યવસાય માટે
+DigiLocker. <strong>eSign:</strong> Aadhaar OTP થી ઓનલાઇન સહી.</p></li>
+<li><p><strong>OGD platform:</strong> data.gov.in (NDSAP 2012 નીતિ).
+Accessibility: GIGW માર્ગદર્શિકા, બહુભાષી (Bhashini).</p></li>
+</ul>
+<h2 id="શરટ-ટરક-9">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>Model ઓળખવા: બીજો અક્ષર જુઓ: C = નાગરિક, B = વ્યવસાય, G = સરકાર, E =
+કર્મચારી.</p></li>
+<li><p>“SDC + SWAN + CSC” = NeGP નું મૂળભૂત માળખું.</p></li>
+<li><p>NPCI → UPI, RuPay, BHIM, NETC, AePS.</p></li>
+</ul>
+<h2 id="પરકટસ-9">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>GST પોર્ટલ કયા model નું ઉદાહરણ છે?</p></li>
+<li><p>Digital India ક્યારે શરૂ થયું?</p></li>
+<li><p>FASTag કઈ સિસ્ટમ હેઠળ ચાલે છે?</p></li>
+<li><p>સરકારનું Open Government Data પોર્ટલ કયું?</p></li>
+<li><p>COBIT 2019 કઈ સંસ્થાનું framework છે?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: ઈ-ગવર્નન્સ</summary>
+<ol type="1">
+<li><p>G2B.</p></li>
+<li><p>1 જુલાઈ 2015.</p></li>
+<li><p>NETC (National Electronic Toll Collection).</p></li>
+<li><p>data.gov.in.</p></li>
+<li><p>ISACA.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-9">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b10.html">e-Governance
+પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-11">11. ગુજરાત અને કેન્દ્ર સરકારની IT/ITeS
+પહેલ</h1>
+<h2 id="રષટરય-e-governance-તતર">11.1 રાષ્ટ્રીય e-Governance તંત્ર</h2>
+<ul>
+<li><p><strong>NeGP</strong> (National e-Governance Plan): મંજૂરી
+<strong>2006</strong>, Mission Mode Projects (MMPs) સાથે (કેન્દ્ર, રાજ્ય અને
+સંકલિત MMPs; ઉદા. Passport, Income Tax, e-District, Land
+Records).</p></li>
+<li><p><strong>e-Kranti</strong> (NeGP 2.0, 2015): Digital India નો સ્તંભ,
+“transformation, not translation”.</p></li>
+<li><p><strong>MeitY</strong> = Ministry of Electronics and IT (2016 માં
+અલગ મંત્રાલય). <strong>NeGD</strong> = National e-Governance Division
+(MeitY હેઠળ, Digital India Corporation): DigiLocker, UMANG, API Setu જેવા
+પ્લેટફોર્મ.</p></li>
+<li><p><strong>UMANG:</strong> એક મોબાઇલ એપમાં કેન્દ્ર-રાજ્યની ઘણી સેવાઓ
+(2017). <strong>BharatNet:</strong> દરેક ગ્રામ પંચાયતને બ્રોડબેન્ડ (optical
+fibre; પહેલાં NOFN). <strong>ONDC:</strong> ઓપન નેટવર્ક ફોર ડિજિટલ કૉમર્સ,
+નાના વેપારીઓ માટે ખુલ્લું ઈ-કૉમર્સ નેટવર્ક (DPIIT). <strong>API Setu</strong>,
+<strong>MeghRaj</strong>, <strong>Aadhaar</strong>,
+<strong>e-Sign</strong>, <strong>DigiLocker</strong>: વિભાગ 10
+જુઓ.</p></li>
+</ul>
+<h2 id="ગજરતન-પહલ">11.2 ગુજરાતની પહેલ</h2>
+<table>
+<colgroup>
+<col style="width: 43%" />
+<col style="width: 56%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>પહેલ</th>
+<th>શું છે</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Digital Gujarat Portal</td>
+<td>નાગરિક સેવાઓ અને શિષ્યવૃત્તિ ઓનલાઇન અરજી માટેનું એક પોર્ટલ</td>
+</tr>
+<tr class="even">
+<td>e-Gram Vishwagram</td>
+<td>ગ્રામ પંચાયતોને કમ્પ્યુટર + ઇન્ટરનેટ, ગામમાં જ પ્રમાણપત્રો અને સેવાઓ</td>
+</tr>
+<tr class="odd">
+<td>IFMS</td>
+<td>Integrated Financial Management System: તિજોરી, બજેટ, ચૂકવણી,
+પેન્શન</td>
+</tr>
+<tr class="even">
+<td>SWAGAT</td>
+<td>State Wide Attention on Grievances by Application of Technology
+(2003): મુખ્યમંત્રી સાથે વીડિયો કોન્ફરન્સથી ફરિયાદ નિવારણ; UN Public Service
+Award (2010)</td>
+</tr>
+<tr class="odd">
+<td>AnyROR</td>
+<td>જમીનના રેકોર્ડ (7/12, 8-અ) ઓનલાઇન: “Any Record of Rights
+Anywhere”</td>
+</tr>
+<tr class="even">
+<td>e-Olakh</td>
+<td>જન્મ-મરણ નોંધણી અને પ્રમાણપત્ર ઓનલાઇન</td>
+</tr>
+<tr class="odd">
+<td>eSarkar</td>
+<td>સરકારી કચેરીઓમાં ફાઇલ અને પત્રવ્યવહારનું ડિજિટલ સંચાલન (e-office)</td>
+</tr>
+<tr class="even">
+<td>GSWAN</td>
+<td>Gujarat State Wide Area Network: સચિવાલયથી તાલુકા સુધી સરકારી
+network</td>
+</tr>
+<tr class="odd">
+<td>Gujarat State Data Centre (GSDC)</td>
+<td>ગાંધીનગરમાં રાજ્યના સરકારી apps અને ડેટા માટે</td>
+</tr>
+<tr class="even">
+<td>RoW Gujarat Portal</td>
+<td>Right of Way: ટેલિકોમ/ફાઇબર માટે ખોદકામ પરવાનગી ઓનલાઇન</td>
+</tr>
+<tr class="odd">
+<td>Jan Seva Kendra</td>
+<td>તાલુકા/જિલ્લા કચેરીએ એક બારીએ નાગરિક સેવા કેન્દ્ર</td>
+</tr>
+<tr class="even">
+<td>iKhedut</td>
+<td>ખેડૂતો માટે યોજનાઓ (સહાય, સાધનો) માટે ઓનલાઇન અરજી પોર્ટલ</td>
+</tr>
+</tbody>
+</table>
+<h2 id="નતઓ-અન-સસથઓ">11.3 નીતિઓ અને સંસ્થાઓ</h2>
+<ul>
+<li><p><strong>Gujarat IT/ITeS Policy (2022-27):</strong> IT રોકાણ,
+રોજગાર, data centres અને કૌશલ્ય માટે પ્રોત્સાહન. નીતિના વર્ષો
+<strong>2022-27</strong> યાદ રાખો.</p></li>
+<li><p><strong>Gujarat Science, Technology and Innovation
+Policy</strong>: સંશોધન, સ્ટાર્ટઅપ, નવીનતા.</p></li>
+<li><p><strong>IndiaAI Mission</strong> (માર્ચ 2024 માં મંજૂર): AI compute,
+datasets, સ્વદેશી models, કૌશલ્ય. National Quantum Mission, Semiconductor
+Mission (ISM): વિભાગ 12 જુઓ.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 35%" />
+<col style="width: 64%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>સંસ્થા</th>
+<th>ભૂમિકા</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MeitY</td>
+<td>કેન્દ્રનું IT મંત્રાલય</td>
+</tr>
+<tr class="even">
+<td>NIC (1976)</td>
+<td>સરકારી IT સેવાઓ, NICNET, gov.in ઈમેલ/વેબસાઇટ્સ</td>
+</tr>
+<tr class="odd">
+<td>NeGD</td>
+<td>Digital India platforms નું પ્રોગ્રામ મેનેજમેન્ટ</td>
+</tr>
+<tr class="even">
+<td>CERT-In</td>
+<td>સાયબર incident response</td>
+</tr>
+<tr class="odd">
+<td>C-DAC (1988, પુણે)</td>
+<td>PARAM supercomputer, ભારતીય ભાષા ટેક્નોલૉજી, R&amp;D</td>
+</tr>
+<tr class="even">
+<td>STPI (1991)</td>
+<td>Software Technology Parks: IT નિકાસ અને સ્ટાર્ટઅપ પ્રોત્સાહન</td>
+</tr>
+<tr class="odd">
+<td>DST (ગુજરાત)</td>
+<td>ગુજરાતનો વિજ્ઞાન અને પ્રૌદ્યોગિકી વિભાગ: IT નીતિ અને e-Governance</td>
+</tr>
+<tr class="even">
+<td>GIL</td>
+<td>Gujarat Informatics Ltd: રાજ્યની IT nodal agency, ખરીદી અને પ્રોજેક્ટ
+અમલ</td>
+</tr>
+</tbody>
+</table>
+<h2 id="શરટ-ટરક-10">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>નામમાંથી જ કામ: AnyROR = <strong>R</strong>ecord of
+<strong>R</strong>ights (જમીન), e-Olakh = ઓળખ (જન્મ-મરણ), iKhedut = ખેડૂત,
+SWAGAT = સ્વાગત (ફરિયાદ સાંભળવી).</p></li>
+<li><p>વર્ષો: NIC 1976, C-DAC 1988, STPI 1991, NeGP 2006, Digital India
+2015.</p></li>
+</ul>
+<h2 id="પરકટસ-10">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>જમીનના 7/12 ના ઉતારા કયા પોર્ટલ પર મળે?</p></li>
+<li><p>SWAGAT કયા વર્ષે શરૂ થયું?</p></li>
+<li><p>PARAM supercomputer કઈ સંસ્થાએ બનાવ્યા?</p></li>
+<li><p>ગ્રામ પંચાયત સુધી બ્રોડબેન્ડ પહોંચાડતો પ્રોજેક્ટ?</p></li>
+<li><p>ગુજરાતની IT/ITeS નીતિ કયા વર્ષો માટે છે?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: ગુજરાત અને કેન્દ્ર IT પહેલ</summary>
+<ol type="1">
+<li><p>AnyROR.</p></li>
+<li><p>2003.</p></li>
+<li><p>C-DAC.</p></li>
+<li><p>BharatNet.</p></li>
+<li><p>2022-27.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-10">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</h2>
+<p><a
+class="testbtn" href="tests/b11.html">ગુજરાત અને
+કેન્દ્રની IT પહેલ પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-12">12. Emerging Technologies</h1>
+<h2 id="ai-ml-generative-ai">12.1 AI, ML, Generative AI</h2>
+<ul>
+<li><p><strong>AI પ્રકાર (ક્ષમતા):</strong> Narrow AI (એક કામ, આજના બધા
+AI), General AI (AGI, માણસ જેવું, હજી નથી), Super AI (કાલ્પનિક). ઉપયોગ: ભાષા
+અનુવાદ, આરોગ્ય નિદાન, ખેતી, છેતરપિંડી શોધ.</p></li>
+<li><p><strong>ML શીખવાની રીતો:</strong> Supervised (labelled data;
+classification, regression), Unsupervised (લેબલ વગર; clustering,
+k-means), Reinforcement (reward/penalty; રમત, robot). Algorithms:
+linear/logistic regression, decision tree, random forest, SVM, KNN,
+neural networks. <strong>Deep learning</strong> = ઘણા સ્તરવાળા neural
+networks (CNN ચિત્ર માટે, RNN/Transformer ક્રમ માટે). Overfitting = training
+ડેટા ગાડી નાખવો.</p></li>
+<li><p><strong>Generative AI / LLM:</strong> Transformer architecture,
+બિલિયન parameters, tokens પર કામ. <strong>Prompt engineering:</strong>
+સ્પષ્ટ સૂચના, zero-shot / few-shot (ઉદાહરણો આપો), chain-of-thought, ભૂમિકા.
+<strong>RAG</strong> = પોતાના દસ્તાવેજોમાંથી શોધીને જવાબ.
+<strong>મર્યાદા:</strong> hallucination (ખોટું પણ વિશ્વાસપૂર્વક), bias,
+knowledge cutoff, privacy.</p></li>
+<li><p><strong>AI agents / Agentic AI:</strong> ધ્યેય માટે પોતે યોજના બનાવી
+tools વાપરી કામ કરતી AI systems. <strong>Explainable AI (XAI):</strong>
+નિર્ણય કેમ લીધો તે સમજાવે. <strong>Responsible AI:</strong> fairness,
+transparency, accountability, privacy, safety, human oversight.</p></li>
+<li><p><strong>Federated learning:</strong> model દરેક device પર શીખે, ફક્ત
+updates server પર જાય; <strong>raw data device પર જ રહે</strong>.
+<strong>PETs:</strong> differential privacy (noise ઉમેરવો), homomorphic
+encryption (encrypted data પર ગણતરી), secure multi-party computation,
+zero-knowledge proofs.</p></li>
+</ul>
+<h2 id="blockchain-iot-hpc-quantum-spatial">12.2 Blockchain, IoT, HPC,
+Quantum, Spatial</h2>
+<ul>
+<li><p><strong>Blockchain:</strong> distributed ledger, blocks hash થી
+જોડાયેલા (immutable). Consensus: <strong>PoW</strong> (mining, Bitcoin),
+<strong>PoS</strong> (stake), PBFT. <strong>Smart contract</strong> =
+શરત પૂરી થતાં આપમેળે ચાલતો code (Ethereum). Public / Private / Consortium
+blockchain. ઉપયોગ: જમીન રેકોર્ડ, supply chain, પ્રમાણપત્ર ચકાસણી.</p></li>
+<li><p><strong>IoT architecture:</strong> Perception (sensors) → Network
+→ Processing (edge/cloud) → Application. Protocols:
+<strong>MQTT</strong> (publish/subscribe, હળવું), CoAP, Zigbee, BLE,
+LoRaWAN (લાંબું અંતર, ઓછી વીજળી), NB-IoT. Smart ખેતી, સ્માર્ટ મીટર,
+ટ્રાફિક.</p></li>
+<li><p><strong>Edge computing:</strong> data ની નજીક processing → ઓછી
+latency, ઓછી bandwidth.</p></li>
+<li><p><strong>HPC:</strong> સમાનાંતર processing, FLOPS માં માપ
+(petaflops/exaflops). <strong>National Supercomputing Mission</strong>
+(2015, MeitY + DST; C-DAC અને IISc), PARAM શ્રેણી. ઉપયોગ: હવામાન આગાહી, દવા
+શોધ.</p></li>
+<li><p><strong>Quantum computing:</strong> <strong>qubit</strong> = 0 અને
+1 નું superposition; entanglement. Quantum communication /
+<strong>QKD</strong> (Quantum Key Distribution): ચોરીછૂપી તરત પકડાય.
+Post-quantum cryptography = quantum હુમલા સામે ટકે તેવી નવી રીતો.
+<strong>National Quantum Mission</strong> (2023 માં મંજૂર, DST).</p></li>
+<li><p><strong>Spatial computing:</strong> <strong>AR</strong> (વાસ્તવિક
+દૃશ્ય પર ડિજિટલ સ્તર), <strong>VR</strong> (સંપૂર્ણ કૃત્રિમ દુનિયા),
+<strong>MR</strong> (બંને ક્રિયાપ્રતિક્રિયા કરે), <strong>Digital
+twin</strong> (વાસ્તવિક વસ્તુનું જીવંત ડિજિટલ મોડલ), GIS. Robotics, 5G/6G,
+ડિજિટલ ઓળખ.</p></li>
+</ul>
+<h2 id="શરટ-ટરક-11">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>"લેબલ છે → Supervised, લેબલ નથી → Unsupervised, ઇનામ →
+Reinforcement".</p></li>
+<li><p>Federated = “<strong>data ઘરે, model મુસાફરીએ</strong>”.</p></li>
+<li><p>AR = ઉમેરે, VR = બદલે, MR = ભેળવે.</p></li>
+</ul>
+<h2 id="પરકટસ-11">પ્રેક્ટિસ</h2>
+<ol type="1">
+<li><p>લેબલ વગરના ડેટામાં જૂથ શોધવા કઈ રીત?</p></li>
+<li><p>LLM ખોટી માહિતી વિશ્વાસથી આપે તેને શું કહેવાય?</p></li>
+<li><p>Bitcoin કયો consensus વાપરે છે?</p></li>
+<li><p>IoT માં હળવો publish/subscribe protocol?</p></li>
+<li><p>Qubit એક સાથે 0 અને 1 હોય તે ગુણધર્મ?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: ઇમર્જિંગ ટેક્નોલૉજી</summary>
+<ol type="1">
+<li><p>Clustering (unsupervised).</p></li>
+<li><p>Hallucination.</p></li>
+<li><p>Proof of Work.</p></li>
+<li><p>MQTT.</p></li>
+<li><p>Superposition.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-વભગ-12-અન-13">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ (વિભાગ 12 અને
+13)</h2>
+<p><a
+class="testbtn" href="tests/b12.html">Emerging
+Technologies અને ICT પ્રવાહો પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="b-13">13. ICT ના તાજેતરના પ્રવાહો</h1>
+<blockquote>
+<p>આ વિભાગ દર મહિને બદલાય છે. અહીં લાંબા સમયના પ્રવાહો છે; પરીક્ષા પહેલાંના 6
+મહિનાના ટેક સમાચાર (MeitY, PIB, અખબાર) જાતે વાંચો.</p>
+</blockquote>
+<ul>
+<li><p><strong>AI દરેક જગ્યાએ:</strong> Generative AI, AI agents, સ્વદેશી
+ભાષા models (IndiaAI Mission, Bhashini), AI નિયમન (EU AI Act).</p></li>
+<li><p><strong>પ્રાયવસી અને ડેટા સુરક્ષા:</strong> DPDP Act 2023 નું અમલીકરણ,
+zero trust, passkeys (password વગર login).</p></li>
+<li><p><strong>નેટવર્ક:</strong> ભારતમાં 5G શરૂઆત ઑક્ટોબર 2022;
+<strong>Bharat 6G Vision</strong> (2023); satellite internet; Wi-Fi
+6/7.</p></li>
+<li><p><strong>સેમીકન્ડક્ટર:</strong> India Semiconductor Mission (2021).
+ગુજરાત કનેક્શન: સાણંદમાં Micron નું એસેમ્બલી-ટેસ્ટિંગ યુનિટ અને ધોલેરામાં Tata નું
+ફેબ.</p></li>
+<li><p><strong>DPI નો વિસ્તાર:</strong> UPI નો વિદેશમાં ઉપયોગ, ONDC,
+Account Aggregator, ABDM (ડિજિટલ આરોગ્ય).</p></li>
+<li><p><strong>Cloud-native અને DevSecOps</strong>, low-code/no-code,
+edge AI, green computing, quantum-safe cryptography.</p></li>
+</ul>
+<h2 id="શરટ-ટરક-12">⚡ શોર્ટ ટ્રિક</h2>
+<ul>
+<li><p>તાજા પ્રશ્નો મોટેભાગે જૂના ખ્યાલ પર જ બને છે (દા.ત. "નવી એપ કયો consensus
+વાપરે છે?"). પહેલાં વિભાગ 1-12 પાકા કરો.</p></li>
+<li><p>મિશનનું નામ + વર્ષ + મંત્રાલય કોષ્ટકમાં લખો (દા.ત. NSM 2015, ISM 2021,
+NQM 2023, IndiaAI 2024).</p></li>
+</ul>
+</main></div><footer>GSSSB Technical Assistant પરીક્ષાની તૈયારી માટે. મફત ઉપયોગ માટે.</footer></body></html>

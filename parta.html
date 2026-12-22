@@ -1,0 +1,583 @@
+<!DOCTYPE html><html lang="gu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ભાગ A: બંધારણ, કરન્ટ અફેર્સ અને કોમ્પ્રિહેન્શન</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&display=swap" rel="stylesheet"><style>:root{--ink:#1f2a44;--acc:#c2410c;--bg:#faf7f2;--card:#fff;--line:#e6dfd3;--mut:#6b6457}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#222;font:17px/1.7 'Hind Vadodara',system-ui,sans-serif}
+a{color:var(--acc)}
+nav.top{position:sticky;top:0;z-index:20;background:var(--ink);display:flex;gap:18px;padding:10px 18px;flex-wrap:wrap}
+nav.top a{color:#fff;text-decoration:none;font-weight:600}nav.top .brand{color:#ffd27a;margin-right:auto}
+.hero{max-width:980px;margin:0 auto;padding:40px 20px 10px}.hero h1{font-size:34px;line-height:1.3;color:var(--ink);margin:0 0 10px}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
+.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:6px 14px;border-radius:8px;font-weight:600}
+.btn.big{padding:12px 22px;font-size:19px}.btn.alt{background:var(--ink)}
+.feat{display:flex;gap:10px;flex-wrap:wrap;list-style:none;padding:0}.feat li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px}
+.tests{max-width:980px;margin:0 auto;padding:10px 20px 40px}.part{grid-column:1/-1;margin:18px 0 0;color:var(--ink)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:12px}
+.card .num{font-weight:700;color:#fff;background:var(--ink);border-radius:50%;min-width:34px;height:34px;display:grid;place-items:center}
+.card .nm{flex:1;font-weight:600;line-height:1.35}.acts{display:flex;flex-direction:column;align-items:center;gap:2px}.lnk{font-size:14px}
+.layout{display:flex;max-width:1200px;margin:0 auto}
+.toc{position:sticky;top:48px;align-self:flex-start;width:260px;max-height:calc(100vh - 60px);overflow:auto;padding:16px;font-size:14px;line-height:1.4;border-right:1px solid var(--line)}
+.toc a{display:block;color:#333;text-decoration:none;padding:3px 0}.toc a:hover{color:var(--acc)}
+.doc{flex:1;min-width:0;padding:20px 28px 60px;max-width:860px}.doc h1{color:var(--ink);line-height:1.3}
+.doc h2{color:var(--ink);border-top:2px solid var(--line);padding-top:18px;margin-top:40px;scroll-margin-top:56px}
+.doc h3{scroll-margin-top:56px}.doc table{border-collapse:collapse;margin:12px 0;display:block;overflow-x:auto}
+.doc td,.doc th{border:1px solid var(--line);padding:6px 10px;vertical-align:top}.doc th{background:#f1ebe0}
+details.ans{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 14px;margin:10px 0}
+details.ans summary{cursor:pointer;font-weight:600;color:var(--ink)}
+a.testbtn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:8px 18px;border-radius:8px;font-weight:600}
+a.testbtn::before{content:"▶ "}
+footer{text-align:center;color:var(--mut);font-size:14px;padding:24px}
+@media(max-width:800px){.toc{display:none}.doc{padding:14px}.hero h1{font-size:26px}}
+</style></head><body><nav class="top"><a class="brand" href="index.html">GSSSB પ્રેક્ટિસ</a><a href="notes.html">રીઝનિંગ-ગણિત</a><a href="parta.html">બંધારણ-કોમ્પ્રિ.</a><a href="partb.html">ભાગ B ટેક્નિકલ</a><a href="index.html#tests">ટેસ્ટ</a></nav><div class="layout"><aside class="toc"><b>વિષયસૂચિ</b><a href="#આ-ડકયમનટ-વશ">આ ડૉક્યુમેન્ટ વિશે</a><a href="#a-1">1. ભારતનું બંધારણ (10 ગુણ)</a><a href="#રજયશસતરન-સકલપન">1.1 રાજ્યશાસ્ત્રની સંકલ્પના</a><a href="#આમખ-preamble">1.2 આમુખ (Preamble)</a><a href="#લકશહ-રષટરવદ-બનસપરદયકત-અધકર-અન-નગરકતવ">1.3 લોકશાહી, રાષ્ટ્રવાદ,
+બિનસાંપ્રદાયિકતા, અધિકાર અને નાગરિકત્વ</a><a href="#બધરણન-ઘડતર-અન-લકષણ">1.4 બંધારણનું ઘડતર અને લક્ષણો</a><a href="#મળભત-અધકર-ફરજ-અન-મરગદરશક-સદધત">1.5 મૂળભૂત અધિકાર, ફરજો અને માર્ગદર્શક
+સિદ્ધાંતો</a><a href="#કનદર-અન-રજય-સતર-ધરસભ-કરબર-અન-નયયતતર">1.6 કેન્દ્ર અને રાજ્ય સ્તરે
+ધારાસભા, કારોબારી અને ન્યાયતંત્ર</a><a href="#સથનક-સવરજયન-સસથઓ">1.7 સ્થાનિક સ્વરાજ્યની સંસ્થાઓ</a><a href="#ભરતમ-પકષ-પદધતન-સવરપ">1.8 ભારતમાં પક્ષ પદ્ધતિનું સ્વરૂપ</a><a href="#ભરતમ-ચટણઓ">1.9 ભારતમાં ચૂંટણીઓ</a><a href="#ભરતય-લકશહ-પડકર-અન-પરતભવ">1.10 ભારતીય લોકશાહી: પડકારો અને
+પ્રતિભાવ</a><a href="#વકસ-અન-લકશહ">1.11 વિકાસ અને લોકશાહી</a><a href="#શરટ-ટરક-બધરણ">⚡ શોર્ટ ટ્રિક: બંધારણ</a><a href="#પરકટસ-બધરણ">પ્રેક્ટિસ: બંધારણ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-બધરણ">1.12 ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ: બંધારણ</a><a href="#a-2">2. કરન્ટ અફેર્સ (10 ગુણ)</a><a href="#શ-વચવ-8-ખન">2.1 શું વાંચવું: 8 ખાનાં</a><a href="#તયરન-રત">2.2 તૈયારીની રીત</a><a href="#પયન-સથર-મહત-ઘણ-વર-પછય">2.3 પાયાની સ્થિર માહિતી (ઘણી વાર
+પુછાય)</a><a href="#શરટ-ટરક-કરનટ-અફરસ">⚡ શોર્ટ ટ્રિક: કરન્ટ અફેર્સ</a><a href="#a-3">3. કોમ્પ્રિહેન્શન: ગુજરાતી (5) + અંગ્રેજી
+(5)</a><a href="#રત-બન-ભષ-મટ">3.1 રીત (બંને ભાષા માટે)</a><a href="#વધન-અન-કરણ-assertion-reason">3.2 વિધાન અને કારણ
+(Assertion-Reason)</a><a href="#અગરજ-મટ-ઝડપ-ટપસ">3.3 અંગ્રેજી માટે ઝડપી ટિપ્સ</a><a href="#પરકટસ-ગજરત-ફકર">પ્રેક્ટિસ: ગુજરાતી ફકરો</a><a href="#practice-english-passage">Practice: English passage</a><a href="#ઓનલઇન-પરકટસ-ટસટ-કમપરહનશન">3.4 ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ: કોમ્પ્રિહેન્શન</a></aside><main class="doc"><h1>ભાગ A: બંધારણ, કરન્ટ અફેર્સ અને કોમ્પ્રિહેન્શન</h1>
+<p>Dec 22, 2026 · @Chintan Ambaliya</p>
+<h2 id="આ-ડકયમનટ-વશ">આ ડૉક્યુમેન્ટ વિશે</h2>
+<p>ભાગ A ના બાકીના ત્રણ વિષયો અહીં છે. રીઝનિંગ અને ગણિત માટે અલગ ડૉક્યુમેન્ટ
+"રીઝનિંગ અને ગણિત: સમજ, ઝડપી રીતો અને પ્રેક્ટિસ" જુઓ.</p>
+<table>
+<colgroup>
+<col style="width: 25%" />
+<col style="width: 18%" />
+<col style="width: 9%" />
+<col style="width: 46%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>વિષય</th>
+<th>પ્રશ્નો</th>
+<th>ગુણ</th>
+<th>વ્યૂહ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ભારતનું બંધારણ</td>
+<td>10</td>
+<td>10</td>
+<td>આર્ટિકલ નંબર, સુધારા અને વર્ષ યાદ કરો; 8-9 ગુણ સહેલાઈથી મળે</td>
+</tr>
+<tr class="even">
+<td>કરન્ટ અફેર્સ</td>
+<td>10</td>
+<td>10</td>
+<td>રોજ 30 મિનિટ અખબાર; છેલ્લા 6-8 મહિનાની ઘટનાઓ</td>
+</tr>
+<tr class="odd">
+<td>કોમ્પ્રિહેન્શન (ગુજરાતી 5 + અંગ્રેજી 5)</td>
+<td>10</td>
+<td>10</td>
+<td>પહેલાં પ્રશ્ન વાંચો, પછી ફકરો; ફકરામાં લખેલું જ સાચું</td>
+</tr>
+</tbody>
+</table>
+<p>ભાગ A માં કુલ 90 માંથી ઓછામાં ઓછા 40% (36 ગુણ) અલગથી જરૂરી છે. આ 30 ગુણ ઓછી
+મહેનતે મળે તેવા છે, તેથી રોજ થોડો સમય આપો.</p>
+<p>દરેક વિષય પછી પ્રેક્ટિસ પ્રશ્નો છે; "જવાબ" પર ક્લિક કરવાથી જવાબ ખૂલશે.</p>
+<h1 id="a-1">1. ભારતનું બંધારણ (10 ગુણ)</h1>
+<h2 id="રજયશસતરન-સકલપન">1.1 રાજ્યશાસ્ત્રની સંકલ્પના</h2>
+<ul>
+<li><p><strong>રાજ્યનાં 4 તત્ત્વો:</strong> વસ્તી, પ્રદેશ, સરકાર, સાર્વભૌમત્વ. એક
+પણ ખૂટે તો રાજ્ય નથી.</p></li>
+<li><p><strong>સરકારનાં 3 અંગ:</strong> ધારાસભા (કાયદો બનાવે), કારોબારી
+(અમલ કરે), ન્યાયતંત્ર (અર્થઘટન કરે). આ <strong>સત્તા વિભાજન</strong>
+(મોન્ટેસ્ક્યૂ).</p></li>
+<li><p><strong>લોકશાહી:</strong> "લોકોની, લોકો વડે, લોકો માટેની સરકાર"
+(અબ્રાહમ લિંકન). પ્રત્યક્ષ (સ્વિટ્ઝર્લૅન્ડ) અને પરોક્ષ/પ્રતિનિધિ (ભારત).</p></li>
+<li><p><strong>શાસનના પ્રકાર:</strong> સંસદીય (ભારત, બ્રિટન: કારોબારી સંસદને
+જવાબદાર) અને પ્રમુખીય (અમેરિકા). <strong>સમવાયી</strong> (કેન્દ્ર + રાજ્ય) અને
+<strong>એકાત્મક</strong>. ભારત: "રાજ્યોનો સંઘ" (Art 1), મજબૂત કેન્દ્રવાળું
+સમવાયતંત્ર.</p></li>
+</ul>
+<h2 id="આમખ-preamble">1.2 આમુખ (Preamble)</h2>
+<ul>
+<li><p>શબ્દો ક્રમમાં: <strong>સાર્વભૌમ, સમાજવાદી, બિનસાંપ્રદાયિક, લોકશાહી,
+પ્રજાસત્તાક</strong>. ટ્રિક: "<strong>સા-સ-બિ-લો-પ્ર</strong>".</p></li>
+<li><p>ઉદ્દેશ: <strong>ન્યાય</strong> (સામાજિક, આર્થિક, રાજકીય),
+<strong>સ્વતંત્રતા</strong> (વિચાર, અભિવ્યક્તિ, માન્યતા, શ્રદ્ધા, ઉપાસના),
+<strong>સમાનતા</strong> (દરજ્જો, તક), <strong>બંધુત્વ</strong> (વ્યક્તિનું ગૌરવ,
+રાષ્ટ્રની એકતા અને અખંડિતતા).</p></li>
+<li><p>42મો સુધારો (1976) ઉમેર્યું: <strong>સમાજવાદી, બિનસાંપ્રદાયિક,
+અખંડિતતા</strong>. આમુખમાં આ એક જ વખત સુધારો થયો છે.</p></li>
+<li><p>આધાર: નહેરુનો <strong>ઉદ્દેશ ઠરાવ</strong> (13 ડિસેમ્બર 1946).</p></li>
+<li><p><strong>કેશવાનંદ ભારતી કેસ (1973):</strong> આમુખ બંધારણનો ભાગ છે; "મૂળભૂત
+માળખું" બદલી ન શકાય. (બેરુબારી 1960 માં ભાગ નથી એમ કહ્યું હતું.)</p></li>
+<li><p>સત્તાનો સ્ત્રોત: "<strong>અમે ભારતના લોકો</strong>". સ્વીકાર તારીખ: 26
+નવેમ્બર 1949 (બંધારણ દિવસ).</p></li>
+</ul>
+<h2 id="લકશહ-રષટરવદ-બનસપરદયકત-અધકર-અન-નગરકતવ">1.3 લોકશાહી, રાષ્ટ્રવાદ,
+બિનસાંપ્રદાયિકતા, અધિકાર અને નાગરિકત્વ</h2>
+<ul>
+<li><p><strong>બિનસાંપ્રદાયિકતા (ભારતીય):</strong> રાજ્યનો કોઈ ધર્મ નહીં, બધા
+ધર્મોને સમાન આદર (સર્વધર્મ સમભાવ). પશ્ચિમમાં ધર્મ અને રાજ્ય સંપૂર્ણ અલગ.</p></li>
+<li><p><strong>રાષ્ટ્રવાદ:</strong> સમાન ઇતિહાસ, સંસ્કૃતિ અને લક્ષ્યથી બનેલી
+એકતાની ભાવના; ભારતમાં "વિવિધતામાં એકતા".</p></li>
+<li><p><strong>અધિકાર:</strong> કુદરતી, નૈતિક અને કાનૂની. બંધારણમાં લખેલા અને
+ન્યાયાલય દ્વારા રક્ષિત તે <strong>મૂળભૂત અધિકાર</strong>.</p></li>
+<li><p><strong>નાગરિકત્વ:</strong> ભાગ II, <strong>અનુચ્છેદ 5 થી
+11</strong>. નાગરિકત્વ અધિનિયમ <strong>1955</strong>. ભારતમાં <strong>એકલ
+નાગરિકત્વ</strong> (બ્રિટન પરથી). મેળવવાની 5 રીત: જન્મ, વંશ, નોંધણી, દેશીયકરણ
+(naturalisation), પ્રદેશ જોડાણ. Art 11: સંસદને નાગરિકત્વ અંગે કાયદો બનાવવાની
+સત્તા.</p></li>
+</ul>
+<h2 id="બધરણન-ઘડતર-અન-લકષણ">1.4 બંધારણનું ઘડતર અને લક્ષણો</h2>
+<ul>
+<li><p>બંધારણ સભાની પ્રથમ બેઠક <strong>9 ડિસેમ્બર 1946</strong>; કામચલાઉ
+અધ્યક્ષ <strong>ડૉ. સચ્ચિદાનંદ સિંહા</strong>; કાયમી અધ્યક્ષ <strong>ડૉ. રાજેન્દ્ર
+પ્રસાદ</strong> (11 ડિસેમ્બર 1946).</p></li>
+<li><p>મુસદ્દા સમિતિ (29 ઑગસ્ટ 1947): અધ્યક્ષ <strong>ડૉ. બી. આર.
+આંબેડકર</strong>.</p></li>
+<li><p>સમય: <strong>2 વર્ષ 11 મહિના 18 દિવસ</strong>. સ્વીકાર 26-11-1949,
+અમલ <strong>26-01-1950</strong> (પ્રજાસત્તાક દિન).</p></li>
+<li><p>મૂળ બંધારણ: <strong>395 અનુચ્છેદ, 22 ભાગ, 8 અનુસૂચિ</strong>. હાલ
+<strong>12 અનુસૂચિ</strong>.</p></li>
+<li><p>વિશ્વનું સૌથી લાંબું લેખિત બંધારણ; કઠોર અને લચીલું બંનેનું મિશ્રણ; સંસદીય શાસન;
+સ્વતંત્ર ન્યાયતંત્ર; સાર્વત્રિક પુખ્ત મતાધિકાર.</p></li>
+<li><p><strong>સ્ત્રોત (ખૂબ પુછાય):</strong></p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>દેશ / કાયદો</th>
+<th>શું લીધું</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ભારત સરકાર અધિનિયમ 1935</td>
+<td>સૌથી વધુ: સમવાયી માળખું, રાજ્યપાલ, કટોકટી</td>
+</tr>
+<tr class="even">
+<td>બ્રિટન</td>
+<td>સંસદીય શાસન, કાયદાનું શાસન, એકલ નાગરિકત્વ, દ્વિગૃહી સંસદ</td>
+</tr>
+<tr class="odd">
+<td>અમેરિકા</td>
+<td>મૂળભૂત અધિકાર, ન્યાયિક સમીક્ષા, ઉપરાષ્ટ્રપતિ, મહાભિયોગ</td>
+</tr>
+<tr class="even">
+<td>આયર્લૅન્ડ</td>
+<td>રાજ્યનીતિના માર્ગદર્શક સિદ્ધાંતો, રાજ્યસભામાં નામાંકન</td>
+</tr>
+<tr class="odd">
+<td>કેનેડા</td>
+<td>મજબૂત કેન્દ્રવાળું સમવાયતંત્ર, શેષ સત્તા કેન્દ્રને</td>
+</tr>
+<tr class="even">
+<td>સોવિયેત સંઘ (રશિયા)</td>
+<td>મૂળભૂત ફરજો</td>
+</tr>
+<tr class="odd">
+<td>ઑસ્ટ્રેલિયા</td>
+<td>સંયુક્ત (સમવર્તી) યાદી</td>
+</tr>
+<tr class="even">
+<td>જર્મની (વાઇમર)</td>
+<td>કટોકટીમાં મૂળભૂત અધિકાર સ્થગિત</td>
+</tr>
+<tr class="odd">
+<td>દક્ષિણ આફ્રિકા</td>
+<td>બંધારણ સુધારાની પદ્ધતિ</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>ટ્રિક: "<strong>અમે-અધિકાર, આયર-માર્ગદર્શન,
+રશિયા-ફરજ</strong>".</p></li>
+</ul>
+<h2 id="મળભત-અધકર-ફરજ-અન-મરગદરશક-સદધત">1.5 મૂળભૂત અધિકાર, ફરજો અને માર્ગદર્શક
+સિદ્ધાંતો</h2>
+<p><strong>મૂળભૂત અધિકાર (ભાગ III, Art 12-35), હાલ 6:</strong></p>
+<table>
+<colgroup>
+<col style="width: 47%" />
+<col style="width: 52%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>અધિકાર</th>
+<th>અનુચ્છેદ</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>સમાનતા</td>
+<td>14-18 (Art 17: અસ્પૃશ્યતા નાબૂદ)</td>
+</tr>
+<tr class="even">
+<td>સ્વતંત્રતા</td>
+<td>19-22 (Art 21: જીવન અને વ્યક્તિગત સ્વતંત્રતા; Art 21A: 6-14 વર્ષ મફત શિક્ષણ,
+86મો સુધારો 2002)</td>
+</tr>
+<tr class="odd">
+<td>શોષણ વિરુદ્ધ</td>
+<td>23-24 (Art 24: 14 વર્ષથી નાના બાળકને જોખમી કામ નહીં)</td>
+</tr>
+<tr class="even">
+<td>ધાર્મિક સ્વતંત્રતા</td>
+<td>25-28</td>
+</tr>
+<tr class="odd">
+<td>સાંસ્કૃતિક અને શૈક્ષણિક</td>
+<td>29-30</td>
+</tr>
+<tr class="even">
+<td>બંધારણીય ઉપચાર</td>
+<td>32 (આંબેડકર: "બંધારણનું હૃદય અને આત્મા")</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>મિલકતનો અધિકાર <strong>44મા સુધારા (1978)</strong> થી મૂળભૂત
+અધિકારમાંથી દૂર; હવે <strong>Art 300A</strong> માં કાનૂની અધિકાર.</p></li>
+<li><p><strong>5 રિટ:</strong> હેબિયસ કોર્પસ (શરીર હાજર કરો), મેન્ડેમસ (ફરજ
+બજાવો), પ્રોહિબિશન (નીચલી અદાલત રોકો), સર્ટિઓરરી (કેસ ઉપર મંગાવો), ક્વો
+વોરન્ટો (કયા અધિકારથી હોદ્દો?). સુપ્રીમ કોર્ટ: Art 32; હાઈકોર્ટ: <strong>Art
+226</strong> (હાઈકોર્ટની સત્તા વધુ વ્યાપક).</p></li>
+</ul>
+<p><strong>રાજ્યનીતિના માર્ગદર્શક સિદ્ધાંતો (ભાગ IV, Art 36-51):</strong>
+આયર્લૅન્ડ પરથી; અદાલતમાં લાગુ કરાવી ન શકાય, પણ શાસન માટે મૂળભૂત. મહત્વના: Art 40
+ગ્રામ પંચાયત, Art 44 સમાન નાગરિક ધારો, Art 45 6 વર્ષથી નાના બાળકોની સંભાળ,
+Art 48A પર્યાવરણ, Art 50 ન્યાયતંત્ર અને કારોબારી અલગ, Art 51 આંતરરાષ્ટ્રીય
+શાંતિ.</p>
+<p><strong>મૂળભૂત ફરજો (ભાગ IVA, Art 51A):</strong> <strong>42મો સુધારો
+1976</strong>, <strong>સ્વર્ણસિંહ સમિતિ</strong>ની ભલામણ; મૂળ 10, હવે
+<strong>11</strong> (86મા સુધારા 2002થી: માતા-પિતા 6-14 વર્ષના બાળકને
+શિક્ષણની તક આપે).</p>
+<p>ટ્રિક: "<strong>અધિકાર-અમેરિકા-ભાગ 3, સિદ્ધાંત-આયર્લૅન્ડ-ભાગ 4,
+ફરજ-રશિયા-4A</strong>".</p>
+<h2 id="કનદર-અન-રજય-સતર-ધરસભ-કરબર-અન-નયયતતર">1.6 કેન્દ્ર અને રાજ્ય સ્તરે
+ધારાસભા, કારોબારી અને ન્યાયતંત્ર</h2>
+<p><strong>કેન્દ્ર:</strong></p>
+<ul>
+<li><p><strong>રાષ્ટ્રપતિ (Art 52):</strong> ચૂંટણી: સંસદના બંને ગૃહો અને રાજ્યોની
+વિધાનસભાઓ (દિલ્હી, પુડુચેરી સહિત) ના <strong>ચૂંટાયેલા</strong> સભ્યો. ઉંમર 35,
+મુદત 5 વર્ષ, મહાભિયોગ Art 61. વટહુકમ Art 123.</p></li>
+<li><p><strong>ઉપરાષ્ટ્રપતિ (Art 63):</strong> રાજ્યસભાના હોદ્દાની રૂએ
+સભાપતિ; બંને ગૃહોના <strong>બધા</strong> સભ્યો ચૂંટે.</p></li>
+<li><p><strong>વડાપ્રધાન અને મંત્રીમંડળ (Art 74-75):</strong> મંત્રીમંડળ
+<strong>લોકસભાને</strong> સામૂહિક રીતે જવાબદાર. મંત્રીઓની સંખ્યા લોકસભાના
+<strong>15%</strong> થી વધુ નહીં (91મો સુધારો 2003).</p></li>
+<li><p><strong>સંસદ (Art 79):</strong> રાષ્ટ્રપતિ + લોકસભા + રાજ્યસભા.
+લોકસભા: ઉમેદવાર ઉંમર 25, મુદત 5 વર્ષ, હાલ 543 બેઠક. રાજ્યસભા: ઉંમર 30, કાયમી
+ગૃહ, દર 2 વર્ષે ⅓ નિવૃત્ત, સભ્યની મુદત 6 વર્ષ, મહત્તમ 250 (12 નામાંકિત).</p></li>
+<li><p><strong>નાણાં ખરડો (Art 110):</strong> ફક્ત લોકસભામાં રજૂ; રાજ્યસભા 14
+દિવસ જ રોકી શકે. <strong>સંયુક્ત બેઠક (Art 108):</strong> અધ્યક્ષ લોકસભાના
+સ્પીકર (નાણાં ખરડા માટે સંયુક્ત બેઠક નહીં).</p></li>
+<li><p><strong>સુપ્રીમ કોર્ટ (Art 124):</strong> નિવૃત્તિ 65 વર્ષ. મૂળ
+અધિકારક્ષેત્ર Art 131, સલાહકારી Art 143.</p></li>
+</ul>
+<p><strong>રાજ્ય:</strong></p>
+<ul>
+<li><p>રાજ્યપાલ (Art 153), રાષ્ટ્રપતિ નિમણૂક કરે, ઉંમર 35. મુખ્યમંત્રી Art 164.
+હાઈકોર્ટ Art 214, ન્યાયાધીશ નિવૃત્તિ 62.</p></li>
+<li><p><strong>ગુજરાત:</strong> એકગૃહી ધારાસભા, વિધાનસભા <strong>182
+બેઠક</strong>; ગુજરાત રાજ્યની રચના <strong>1 મે 1960</strong>; રાજધાની
+ગાંધીનગર.</p></li>
+</ul>
+<p>ટ્રિક (ઉંમર): “<strong>25 લોક, 30 રાજ્ય, 35 રાષ્ટ્ર/રાજ્યપાલ</strong>”;
+નિવૃત્તિ: “<strong>SC 65, HC 62</strong>”.</p>
+<h2 id="સથનક-સવરજયન-સસથઓ">1.7 સ્થાનિક સ્વરાજ્યની સંસ્થાઓ</h2>
+<ul>
+<li><p><strong>બળવંતરાય મહેતા સમિતિ (1957):</strong> ત્રિસ્તરીય પંચાયતી રાજ
+(ગ્રામ, તાલુકા, જિલ્લા). બળવંતરાય મહેતા પછી ગુજરાતના બીજા મુખ્યમંત્રી
+બન્યા.</p></li>
+<li><p>પ્રથમ પંચાયતી રાજ: <strong>નાગૌર, રાજસ્થાન, 2 ઑક્ટોબર
+1959</strong>.</p></li>
+<li><p><strong>73મો સુધારો (1992):</strong> પંચાયત, ભાગ IX, <strong>11મી
+અનુસૂચિ (29 વિષયો)</strong>, અમલ 24 એપ્રિલ 1993 (રાષ્ટ્રીય પંચાયતી રાજ દિવસ).
+ગ્રામસભા Art 243A.</p></li>
+<li><p><strong>74મો સુધારો (1992):</strong> નગરપાલિકા, ભાગ IXA,
+<strong>12મી અનુસૂચિ (18 વિષયો)</strong>.</p></li>
+<li><p>મહિલાઓ માટે ઓછામાં ઓછી ⅓ અનામત; ચૂંટણી દર 5 વર્ષે; <strong>રાજ્ય ચૂંટણી પંચ
+(Art 243K)</strong>; <strong>રાજ્ય નાણાં પંચ (Art 243I)</strong> દર 5
+વર્ષે.</p></li>
+<li><p>ટ્રિક: “<strong>73-ગામ-11-29, 74-શહેર-12-18</strong>”.</p></li>
+</ul>
+<h2 id="ભરતમ-પકષ-પદધતન-સવરપ">1.8 ભારતમાં પક્ષ પદ્ધતિનું સ્વરૂપ</h2>
+<ul>
+<li><p>ભારત: <strong>બહુપક્ષીય પદ્ધતિ</strong>. 1952-1967: એક પક્ષ પ્રભુત્વ
+("કોંગ્રેસ પદ્ધતિ", રજની કોઠારી). 1989 પછી ગઠબંધન યુગ, પ્રાદેશિક પક્ષોનું મહત્ત્વ
+વધ્યું.</p></li>
+<li><p>પક્ષોની માન્યતા: <strong>ચૂંટણી પંચ</strong> રાષ્ટ્રીય / રાજ્ય પક્ષ તરીકે
+માન્યતા અને પ્રતીક આપે.</p></li>
+<li><p><strong>પક્ષાંતર વિરોધી કાયદો:</strong> <strong>10મી
+અનુસૂચિ</strong>, <strong>52મો સુધારો 1985</strong>; નિર્ણય ગૃહના અધ્યક્ષ/સ્પીકર
+કરે. 91મા સુધારા (2003) એ “⅓ ભાગલા” ની છૂટ દૂર કરી; હવે ⅔ સભ્યોનું વિલીનીકરણ જ
+માન્ય.</p></li>
+</ul>
+<h2 id="ભરતમ-ચટણઓ">1.9 ભારતમાં ચૂંટણીઓ</h2>
+<ul>
+<li><p><strong>ચૂંટણી પંચ: Art 324</strong>; સ્થાપના 25 જાન્યુઆરી 1950
+(રાષ્ટ્રીય મતદાતા દિવસ). મુખ્ય ચૂંટણી કમિશનરને સુપ્રીમ કોર્ટના ન્યાયાધીશ જેવી રીતે જ
+હટાવી શકાય.</p></li>
+<li><p>સાર્વત્રિક પુખ્ત મતાધિકાર Art 326. મતદાન વય 21 થી
+<strong>18</strong>: <strong>61મો સુધારો (1988)</strong>.</p></li>
+<li><p>પ્રથમ સામાન્ય ચૂંટણી <strong>1951-52</strong>. પ્રથમ મુખ્ય ચૂંટણી કમિશનર
+<strong>સુકુમાર સેન</strong>.</p></li>
+<li><p><strong>EVM</strong> પ્રથમ ઉપયોગ 1982 (કેરળ, પરવુર);
+<strong>NOTA</strong> 2013 (સુપ્રીમ કોર્ટ ચુકાદો); <strong>VVPAT</strong>
+મતની કાગળ ચકાસણી.</p></li>
+<li><p><strong>લોકપ્રતિનિધિત્વ અધિનિયમ</strong> 1950 (મતદાર યાદી, બેઠક) અને
+1951 (ચૂંટણી સંચાલન, ગેરલાયકાત). આદર્શ આચારસંહિતા ચૂંટણી જાહેર થતાં લાગુ.</p></li>
+<li><p>પદ્ધતિ: લોકસભા/વિધાનસભા: <strong>First Past the Post</strong>.
+રાષ્ટ્રપતિ, રાજ્યસભા: <strong>પ્રમાણસર પ્રતિનિધિત્વ, એકલ સંક્રમણીય
+મત</strong>.</p></li>
+</ul>
+<h2 id="ભરતય-લકશહ-પડકર-અન-પરતભવ">1.10 ભારતીય લોકશાહી: પડકારો અને
+પ્રતિભાવ</h2>
+<ul>
+<li><p><strong>પડકારો:</strong> જાતિવાદ, કોમવાદ, પ્રાદેશિકવાદ, ભ્રષ્ટાચાર,
+રાજકારણનું ગુનાહિતકરણ, નાણાંનો પ્રભાવ, ગરીબી અને નિરક્ષરતા, ખોટી
+માહિતી.</p></li>
+<li><p><strong>પ્રતિભાવ:</strong> માહિતી અધિકાર અધિનિયમ
+<strong>2005</strong>, લોકપાલ અને લોકાયુક્ત અધિનિયમ <strong>2013</strong>,
+ચૂંટણી સુધારા (ઉમેદવારની ગુનાહિત/મિલકત જાહેરાત, NOTA, VVPAT), વિકેન્દ્રીકરણ
+(73-74મો સુધારો), ન્યાયિક સક્રિયતા અને જાહેર હિતની અરજી (PIL), ઈ-ગવર્નન્સ દ્વારા
+પારદર્શિતા.</p></li>
+</ul>
+<h2 id="વકસ-અન-લકશહ">1.11 વિકાસ અને લોકશાહી</h2>
+<ul>
+<li><p><strong>કલ્યાણ રાજ્ય:</strong> આમુખ અને માર્ગદર્શક સિદ્ધાંતો
+સામાજિક-આર્થિક ન્યાયનું લક્ષ્ય આપે છે.</p></li>
+<li><p><strong>સર્વસમાવેશક વિકાસ:</strong> ફક્ત આર્થિક વૃદ્ધિ નહીં, પણ શિક્ષણ,
+આરોગ્ય, રોજગાર અને ભાગીદારી. માપ: <strong>માનવ વિકાસ સૂચકાંક (HDI)</strong>:
+આયુષ્ય, શિક્ષણ, આવક (UNDP).</p></li>
+<li><p>અધિકાર આધારિત કાયદા: <strong>મનરેગા 2005</strong> (100 દિવસ
+રોજગારની ગેરંટી), <strong>શિક્ષણ અધિકાર 2009</strong> (અમલ 2010),
+<strong>રાષ્ટ્રીય ખાદ્ય સુરક્ષા 2013</strong>.</p></li>
+<li><p>લોકશાહી વિકાસને જવાબદાર બનાવે છે (ચૂંટણી, RTI, સામાજિક ઑડિટ), અને વિકાસ
+લોકશાહીને મજબૂત કરે છે (શિક્ષિત, જાગૃત નાગરિક).</p></li>
+</ul>
+<h2 id="શરટ-ટરક-બધરણ">⚡ શોર્ટ ટ્રિક: બંધારણ</h2>
+<ul>
+<li><p><strong>આંકડા યાદ રાખવા:</strong> 395-22-8 (મૂળ), 2-11-18 (સમય),
+1946-1949-1950.</p></li>
+<li><p><strong>સુધારા જોડી:</strong> 42 (1976, "મિની બંધારણ", આમુખ + ફરજો),
+44 (1978, મિલકત), 52 (1985, પક્ષાંતર), 61 (1988, 18 વર્ષ મત), 73/74 (1992,
+સ્થાનિક), 86 (2002, શિક્ષણ), 91 (2003, 15% મંત્રી), 101 (2016,
+GST).</p></li>
+<li><p><strong>અનુચ્છેદ જોડી:</strong> 14 સમાનતા, 17 અસ્પૃશ્યતા, 21 જીવન, 21A
+શિક્ષણ, 32 ઉપચાર, 44 UCC, 51A ફરજ, 110 નાણાં ખરડો, 123 વટહુકમ, 226 HC રિટ,
+280 નાણાં પંચ, 312 અખિલ ભારતીય સેવા, 324 ચૂંટણી પંચ, 352/356/360 કટોકટી
+(રાષ્ટ્રીય / રાજ્યમાં રાષ્ટ્રપતિ શાસન / નાણાકીય).</p></li>
+<li><p><strong>વિકલ્પ ખોટા પાડવા:</strong> "માર્ગદર્શક સિદ્ધાંત અદાલતમાં લાગુ
+થાય" જેવું વાક્ય હંમેશાં ખોટું; "રાજ્યસભા વિસર્જન" ખોટું (કાયમી ગૃહ).</p></li>
+</ul>
+<h2 id="પરકટસ-બધરણ">પ્રેક્ટિસ: બંધારણ</h2>
+<ol type="1">
+<li><p>આમુખમાં "સમાજવાદી" અને "બિનસાંપ્રદાયિક" શબ્દો કયા સુધારાથી
+ઉમેરાયા?</p></li>
+<li><p>મૂળભૂત ફરજોનો વિચાર કયા દેશના બંધારણમાંથી લેવાયો?</p></li>
+<li><p>"બંધારણનું હૃદય અને આત્મા" કયા અનુચ્છેદને કહેવાયો?</p></li>
+<li><p>પંચાયતી રાજ સંબંધિત અનુસૂચિ અને તેમાં કેટલા વિષયો છે?</p></li>
+<li><p>મતદાન વય 21 થી 18 કયા સુધારાથી થઈ?</p></li>
+<li><p>રાજ્યસભાના હોદ્દાની રૂએ સભાપતિ કોણ હોય છે?</p></li>
+<li><p>બંધારણ સભાના કાયમી અધ્યક્ષ કોણ હતા?</p></li>
+<li><p>પક્ષાંતર વિરોધી જોગવાઈ કઈ અનુસૂચિમાં છે?</p></li>
+<li><p>કયો રિટ "શરીર હાજર કરો" એવો અર્થ ધરાવે છે?</p></li>
+<li><p>ચૂંટણી પંચ કયા અનુચ્છેદ હેઠળ છે?</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: બંધારણ</summary>
+<ol type="1">
+<li><p>42મો સુધારો, 1976.</p></li>
+<li><p>સોવિયેત સંઘ (રશિયા).</p></li>
+<li><p>Art 32, બંધારણીય ઉપચારનો અધિકાર.</p></li>
+<li><p>11મી અનુસૂચિ, 29 વિષયો.</p></li>
+<li><p>61મો સુધારો, 1988.</p></li>
+<li><p>ઉપરાષ્ટ્રપતિ.</p></li>
+<li><p>ડૉ. રાજેન્દ્ર પ્રસાદ.</p></li>
+<li><p>10મી અનુસૂચિ (52મો સુધારો 1985).</p></li>
+<li><p>હેબિયસ કોર્પસ.</p></li>
+<li><p>Art 324.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-બધરણ">1.12 ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ: બંધારણ</h2>
+<p>4 પ્રકાર: આમુખ-ઘડતર-નાગરિકત્વ, અધિકાર-ફરજ-સિદ્ધાંત, કેન્દ્ર-રાજ્ય તંત્ર, સ્થાનિક
+સ્વરાજ-ચૂંટણી-લોકશાહી. દરેક વખતે પ્રશ્નો અને વિકલ્પોનો ક્રમ બદલાય, ટાઇમર, +1 /
+−0.25 ગુણ અને સમજૂતી.</p>
+<p><a
+class="testbtn" href="tests/c1.html">ભારતનું
+બંધારણ પ્રેક્ટિસ ટેસ્ટ</a></p>
+<h1 id="a-2">2. કરન્ટ અફેર્સ (10 ગુણ)</h1>
+<blockquote>
+<p>નોંધ: આ વિભાગમાં તૈયારીની રીત અને લાંબા સમય સુધી ન બદલાતી પાયાની માહિતી છે.
+તાજા સમાચાર (છેલ્લા 6-8 મહિના) અખબાર કે સરકારી સ્ત્રોતમાંથી જાતે વાંચવા પડશે,
+કારણ કે તે સતત બદલાય છે.</p>
+</blockquote>
+<h2 id="શ-વચવ-8-ખન">2.1 શું વાંચવું: 8 ખાનાં</h2>
+<table>
+<colgroup>
+<col style="width: 42%" />
+<col style="width: 57%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>ખાનું</th>
+<th>શું નોંધવું</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>ગુજરાત</td>
+<td>નવી યોજનાઓ, નીતિઓ, પુરસ્કાર, સમિટ, નવા જિલ્લા/મહાનગરપાલિકા, રમતગમત</td>
+</tr>
+<tr class="even">
+<td>ભારત</td>
+<td>કેન્દ્રની યોજનાઓ, બજેટ, નવા કાયદા/બિલ, નિમણૂક (CJI, CEC, RBI ગવર્નર,
+સેનાધ્યક્ષ)</td>
+</tr>
+<tr class="odd">
+<td>આંતરરાષ્ટ્રીય</td>
+<td>સમિટ (G20, BRICS, SCO, COP), સંસ્થાઓના વડા, ભારતના કરાર</td>
+</tr>
+<tr class="even">
+<td>અર્થતંત્ર</td>
+<td>RBI રેપો રેટ, GDP અંદાજ, UPI આંકડા</td>
+</tr>
+<tr class="odd">
+<td>વિજ્ઞાન-ટેક</td>
+<td>ISRO મિશન, AI/ડિજિટલ ઇન્ડિયા પહેલ (ભાગ B સાથે પણ જોડાય છે)</td>
+</tr>
+<tr class="even">
+<td>રમતગમત</td>
+<td>ઓલિમ્પિક, ક્રિકેટ, ચેસ, વિજેતા અને સ્થળ</td>
+</tr>
+<tr class="odd">
+<td>પુરસ્કાર</td>
+<td>ભારત રત્ન, પદ્મ, નોબેલ, જ્ઞાનપીઠ, ખેલ રત્ન</td>
+</tr>
+<tr class="even">
+<td>દિવસો અને સૂચકાંક</td>
+<td>મહત્વના દિવસ અને થીમ, વૈશ્વિક રેન્કિંગમાં ભારતનો ક્રમ</td>
+</tr>
+</tbody>
+</table>
+<h2 id="તયરન-રત">2.2 તૈયારીની રીત</h2>
+<ul>
+<li><p>રોજ 30 મિનિટ: એક ગુજરાતી અખબાર + PIB (pib.gov.in) ના મુખ્ય
+સમાચાર.</p></li>
+<li><p>દરેક સમાચારમાંથી ફક્ત <strong>કોણ, શું, ક્યાં, ક્યારે, આંકડો</strong> એક
+લીટીમાં નોંધો.</p></li>
+<li><p>અઠવાડિયે એક વાર નોંધ ફરી વાંચો; મહિનાના અંતે કોઈ પણ માસિક કરન્ટ અફેર્સ
+PDF / ગુજરાત પાક્ષિકથી ખાલી જગ્યા ભરો.</p></li>
+<li><p>પરીક્ષા પહેલાંના 10 દિવસ: ફક્ત તમારી એક-લીટી નોંધ જ ફરી વાંચો.</p></li>
+</ul>
+<h2 id="પયન-સથર-મહત-ઘણ-વર-પછય">2.3 પાયાની સ્થિર માહિતી (ઘણી વાર
+પુછાય)</h2>
+<ul>
+<li><p>ગુજરાત: સ્થાપના <strong>1 મે 1960</strong>, પ્રથમ મુખ્યમંત્રી <strong>ડૉ.
+જીવરાજ મહેતા</strong>, સૌથી લાંબો દરિયાકિનારો (આશરે 1600 કિમી), વિધાનસભા
+182 બેઠક, લોકસભા 26, રાજ્યસભા 11 બેઠક.</p></li>
+<li><p>મુખ્ય સંસ્થાઓનાં મુખ્યમથક: UN (ન્યૂ યોર્ક), WHO (જિનીવા), WTO (જિનીવા), IMF
+અને વિશ્વ બેંક (વૉશિંગ્ટન DC), UNESCO (પેરિસ), ISRO (બેંગલુરુ).</p></li>
+<li><p>ગુજરાતમાં: GIFT City (ગાંધીનગર), સ્ટેચ્યુ ઑફ યુનિટી (કેવડિયા, એકતા નગર),
+વાઇબ્રન્ટ ગુજરાત સમિટ (2003થી), ધોળાવીરા અને રાણી કી વાવ, ચાંપાનેર, અમદાવાદ:
+UNESCO વિશ્વ ધરોહર.</p></li>
+</ul>
+<h2 id="શરટ-ટરક-કરનટ-અફરસ">⚡ શોર્ટ ટ્રિક: કરન્ટ અફેર્સ</h2>
+<ul>
+<li><p>વિકલ્પમાં ગુજરાત/ભારત સાથે જોડાયેલો જવાબ હોય તો તેને પહેલાં ચકાસો; પ્રશ્ન
+ગુજરાતની પરીક્ષા માટે બને છે.</p></li>
+<li><p>અજાણ્યા પ્રશ્નમાં 50-50 થી વધુ ખાતરી ન હોય તો છોડો: −0.25 ગુણ લાગે
+છે.</p></li>
+<li><p>આંકડા ગોળ યાદ રાખો (જેમ કે "આશરે 7%"), વિકલ્પો સામાન્ય રીતે દૂર-દૂર હોય
+છે.</p></li>
+</ul>
+<h1 id="a-3">3. કોમ્પ્રિહેન્શન: ગુજરાતી (5) + અંગ્રેજી
+(5)</h1>
+<h2 id="રત-બન-ભષ-મટ">3.1 રીત (બંને ભાષા માટે)</h2>
+<ol type="1">
+<li><p><strong>પહેલાં પ્રશ્નો વાંચો</strong>, પછી ફકરો. શું શોધવાનું છે તે ખબર હોય
+તો ફકરો ઝડપથી વંચાય.</p></li>
+<li><p>ફકરાનો <strong>મુખ્ય વિચાર</strong> પહેલા અને છેલ્લા વાક્યમાં હોય છે;
+શીર્ષકના પ્રશ્ન માટે ત્યાં જ જુઓ.</p></li>
+<li><p>જવાબ <strong>ફકરામાં લખેલું</strong> હોય તે જ સાચું; તમારું પોતાનું જ્ઞાન
+ઉમેરશો નહીં.</p></li>
+<li><p>"હંમેશાં", "ક્યારેય નહીં", "ફક્ત", always, never, only જેવા અતિશય શબ્દવાળા
+વિકલ્પો મોટાભાગે ખોટા.</p></li>
+<li><p><strong>અનુમાન (inference)</strong> પ્રશ્નમાં: ફકરા પરથી સીધું નીકળતું,
+પણ શબ્દશઃ ન લખેલું હોય તેવું પસંદ કરો.</p></li>
+<li><p><strong>શબ્દાર્થ</strong> પ્રશ્નમાં: શબ્દ જે વાક્યમાં છે ત્યાં દરેક વિકલ્પ મૂકીને
+વાંચો.</p></li>
+</ol>
+<h2 id="વધન-અન-કરણ-assertion-reason">3.2 વિધાન અને કારણ
+(Assertion-Reason)</h2>
+<p>સામાન્ય વિકલ્પો:</p>
+<ul>
+<li><p>(A) A અને R બંને સાચાં, અને R એ A નું સાચું કારણ છે.</p></li>
+<li><p>(B) A અને R બંને સાચાં, પણ R એ A નું સાચું કારણ નથી.</p></li>
+<li><p>(C) A સાચું, R ખોટું.</p></li>
+<li><p>(D) A ખોટું, R સાચું.</p></li>
+</ul>
+<p>રીત: પહેલાં A અને R ને અલગ-અલગ સાચું/ખોટું તપાસો. બંને સાચાં હોય તો જ
+“<strong>A, કારણ કે R</strong>” વાંચીને જુઓ કે અર્થ બેસે છે કે નહીં.</p>
+<h2 id="અગરજ-મટ-ઝડપ-ટપસ">3.3 અંગ્રેજી માટે ઝડપી ટિપ્સ</h2>
+<ul>
+<li><p><strong>Main idea / title:</strong> the option that covers the
+whole passage, not one detail.</p></li>
+<li><p><strong>Tone:</strong> look at adjectives (critical, optimistic,
+neutral, sarcastic).</p></li>
+<li><p><strong>Vocabulary in context:</strong> replace the word with
+each option in the sentence.</p></li>
+<li><p><strong>Not true / EXCEPT questions:</strong> tick each option
+against the passage; the one you cannot find is the answer.</p></li>
+</ul>
+<h2 id="પરકટસ-ગજરત-ફકર">પ્રેક્ટિસ: ગુજરાતી ફકરો</h2>
+<p>ગુજરાતના ગામડાંઓમાં ડિજિટલ સેવાઓ પહોંચવાથી નાગરિકોનું જીવન સરળ બન્યું છે. પહેલાં
+જમીનના રેકોર્ડ કે જન્મના દાખલા માટે તાલુકા કચેરીના ઘણા ધક્કા ખાવા પડતા. હવે ગ્રામ
+પંચાયતના કેન્દ્ર પરથી જ ઘણી સેવાઓ મળે છે. જોકે, ઇન્ટરનેટની ધીમી ગતિ અને ડિજિટલ
+સાક્ષરતાનો અભાવ હજી મોટા પડકાર છે. જો આ બે પ્રશ્નો ઉકેલાય, તો ડિજિટલ સેવાઓનો
+લાભ છેવાડાના માણસ સુધી પહોંચી શકે.</p>
+<ol type="1">
+<li><p>ફકરાનું યોગ્ય શીર્ષક કયું? (a) ગામડાંમાં ડિજિટલ સેવાઓ: લાભ અને પડકાર (b)
+તાલુકા કચેરીનો ઇતિહાસ (c) ઇન્ટરનેટની શોધ (d) જમીન રેકોર્ડના નિયમો</p></li>
+<li><p>ફકરા મુજબ મોટો પડકાર કયો? (a) વીજળીનો અભાવ (b) ધીમું ઇન્ટરનેટ અને
+ડિજિટલ સાક્ષરતાનો અભાવ (c) કર્મચારીઓની અછત (d) ઊંચી ફી</p></li>
+<li><p>"છેવાડાનો માણસ" એટલે? (a) સૌથી શ્રીમંત વ્યક્તિ (b) સમાજના સૌથી છેલ્લા,
+વંચિત વ્યક્તિ (c) સરકારી અધિકારી (d) શહેરનો નાગરિક</p></li>
+</ol>
+<h2 id="practice-english-passage">Practice: English passage</h2>
+<p>Cloud computing allows government departments to rent computing power
+instead of buying and maintaining their own servers. This reduces
+upfront costs and lets services scale quickly during peak demand, such
+as during exam results or tax deadlines. However, departments must
+ensure that sensitive citizen data is stored securely and, where
+required, within national borders. Careful planning is therefore as
+important as the technology itself.</p>
+<ol start="4" type="1">
+<li><p>What is the main advantage of cloud computing mentioned? (a) It
+removes all security risks (b) It reduces upfront costs and scales
+quickly (c) It needs no planning (d) It works only during tax
+deadlines</p></li>
+<li><p>The word “peak” in the passage most nearly means: (a) lowest (b)
+highest (c) average (d) hidden</p></li>
+<li><p>Which statement can be inferred? (a) Technology alone guarantees
+success (b) Data location can be a legal requirement (c) Servers are
+never bought by governments (d) Cloud services cannot scale</p></li>
+</ol>
+<details class="ans"><summary>જવાબ: કોમ્પ્રિહેન્શન</summary>
+<ol type="1">
+<li><p>(a) આખા ફકરાનો વિચાર: લાભ અને પડકાર બંને.</p></li>
+<li><p>(b) ફકરામાં સીધું લખેલું છે.</p></li>
+<li><p>(b) સમાજના છેલ્લા, વંચિત વ્યક્તિ.</p></li>
+<li><p>(b) “reduces upfront costs and lets services scale
+quickly”.</p></li>
+<li><p>(b) peak demand = સૌથી વધુ માંગ.</p></li>
+<li><p>(b) “within national borders, where required” પરથી અનુમાન; (a)
+છેલ્લા વાક્યથી વિરુદ્ધ.</p></li>
+</ol></details>
+<h2 id="ઓનલઇન-પરકટસ-ટસટ-કમપરહનશન">3.4 ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ: કોમ્પ્રિહેન્શન</h2>
+<p>ગુજરાતી ફકરા, English passages અને વિધાન-કારણ પ્રશ્નો; ટાઇમર, +1 / −0.25
+ગુણ અને સમજૂતી.</p>
+<p><a
+class="testbtn" href="tests/cm.html">કોમ્પ્રિહેન્શન
+પ્રેક્ટિસ ટેસ્ટ</a></p>
+</main></div><footer>GSSSB Technical Assistant પરીક્ષાની તૈયારી માટે. મફત ઉપયોગ માટે.</footer></body></html>

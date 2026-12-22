@@ -2,9 +2,13 @@
 
 GSSSB Technical Assistant (Class-3) અને ગુજરાતની બીજી સ્પર્ધાત્મક પરીક્ષાઓ માટે મફત અભ્યાસ સામગ્રી અને ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ.
 
-- `index.html`: હોમ પેજ. અહીંથી નોંધ અને 37 ટેસ્ટ ખોલો.
-- `notes.html`: 37 વિષયોની સમજ, ઝડપી રીત, શોર્ટ ટ્રિક, ઉદાહરણ અને પ્રેક્ટિસ પ્રશ્નો (જવાબ ક્લિક કરવાથી ખૂલે).
-- `tests/01.html` … `tests/37.html`: દરેક વિષયનો ટેસ્ટ. દરેક વખતે નવા પ્રશ્નો, 4 વિકલ્પ, ટાઇમર, +1 / −0.25 ગુણ અને પગલાવાર સમજૂતી.
+- `index.html`: હોમ પેજ. અહીંથી ત્રણેય નોંધ અને 51 ટેસ્ટ ખોલો.
+- `notes.html`: રીઝનિંગ અને ગણિત (37 વિષય): સમજ, ઝડપી રીત, શોર્ટ ટ્રિક, પ્રેક્ટિસ પ્રશ્નો.
+- `parta.html`: ભારતનું બંધારણ, કરન્ટ અફેર્સ (તૈયારીની રીત), ગુજરાતી અને English કોમ્પ્રિહેન્શન.
+- `partb.html`: ભાગ B ના 13 ટેક્નિકલ વિષયો (Programming થી ICT પ્રવાહો).
+- `tests/01.html` … `tests/37.html`: રીઝનિંગ-ગણિત ટેસ્ટ (દરેક વખતે નવા પ્રશ્નો).
+- `tests/c1.html`, `tests/cm.html`: બંધારણ અને કોમ્પ્રિહેન્શન ટેસ્ટ.
+- `tests/b01.html` … `tests/b12.html`: ભાગ B ટેક્નિકલ ટેસ્ટ (પ્રશ્નબેંકમાંથી, દર વખતે નવો ક્રમ).
 
 બધું સાદું HTML છે: કોઈ સર્વર, લોગિન કે ડેટાબેઝ જોઈતો નથી. શ્રેષ્ઠ સ્કોર દરેક વ્યક્તિના પોતાના બ્રાઉઝરમાં જ સચવાય છે.
 
@@ -26,4 +30,4 @@ GSSSB Technical Assistant (Class-3) અને ગુજરાતની બીજ
 
 ---
 
-**English:** Free Gujarati study notes and 37 auto-generating practice tests (reasoning and quantitative aptitude) for the GSSSB Technical Assistant exam. Static HTML only; host it anywhere (GitHub Pages: Settings → Pages → deploy from `main`, root folder) or open `index.html` locally.
+**English:** Free Gujarati study notes for the full syllabus and 51 practice tests (reasoning, quant, constitution, comprehension and all 13 technical topics) for the GSSSB Technical Assistant exam. Static HTML only; host it anywhere (GitHub Pages: Settings → Pages → deploy from `main`, root folder) or open `index.html` locally.
