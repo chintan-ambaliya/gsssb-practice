@@ -1,41 +1,7 @@
-<!DOCTYPE html><html lang="gu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>રીઝનિંગ અને ગણિત: સમજ, ઝડપી રીતો અને પ્રેક્ટિસ</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&display=swap" rel="stylesheet"><style>:root{--ink:#1f2a44;--acc:#c2410c;--bg:#faf7f2;--card:#fff;--line:#e6dfd3;--mut:#6b6457}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#222;font:17px/1.7 'Hind Vadodara',system-ui,sans-serif}
-a{color:var(--acc)}
-nav.top{position:sticky;top:0;z-index:20;background:var(--ink);display:flex;gap:18px;padding:10px 18px;flex-wrap:wrap}
-nav.top a{color:#fff;text-decoration:none;font-weight:600}nav.top .brand{color:#ffd27a;margin-right:auto}
-.hero{max-width:980px;margin:0 auto;padding:40px 20px 10px}.hero h1{font-size:34px;line-height:1.3;color:var(--ink);margin:0 0 10px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
-.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:6px 14px;border-radius:8px;font-weight:600}
-.btn.big{padding:12px 22px;font-size:19px}.btn.alt{background:var(--ink)}
-.feat{display:flex;gap:10px;flex-wrap:wrap;list-style:none;padding:0}.feat li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px}
-.tests{max-width:980px;margin:0 auto;padding:10px 20px 40px}.part{grid-column:1/-1;margin:18px 0 0;color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:12px}
-.card .num{font-weight:700;color:#fff;background:var(--ink);border-radius:50%;min-width:34px;height:34px;display:grid;place-items:center}
-.card .nm{flex:1;font-weight:600;line-height:1.35}.acts{display:flex;flex-direction:column;align-items:center;gap:2px}.lnk{font-size:14px}
-.layout{display:flex;max-width:1200px;margin:0 auto}
-.toc{position:sticky;top:48px;align-self:flex-start;width:260px;max-height:calc(100vh - 60px);overflow:auto;padding:16px;font-size:14px;line-height:1.4;border-right:1px solid var(--line)}
-.toc a{display:block;color:#333;text-decoration:none;padding:3px 0}.toc a:hover{color:var(--acc)}
-.doc{flex:1;min-width:0;padding:20px 28px 60px;max-width:860px}.doc h1{color:var(--ink);line-height:1.3}
-.doc h2{color:var(--ink);border-top:2px solid var(--line);padding-top:18px;margin-top:40px;scroll-margin-top:56px}
-.doc h3{scroll-margin-top:56px}.doc table{border-collapse:collapse;margin:12px 0;display:block;overflow-x:auto}
-.doc td,.doc th{border:1px solid var(--line);padding:6px 10px;vertical-align:top}.doc th{background:#f1ebe0}
-details.ans{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 14px;margin:10px 0}
-details.ans summary{cursor:pointer;font-weight:600;color:var(--ink)}
-a.testbtn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:8px 18px;border-radius:8px;font-weight:600}
-a.testbtn::before{content:"▶ "}
-footer{text-align:center;color:var(--mut);font-size:14px;padding:24px}
-@media(max-width:800px){.toc{display:none}.doc{padding:14px}.hero h1{font-size:26px}}
-</style></head><body><nav class="top"><a class="brand" href="index.html">GSSSB પ્રેક્ટિસ</a><a href="notes.html">રીઝનિંગ-ગણિત</a><a href="parta.html">બંધારણ-કોમ્પ્રિ.</a><a href="partb.html">ભાગ B ટેક્નિકલ</a><a href="index.html#tests">ટેસ્ટ</a></nav><div class="layout"><aside class="toc"><b>વિષયસૂચિ</b><a href="#આ-ડકયમનટન-ઉપયગ-કવ-રત-કરવ">આ ડૉક્યુમેન્ટનો ઉપયોગ કેવી રીતે કરવો</a><a href="#ઝડપ-ગણતરન-ટરક">ઝડપી ગણતરીની ટ્રિક</a><a href="#ભગ-1-તરકક-કસટ-અન-મહતન-અરથઘટન">ભાગ 1: તાર્કિક કસોટી અને માહિતીનું
-અર્થઘટન</a><a href="#sec-1">1. કોડિંગ-ડિકોડિંગ</a><a href="#sec-2">2. લોહીના સંબંધ</a><a href="#sec-3">3. ઉંમર અને ઊંચાઈ</a><a href="#sec-4">4. દિશા જ્ઞાન</a><a href="#sec-5">5. ઘડિયાળ</a><a href="#sec-6">6. કેલેન્ડર</a><a href="#sec-7">7. વેન આકૃતિ</a><a href="#sec-8">8. ક્રમ અને સ્થાન</a><a href="#sec-9">9. સમાંતર શ્રેણી અને શ્રેણી</a><a href="#sec-10">10. શબ્દોની તાર્કિક ગોઠવણી</a><a href="#sec-11">11. ખૂટતી સંખ્યા શોધો</a><a href="#sec-12">12. શબ્દ, સંખ્યા અને સામાન્ય સામ્યતા</a><a href="#sec-13">13. ચિત્ર આધારિત તાર્કિક પ્રશ્નો</a><a href="#sec-14">14. સંમિતિ</a><a href="#sec-15">15. સંભાવના</a><a href="#sec-16">16. માહિતીનું અર્થઘટન (ટેબલ, બાર,
-પાઈ અને લાઇન ચાર્ટ)</a><a href="#sec-17">17. માહિતીની પર્યાપ્તતા (Data
-Sufficiency)</a><a href="#sec-18">18. ગાણિતિક ક્રિયાઓ</a><a href="#sec-19">19. ગાણિતિક મોડેલિંગ અને સાબિતી</a><a href="#sec-20">20. તર્કનિગમન (Syllogism)</a><a href="#sec-21">21. બેઠક વ્યવસ્થા અને કોયડા</a><a href="#sec-22">22. નિવેદન અને અનુમાન (તારણ, ધારણા,
-પગલાં)</a><a href="#ભગ-2-ગણતક-કસટ">ભાગ 2: ગાણિતિક કસોટી</a><a href="#sec-23">23. સંખ્યા પદ્ધતિ</a><a href="#sec-24">24. લ.સા.અ. અને ગુ.સા.અ.</a><a href="#sec-25">25. ટકાવારી</a><a href="#sec-26">26. ભાગીદારી</a><a href="#sec-27">27. નફો-ખોટ (વળતર સાથે)</a><a href="#sec-28">28. સાદું અને ચક્રવૃદ્ધિ વ્યાજ</a><a href="#sec-29">29. ગુણોત્તર અને પ્રમાણ (મિશ્રણ સાથે)</a><a href="#sec-30">30. સમય અને કાર્ય, વેતન, સાંકળનો
-નિયમ (નળ-ટાંકી સાથે)</a><a href="#sec-31">31. સમય, ઝડપ અને અંતર (ટ્રેન અને હોડી
-સાથે)</a><a href="#sec-32">32. સરેરાશ, મધ્યક, મધ્યસ્થ અને બહુલક</a><a href="#sec-33">33. કૌંસ, વિસ્તરણ, વર્ગ-વર્ગમૂળ,
-ઘન-ઘનમૂળ અને ઘાતાંક</a><a href="#sec-34">34. બહુપદી, અવયવીકરણ અને સમીકરણ</a><a href="#sec-35">35. ક્ષેત્રફળ, પૃષ્ઠફળ અને ઘનફળ</a><a href="#sec-36">36. યામભૂમિતિ</a><a href="#sec-37">37. ત્રિકોણમિતિ</a><a href="#મશર-ટસટ-20-પરશન-20-મનટ">મિશ્ર ટેસ્ટ (20 પ્રશ્ન, 20 મિનિટ)</a></aside><main class="doc"><h1>રીઝનિંગ અને ગણિત: સમજ, ઝડપી રીતો અને પ્રેક્ટિસ</h1>
-<p>Dec 21, 2026 · @Chintan Ambaliya</p>
+<!DOCTYPE html><html lang="gu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>રીઝનિંગ અને ગણિત: સમજ, ઝડપી રીતો અને પ્રેક્ટિસ</title><meta name="theme-color" content="#ea580c"><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><nav class="top" id="top"><div class="in"><a class="brand" href="index.html"><img src="assets/icon-192.png" alt="">GSSSB પ્રેક્ટિસ</a><div class="links"><a href="index.html">હોમ</a><a href="notes.html" aria-current=page>રીઝનિંગ-ગણિત</a><a href="parta.html">બંધારણ, કરન્ટ, કોમ્પ્રિ.</a><a href="partb.html">ભાગ B ટેક્નિકલ</a><a href="index.html#tests">બધા ટેસ્ટ</a><a href="tests/mock.html" class=mock>મોક ટેસ્ટ</a></div><button class="burger" id="burger" aria-label="મેનૂ" aria-expanded="false">☰</button></div></nav><div class="layout"><aside class="toc"><b>વિષયસૂચિ</b><a href="#આ-ડકયમનટન-ઉપયગ-કવ-રત-કરવ">આ ડૉક્યુમેન્ટનો ઉપયોગ કેવી રીતે કરવો</a><a href="#ઝડપ-ગણતરન-ટરક">ઝડપી ગણતરીની ટ્રિક</a><a href="#ભગ-1-તરકક-કસટ-અન-મહતન-અરથઘટન">ભાગ 1: તાર્કિક કસોટી અને માહિતીનું અર્થઘટન</a><a href="#sec-1">1. કોડિંગ-ડિકોડિંગ</a><a href="#sec-2">2. લોહીના સંબંધ</a><a href="#sec-3">3. ઉંમર અને ઊંચાઈ</a><a href="#sec-4">4. દિશા જ્ઞાન</a><a href="#sec-5">5. ઘડિયાળ</a><a href="#sec-6">6. કેલેન્ડર</a><a href="#sec-7">7. વેન આકૃતિ</a><a href="#sec-8">8. ક્રમ અને સ્થાન</a><a href="#sec-9">9. સમાંતર શ્રેણી અને શ્રેણી</a><a href="#sec-10">10. શબ્દોની તાર્કિક ગોઠવણી</a><a href="#sec-11">11. ખૂટતી સંખ્યા શોધો</a><a href="#sec-12">12. શબ્દ, સંખ્યા અને સામાન્ય સામ્યતા</a><a href="#sec-13">13. ચિત્ર આધારિત તાર્કિક પ્રશ્નો</a><a href="#sec-14">14. સંમિતિ</a><a href="#sec-15">15. સંભાવના</a><a href="#sec-16">16. માહિતીનું અર્થઘટન (ટેબલ, બાર, પાઈ અને લાઇન ચાર્ટ)</a><a href="#sec-17">17. માહિતીની પર્યાપ્તતા (Data Sufficiency)</a><a href="#sec-18">18. ગાણિતિક ક્રિયાઓ</a><a href="#sec-19">19. ગાણિતિક મોડેલિંગ અને સાબિતી</a><a href="#sec-20">20. તર્કનિગમન (Syllogism)</a><a href="#sec-21">21. બેઠક વ્યવસ્થા અને કોયડા</a><a href="#sec-22">22. નિવેદન અને અનુમાન (તારણ, ધારણા, પગલાં)</a><a href="#ભગ-2-ગણતક-કસટ">ભાગ 2: ગાણિતિક કસોટી</a><a href="#sec-23">23. સંખ્યા પદ્ધતિ</a><a href="#sec-24">24. લ.સા.અ. અને ગુ.સા.અ.</a><a href="#sec-25">25. ટકાવારી</a><a href="#sec-26">26. ભાગીદારી</a><a href="#sec-27">27. નફો-ખોટ (વળતર સાથે)</a><a href="#sec-28">28. સાદું અને ચક્રવૃદ્ધિ વ્યાજ</a><a href="#sec-29">29. ગુણોત્તર અને પ્રમાણ (મિશ્રણ સાથે)</a><a href="#sec-30">30. સમય અને કાર્ય, વેતન, સાંકળનો નિયમ (નળ-ટાંકી સાથે)</a><a href="#sec-31">31. સમય, ઝડપ અને અંતર (ટ્રેન અને હોડી સાથે)</a><a href="#sec-32">32. સરેરાશ, મધ્યક, મધ્યસ્થ અને બહુલક</a><a href="#sec-33">33. કૌંસ, વિસ્તરણ, વર્ગ-વર્ગમૂળ, ઘન-ઘનમૂળ અને ઘાતાંક</a><a href="#sec-34">34. બહુપદી, અવયવીકરણ અને સમીકરણ</a><a href="#sec-35">35. ક્ષેત્રફળ, પૃષ્ઠફળ અને ઘનફળ</a><a href="#sec-36">36. યામભૂમિતિ</a><a href="#sec-37">37. ત્રિકોણમિતિ</a><a href="#મશર-ટસટ-20-પરશન-20-મનટ">મિશ્ર ટેસ્ટ (20 પ્રશ્ન, 20 મિનિટ)</a></aside><main class="doc"><h1>રીઝનિંગ અને ગણિત: સમજ, ઝડપી રીતો અને પ્રેક્ટિસ</h1>
 <h2 id="આ-ડકયમનટન-ઉપયગ-કવ-રત-કરવ">આ ડૉક્યુમેન્ટનો ઉપયોગ કેવી રીતે કરવો</h2>
 <p>આ ડૉક્યુમેન્ટ GSSSB ટેકનિકલ આસીસ્ટન્ટ પરીક્ષાના 30-30 ગુણના બે વિભાગ, તાર્કિક
 કસોટી અને ગાણિતિક કસોટીના દરેક ટોપિક શીખવે છે. દરેક ટોપિકમાં 4 ભાગ છે:</p>
@@ -186,6 +152,18 @@ ri” બંને કોડમાં છે. તેથી colour = <strong>ko</
 <li><p>વિકલ્પોમાં ફક્ત પહેલો અને છેલ્લો અક્ષર સરખાવો. મોટાભાગે 2 અક્ષરમાં જવાબ મળી
 જાય છે.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>પાછળથી ક્રમાંક:</strong> G આગળથી 7મો → પાછળથી 27 − 7 =
+20મો. G નો વિરુદ્ધ અક્ષર = 20મો અક્ષર = <strong>T</strong>.</p></li>
+<li><p><strong>લંબાઈ જુદી:</strong> CAT = 24. 3 અક્ષરનો કોડ 2 અંકનો છે, એટલે
+ખસેડ નહીં; ક્રમાંકનો સરવાળો 3 + 1 + 20 = <strong>24</strong>.</p></li>
+<li><p><strong>ઊલટો શબ્દ:</strong> FISH → HSIF. કોડનો છેલ્લો અક્ષર F = શબ્દનો
+પહેલો અક્ષર, એટલે શબ્દ <strong>ઊલટો</strong> લખાયો છે.</p></li>
+<li><p><strong>પહેલો-છેલ્લો અક્ષર:</strong> PEN માં +2 → P → R અને N → P.
+વિકલ્પ RGP, RFP, SGP, RGQ માંથી R…P વાળા બે બચે; વચ્ચેનો E → G, એટલે
+<strong>RGP</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>જો MANGO ને NBOHP લખાય, તો APPLE કેવી રીતે લખાય?</p></li>
@@ -243,6 +221,19 @@ class="testbtn" href="tests/01.html">કોડિંગ-ડિકોડિંગ
 એકમાત્ર પુત્રી" = બોલનાર પોતે (જો સ્ત્રી હોય).</p></li>
 <li><p>પિતા બાજુ: કાકા, ફોઈ, દાદા. માતા બાજુ: મામા, માસી, નાના. આ યાદ
 રાખવાથી અડધા વિકલ્પ નીકળી જાય.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>લિંગ પહેલાં:</strong> “R, S નું સંતાન છે. R, S નો કોણ?” R નું લિંગ
+ક્યાંય નથી → પુત્ર/પુત્રી નક્કી ન થાય → <strong>નક્કી ન થઈ શકે</strong>.</p></li>
+<li><p><strong>પેઢી ગણો:</strong> "મારા દાદાનો એકમાત્ર પુત્ર" = પેઢી +2 પછી
+−1 = +1 → <strong>પિતા</strong>. કાકા/મામા (+1 પણ દાદાના એકમાત્ર પુત્ર ન
+હોય) અને ભાઈ (0) કાઢો.</p></li>
+<li><p><strong>"મારા" થી શરૂ કરો:</strong> પુરુષ કહે "તેના પિતા મારા પિતાના
+એકમાત્ર પુત્ર છે" → મારા પિતાનો એકમાત્ર પુત્ર = હું → તે <strong>મારું
+સંતાન</strong>.</p></li>
+<li><p><strong>પિતા/માતા બાજુ:</strong> "મારી માતાના ભાઈની પત્ની" → માતા
+બાજુ → <strong>મામી</strong> (કાકી કે ફોઈ વિકલ્પ તરત કાઢો).</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -327,6 +318,17 @@ n(m − 1)/(k − m). “n વર્ષ પહેલાં m ગણી” હો
 <li><p><strong>ઊંચાઈ/ઉંમર ક્રમ:</strong> બધાં "નીચો/નાનો" વિધાનને ઊલટાવી
 "ઊંચો/મોટો" (&gt;) માં ફેરવો, પછી એક જ લાઇન બનાવો.</p></li>
 </ol>
+<p><strong>⚡ બાકીની ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>જન્મ સમયનો તફાવત:</strong> પુત્રના જન્મ વખતે પિતા 30 વર્ષના
+હતા, હવે પિતા 3 ગણા → પુત્ર = 30/(3 − 1) = <strong>15</strong>, પિતા =
+45.</p></li>
+<li><p><strong>વિકલ્પ ચકાસો:</strong> A + B = 50 અને 5 વર્ષ પહેલાં A : B = 3
+: 1. વિકલ્પ (30, 20) → 25 : 15 ✗; (35, 15) → 30 : 10 = 3 : 1 ✓ →
+<strong>35 અને 15</strong>.</p></li>
+<li><p><strong>ક્રમ:</strong> “A, B કરતાં નીચો; C, A કરતાં નીચો” → ઊલટાવો:
+B &gt; A &gt; C → સૌથી નીચો <strong>C</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>A અને B ની ઉંમરનો સરવાળો 55 છે. 5 વર્ષ પહેલાં A ની ઉંમર B કરતાં બમણી હતી.
@@ -385,6 +387,17 @@ class="testbtn" href="tests/03.html">ઉંમર અને
 <li><p>ફક્ત અંતર પૂછ્યું હોય તો આકૃતિ ન દોરો: ઉત્તર − દક્ષિણ અને પૂર્વ − પશ્ચિમ અલગ
 બાદ કરી, ત્રિપુટી વાપરો.</p></li>
 <li><p>એક જ દિશામાં ગયા અને પાછા આવ્યા તે અંતર કાઢી નાખો.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>વળાંક ગણો:</strong> ઉત્તર તરફ મુખ; જમણે, જમણે, ડાબે, જમણે = +1
++1 −1 +1 = 2 → શેષ 2 = વિરુદ્ધ → <strong>દક્ષિણ</strong>.</p></li>
+<li><p><strong>પાછો ફરે:</strong> પૂર્વ તરફ ચાલતો માણસ પાછો ફરે → 2 જમણા
+વળાંક → <strong>પશ્ચિમ</strong>.</p></li>
+<li><p><strong>ફક્ત અંતર:</strong> 10 કિમી ઉત્તર, 6 પૂર્વ, 2 દક્ષિણ → ઉત્તર 10
+− 2 = 8, પૂર્વ 6 → 6-8-10 ત્રિપુટી → <strong>10 કિમી</strong>.</p></li>
+<li><p><strong>ગયા અને પાછા:</strong> 5 પૂર્વ, 3 ઉત્તર, 5 પશ્ચિમ → પૂર્વ-પશ્ચિમ
+કપાઈ જાય → <strong>3 કિમી ઉત્તર</strong>.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -447,6 +460,17 @@ M = 240/11 = <strong>4 વાગ્યા પછી 21 9/11 મિનિટે</
 <li><p>5.5 વડે ગુણવા: M × 11 ÷ 2. ઉદા. 40 × 5.5 = 440 ÷ 2 = 220.</p></li>
 <li><p>કાંટા દર 65 5/11 મિનિટે ભેગા થાય. તેથી દર 12 કલાકમાં 11 વાર, 12:00 થી
 1:00 વચ્ચે એક પણ વાર નહીં (12:00 ગણાય છે).</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>M = (2/11)(30H ± θ):</strong> 3 અને 4 વચ્ચે કાટખૂણો (θ = 90):
+(2/11)(90 + 90) = 360/11 = <strong>32 8/11 મિનિટ</strong> → 3:32 8/11
+(બીજો જવાબ 3:00).</p></li>
+<li><p><strong>5.5 વડે ગુણવા:</strong> 7:20 → 30 × 7 = 210, 20 × 11 ÷ 2 =
+110 → |210 − 110| = <strong>100°</strong>.</p></li>
+<li><p><strong>ભેગા થવું:</strong> 2 અને 3 વચ્ચે: (2/11) × 60 = 120/11 =
+<strong>10 10/11 મિનિટ</strong> → 2:10 10/11. 12 કલાકમાં કુલ 11
+વાર.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -580,6 +604,19 @@ class="testbtn" href="tests/05.html">ઘડિયાળ
 <li><p>સદીનો પહેલો દિવસ ફક્ત સોમ, મંગળ, ગુરુ કે શનિ હોઈ શકે. સદીનો છેલ્લો દિવસ
 ક્યારેય મંગળ, ગુરુ કે શનિ નથી હોતો.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>મહિનાના વિષમ દિવસ:</strong> 1 જાન્યુઆરી સોમવાર → જાન્યુઆરી 31
+દિવસ = 3 → 1 ફેબ્રુઆરી <strong>ગુરુવાર</strong>; સામાન્ય વર્ષમાં ફેબ્રુઆરી = 0 → 1
+માર્ચ પણ <strong>ગુરુવાર</strong>.</p></li>
+<li><p><strong>+7 નિયમ:</strong> 3 તારીખ બુધવાર → 10, 17, 24, 31 તારીખ પણ
+<strong>બુધવાર</strong>.</p></li>
+<li><p><strong>આવતા વર્ષે એ જ તારીખ:</strong> 26 જાન્યુઆરી 2025 રવિવાર →
+2026 માં <strong>સોમવાર</strong>. 1 માર્ચ 2027 થી 1 માર્ચ 2028 વચ્ચે 29
+ફેબ્રુઆરી 2028 આવે → <strong>2 વાર</strong> આગળ.</p></li>
+<li><p><strong>સદીનો પહેલો દિવસ:</strong> વિકલ્પમાં રવિવાર, બુધવાર કે શુક્રવાર
+હોય તો તે સદીનો પહેલો દિવસ ન હોઈ શકે, તરત કાઢો.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>2 ઓક્ટોબર 1869 ના રોજ કયો વાર હતો?</p></li>
@@ -630,6 +667,16 @@ B).</p></li>
 <li><p>ટકામાં આપેલું હોય તો કુલ = 100 માની ગણો, અંતે ટકા જ જવાબ.</p></li>
 <li><p>"ફક્ત એક" = A + B − 2 × બંને.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>ઓછામાં ઓછા / વધુમાં વધુ:</strong> 50 માંથી 35 ક્રિકેટ અને 30
+ફૂટબોલ રમે → બંને ઓછામાં ઓછા 35 + 30 − 50 = <strong>15</strong>, વધુમાં વધુ
+<strong>30</strong>.</p></li>
+<li><p><strong>ટકામાં:</strong> 70% ચા, 50% કૉફી, 10% બેમાંથી એક પણ નહીં →
+બંને = 70 + 50 − 90 = <strong>30%</strong>.</p></li>
+<li><p><strong>ફક્ત એક:</strong> A = 40, B = 30, બંને = 10 → ફક્ત એક = 40 +
+30 − 20 = <strong>50</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>100 લોકોમાંથી 60 ગુજરાતી છાપું, 50 અંગ્રેજી છાપું અને 20 બંને વાંચે છે. કોઈ નહીં
@@ -674,6 +721,16 @@ n(A ∪ B ∪ C) = ?</p></li>
 <li><p>"વચ્ચે કેટલા" માં બે ક્રમ જુદા-જુદા છેડેથી હોય તો: વચ્ચે = કુલ − (બંને ક્રમનો
 સરવાળો). જો ક્રમ એકબીજાને ઓળંગે તો: વચ્ચે = (બંને ક્રમનો સરવાળો) − કુલ −
 2.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>અદલાબદલી:</strong> A ડાબેથી 8મો, B જમણેથી 12મો. જગ્યા બદલ્યા
+પછી A ડાબેથી 20મો → B ની જૂની જગ્યા ડાબેથી 20 અને જમણેથી 12 → કુલ = 20 + 12 − 1
+= <strong>31</strong>.</p></li>
+<li><p><strong>વચ્ચે (ઓળંગે નહીં):</strong> 40 ની હરોળમાં A ડાબેથી 10મો, B
+જમણેથી 15મો → વચ્ચે = 40 − 25 = <strong>15</strong>.</p></li>
+<li><p><strong>વચ્ચે (ઓળંગે):</strong> 20 ની હરોળમાં A ડાબેથી 14મો, B જમણેથી
+10મો → 24 − 20 − 2 = <strong>2</strong>.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -736,6 +793,17 @@ class="testbtn" href="tests/08.html">ક્રમ અને
 <li><p>AP ના બે પદ આપ્યાં હોય: d = (am − an)/(m − n).</p></li>
 <li><p>અક્ષર શ્રેણીમાં વિરુદ્ધ જોડી (AZ, BY, CX) પણ ચકાસો.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>ઝડપથી વધે → ગુણાકાર:</strong> 3, 7, 15, 31, ? → × 2 + 1 →
+<strong>63</strong>.</p></li>
+<li><p><strong>ઝિગઝેગ:</strong> 2, 20, 4, 18, 6, 16, ? → એકી સ્થાન 2, 4, 6
+→ <strong>8</strong>.</p></li>
+<li><p><strong>AP ના બે પદ:</strong> 5મું પદ 17, 9મું પદ 29 → d = (29 −
+17)/(9 − 5) = <strong>3</strong>.</p></li>
+<li><p><strong>વિરુદ્ધ જોડી:</strong> AZ, BY, CX, ? →
+<strong>DW</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>3, 7, 11, 15, … નું 20મું પદ?</p></li>
@@ -777,6 +845,9 @@ class="testbtn" href="tests/09.html">શ્રેણી
 <p><strong>⚡ શોર્ટ ટ્રિક:</strong> આખો ક્રમ ન બનાવો. ફક્ત પહેલો (અથવા છેલ્લો)
 શબ્દ નક્કી કરો અને એ શબ્દથી શરૂ થતો વિકલ્પ પસંદ કરો. બે વિકલ્પ બચે તો જ બીજો શબ્દ
 જુઓ.</p>
+<p><strong>⚡ ટ્રિકનું ઉદાહરણ:</strong> 1. બીજ 2. ફળ 3. ફૂલ 4. છોડ. પહેલો શબ્દ
+= બીજ (1) અને પછી છોડ (4) → “1, 4, …” થી શરૂ થતો વિકલ્પ જ જુઓ → <strong>1,
+4, 3, 2</strong>.</p>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>અર્થપૂર્ણ ક્રમ: 1. પુખ્ત 2. બાળક 3. શિશુ 4. વૃદ્ધ 5. કિશોર.</p></li>
@@ -809,6 +880,9 @@ class="testbtn" href="tests/10.html">શબ્દોની
 <p><strong>⚡ શોર્ટ ટ્રિક:</strong> જવાબની સંખ્યા બહુ મોટી હોય તો ગુણાકાર કે
 વર્ગ, નાની હોય તો સરવાળો કે તફાવત. 25, 36, 49, 64, 81, 100, 121 જેવી સંખ્યા
 દેખાય તો વર્ગ, અને 8, 27, 64, 125 દેખાય તો ઘન ચકાસો.</p>
+<p><strong>⚡ ટ્રિકનું ઉદાહરણ:</strong> (2, 3, 13), (4, 1, 17), (3, 5, ?).
+13 અને 17 નાની નથી, 13 = 4 + 9 = 2² + 3² → નિયમ a² + b² → 9 + 25 =
+<strong>34</strong>.</p>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>(2, 3, 13), (4, 5, 41), (6, 7, ?)</p></li>
@@ -851,6 +925,15 @@ C ને ? સાથે”. "અલગ પડતું શોધો" પ્ર�
 <li><p>અક્ષર જોડીમાં દરેક અક્ષરનો તફાવત ગણો (ACE → BDF = દરેક +1).</p></li>
 <li><p>અલગ પડતું શોધવા: બધા વિકલ્પ અવિભાજ્ય, વર્ગ, ઘન, બેકી કે એક જ જૂથ (ફળ,
 રાજધાની) છે કે નહીં તે જુઓ.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>સંખ્યા જોડી:</strong> 4 : 17 :: 6 : ? → 17 = 4² + 1 → 6² +
+1 = <strong>37</strong>.</p></li>
+<li><p><strong>અક્ષર જોડી:</strong> ACE : BDF :: KMO : ? → દરેક +1 →
+<strong>LNP</strong>.</p></li>
+<li><p><strong>અલગ પડતું:</strong> 9, 25, 49, 63 → બાકી બધા વર્ગ →
+<strong>63</strong>.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -909,6 +992,15 @@ class="testbtn" href="tests/12.html">સામ્યતા
 કાણાં.</p></li>
 <li><p>ગણતરીના પ્રશ્નમાં નાનામાં નાના આકારથી શરૂ કરી મોટા સુધી ગણો, અને દરેક કદ
 અલગ લખો.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>પાસો:</strong> જે વિકલ્પમાં 2 અને 5 બાજુ-બાજુ દેખાય તે ખોટો, કારણ
+કે 2 + 5 = 7 એટલે તે સામસામે હોય.</p></li>
+<li><p><strong>કાગળનાં કાણાં:</strong> 3 વાર વાળી 1 કાણું → 2³ × 1 =
+<strong>8 કાણાં</strong>.</p></li>
+<li><p><strong>નાનાથી મોટા ગણો:</strong> 2 × 2 ગ્રીડ: 1 × 1 ના 4, 2 × 2
+નો 1 → કુલ <strong>5 ચોરસ</strong>.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -1003,6 +1095,9 @@ class="testbtn" href="tests/13.html">ચિત્ર
 </ul>
 <p><strong>⚡ શોર્ટ ટ્રિક:</strong> નિયમિત બહુકોણમાં બાજુ = સંમિતિ રેખા =
 ભ્રમણીય ક્રમ. અક્ષરો માટે યાદ રાખો: H, I, O, X ચારે બાજુથી સરખા.</p>
+<p><strong>⚡ ટ્રિકનું ઉદાહરણ:</strong> નિયમિત ષટ્કોણ → 6 બાજુ → <strong>6
+સંમિતિ રેખા</strong>, ભ્રમણ ક્રમ <strong>6</strong>, ખૂણો 360°/6 = 60°. “HOX”
+શબ્દ ઊભા અરીસામાં અને 180° ફેરવતાં પણ HOX જ વંચાય.</p>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>નિયમિત ષટકોણને કેટલી સંમિતિ રેખા?</p></li>
@@ -1053,6 +1148,17 @@ class="testbtn" href="tests/14.html">સંમિતિ
 <li><p>"ઓછામાં ઓછું એક" = 1 − "એક પણ નહીં".</p></li>
 <li><p>બધા વિકલ્પની સંભાવના 0 થી 1 વચ્ચે જ હોય; 1 થી વધુ કે ઋણ વિકલ્પ તરત
 કાઢો.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>બે પાસા:</strong> સરવાળો 10 → 6 − |10 − 7| = 3 રીત → 3/36
+= <strong>1/12</strong>.</p></li>
+<li><p><strong>સિક્કા:</strong> 4 સિક્કામાં બરાબર 2 છાપ = 4C2 / 2⁴ = 6/16 =
+<strong>3/8</strong>.</p></li>
+<li><p><strong>ઓછામાં ઓછું એક:</strong> 3 સિક્કામાં ઓછામાં ઓછી એક છાપ = 1 −
+1/8 = <strong>7/8</strong>.</p></li>
+<li><p><strong>ખોટા વિકલ્પ:</strong> 4/3 કે −1/2 જેવો વિકલ્પ સંભાવના બની જ ન
+શકે, તરત કાઢો.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -1112,6 +1218,17 @@ class="testbtn" href="tests/15.html">સંભાવના
 <li><p>સરેરાશ માટે વચ્ચેની સંખ્યા લઈ ફક્ત ઉપર-નીચેનો તફાવત ઉમેરો (ઉપર ઉદાહરણ
 જુઓ).</p></li>
 <li><p>વિકલ્પો 10% થી વધુ દૂર હોય તો રાઉન્ડ કરી અંદાજ લગાવો.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>ગુણોત્તર સરખાવો:</strong> A: 40 → 50 (1.25), B: 80 → 96
+(1.2) → સૌથી વધુ ટકા વધારો <strong>A</strong>.</p></li>
+<li><p><strong>પાઈ ચાર્ટ:</strong> 54° = 3 × 18° = 3 × 5% =
+<strong>15%</strong>.</p></li>
+<li><p><strong>સરેરાશ:</strong> 48, 52, 50, 46 → 50 લો; તફાવત −2 + 2 + 0
+− 4 = −4 → −4/4 = −1 → <strong>49</strong>.</p></li>
+<li><p><strong>અંદાજ:</strong> 1,987 ના 24.8% ≈ 2000 ના ¼ = 500 → વિકલ્પ
+493 સૌથી નજીક.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ સેટ A (ટેબલ).</strong> એક કંપનીનું વેચાણ (નંગ):</p>
 <table>
@@ -1226,6 +1343,15 @@ Sufficiency)</h2>
 મોટાભાગે જવાબ (d) "બંને સાથે".</p></li>
 <li><p>ગણતરી પૂરી ન કરો; "એક જ જવાબ મળશે કે નહીં" એટલું જ નક્કી કરો.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>ફક્ત શ્રેણી:</strong> x કેટલો? I: x &gt; 5 → ઘણી કિંમત શક્ય →
+પૂરતું <strong>નથી</strong>.</p></li>
+<li><p><strong>બે અજ્ઞાત:</strong> I: x + y = 10, II: x − y = 4 → એકલું કોઈ
+નહીં, <strong>બંને સાથે</strong> પૂરતાં.</p></li>
+<li><p><strong>ગણતરી ન કરો:</strong> I: 2x + 3y = 12, II: 4x + 6y = 24 →
+II એ I નું બમણું જ છે → બંને સાથે પણ <strong>પૂરતાં નથી</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>x ની કિંમત? I: x² = 16. II: x &gt; 0.</p></li>
@@ -1266,6 +1392,9 @@ BODMAS. "કયા ફેરફારથી સાચું" માં વિક
 <p><strong>⚡ શોર્ટ ટ્રિક:</strong> "કયો ફેરફાર સાચું સમીકરણ બનાવે" પ્રશ્નમાં
 સમીકરણનો જવાબ ભાગ (= પછીનો) જોઈ અંદાજ કાઢો: જવાબ મોટો હોય તો × વાળું, નાનો
 હોય તો ÷ કે − વાળું સંયોજન પહેલાં ચકાસો.</p>
+<p><strong>⚡ ટ્રિકનું ઉદાહરણ:</strong> 8 ? 4 ? 2 = 34. જવાબ 34 મોટો છે, એટલે
+× વાળું સંયોજન પહેલાં: 8 × 4 + 2 = <strong>34</strong> ✓ (8 + 4 × 2 = 16
+✗).</p>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>× = +, + = −, − = ÷, ÷ = × હોય તો 12 × 6 + 15 − 3 ÷ 2 =
@@ -1343,6 +1472,15 @@ class="testbtn" href="tests/18.html">ગાણિતિક
 <li><p>મોડેલિંગમાં: ભાડું/બિલ = નક્કી રકમ + દર × એકમ. પહેલાં વિકલ્પ મૂકીને
 ચકાસો.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>પ્રતિ-પ્રેરણ:</strong> "વરસાદ પડે તો રસ્તો ભીનો થાય" →
+<strong>"રસ્તો ભીનો નથી તો વરસાદ પડ્યો નથી"</strong>.</p></li>
+<li><p><strong>"બધા" નો નિષેધ:</strong> "બધા વિદ્યાર્થી હાજર છે" →
+<strong>"ઓછામાં ઓછો એક વિદ્યાર્થી ગેરહાજર છે"</strong>.</p></li>
+<li><p><strong>મોડેલિંગ:</strong> બિલ = ₹100 + ₹5 × યુનિટ; 300 યુનિટ → 100 +
+1500 = <strong>₹1,600</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>ટેક્સી: ₹50 + ₹12 પ્રતિ કિમી. 15 કિમીનું ભાડું? ₹290 ભાડામાં કેટલા
@@ -1402,6 +1540,17 @@ class="testbtn" href="tests/19.html">ગાણિતિક
 <li><p>"બધા A, B છે" પરથી "કેટલાક B, A છે" હંમેશાં નીકળે; "બધા B, A છે"
 નહીં.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>બંને "કેટલાક":</strong> કેટલાક A, B છે; કેટલાક B, C છે → A અને C
+વિશે <strong>કોઈ ચોક્કસ તારણ નહીં</strong>.</p></li>
+<li><p><strong>બંને નકારાત્મક:</strong> કોઈ A, B નથી; કોઈ B, C નથી →
+<strong>ચોક્કસ તારણ નહીં</strong>.</p></li>
+<li><p><strong>"કેટલાક" + "બધા":</strong> કેટલીક પેન પુસ્તક છે; બધાં પુસ્તક ટેબલ છે
+→ "કેટલીક પેન ટેબલ છે" ✓, "બધી પેન ટેબલ છે" ✗.</p></li>
+<li><p><strong>ઊલટું:</strong> બધા ગુલાબ ફૂલ છે → "કેટલાંક ફૂલ ગુલાબ છે" ✓, "બધાં
+ફૂલ ગુલાબ છે" ✗.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>બધી બિલાડી કૂતરા છે. બધા કૂતરા પ્રાણી છે. I: બધી બિલાડી પ્રાણી છે. II:
@@ -1451,6 +1600,15 @@ class="testbtn" href="tests/20.html">તર્કનિગમન
 <li><p>બે શક્યતા બને તો બંને આકૃતિ દોરો; પ્રશ્નનો જવાબ બંનેમાં સરખો હોય તો આગળ
 વધો.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>સામે બેઠેલો:</strong> 8 વ્યક્તિ વર્તુળમાં, 3જા સ્થાનની બરાબર સામે 3
++ 8/2 = <strong>7મું સ્થાન</strong>.</p></li>
+<li><p><strong>"બીજા સ્થાને":</strong> હરોળ P Q R S માં “P ની બીજા સ્થાને
+જમણે” = Q છોડીને → <strong>R</strong>.</p></li>
+<li><p><strong>બે શક્યતા:</strong> “A છેડે છે” → ડાબા અને જમણા છેડાની બે આકૃતિ
+દોરો; પૂછેલો જવાબ બંનેમાં સરખો હોય તો જ પસંદ કરો.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong> (ઉદાહરણની હરોળ)</p>
 <ol type="1">
 <li><p>C અને B વચ્ચે કોણ?</p></li>
@@ -1493,6 +1651,9 @@ class="testbtn" href="tests/21.html">બેઠક
 <p><strong>⚡ શોર્ટ ટ્રિક:</strong> ભવિષ્યની આગાહી ("થશે") કે સરખામણી ("સૌથી
 સારું") વાળું તારણ સામાન્ય રીતે ન નીકળે. સરકારી/જાહેર સૂચનાવાળાં નિવેદનોમાં "લોકો
 સૂચના વાંચશે અને માનશે" એવી ધારણા મોટાભાગે સાચી હોય છે.</p>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ:</strong> "આ દવા લેનાર દરેક દર્દી સાજો થશે" જેવું
+ભવિષ્યની ખાતરીવાળું તારણ <strong>ન નીકળે</strong>. નોટિસ "કૃપા કરી લાઇનમાં ઊભા
+રહો" → ધારણા "લોકો સૂચના વાંચીને માનશે" <strong>સાચી</strong>.</p>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>"સીટ બેલ્ટ પહેરવાથી અકસ્માતમાં મૃત્યુ ઘટે છે." ધારણા I: લોકો પોતાના જીવનને
@@ -1601,6 +1762,15 @@ class="testbtn" href="tests/22.html">નિવેદન અને
 <li><p>અવિભાજ્ય ચકાસવા ફક્ત √n સુધીના અવિભાજ્ય વડે ભાગી જુઓ. 91 = 7 × 13
 (અવિભાજ્ય નથી), 97 અવિભાજ્ય.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>એકમ અંક:</strong> 46 × 73 × 29 → 6 × 3 × 9 = 162 →
+<strong>2</strong>.</p></li>
+<li><p><strong>n! માં શૂન્ય:</strong> 50! → 50/5 + 50/25 = 10 + 2 =
+<strong>12</strong>.</p></li>
+<li><p><strong>અવિભાજ્ય:</strong> 113: √113 ≈ 10.6, તેથી ફક્ત 2, 3, 5, 7 વડે
+ભાગો; એકેય ભાગતો નથી → <strong>અવિભાજ્ય</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>3⁶⁵ નો એકમ અંક?</p></li>
@@ -1658,6 +1828,15 @@ r.</p></li>
 <li><p>અવિભાજ્ય પરસ્પર (સામાન્ય અવયવ નહીં) સંખ્યાનો લ.સા.અ. = ગુણાકાર.</p></li>
 <li><p>લ.સા.અ. હંમેશાં ગુ.સા.અ. નો ગુણિત હોય. જે વિકલ્પમાં આ ન હોય તે
 ખોટો.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>તફાવત:</strong> 72 અને 120 → તફાવત 48; 48 ના અવયવમાંથી 24
+બંનેને ભાગે → ગુ.સા.અ. <strong>24</strong>.</p></li>
+<li><p><strong>પરસ્પર અવિભાજ્ય:</strong> 8 અને 15 → લ.સા.અ. = 8 × 15 =
+<strong>120</strong>.</p></li>
+<li><p><strong>ખોટો વિકલ્પ:</strong> ગુ.સા.અ. 6 હોય અને વિકલ્પમાં લ.સા.અ. 64
+હોય → 64 એ 6 નો ગુણિત નથી → <strong>ખોટો</strong>.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -1721,6 +1900,17 @@ class="testbtn" href="tests/24.html">લ.સા.અ.
 <li><p>ચૂંટણી: હારનારના મત = (100 − જીતનારના %). તફાવતના % = મતનો તફાવત,
 તેના પરથી કુલ મત ઝડપથી મળે.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>બે વાર વધારો:</strong> 20% બે વાર → 40 + 400/100 =
+<strong>44%</strong>.</p></li>
+<li><p><strong>ટકાના ટકા:</strong> 200 ના 30% ના 50% = 50 × 30 × 200 /
+10000 = <strong>30</strong>.</p></li>
+<li><p><strong>પરીક્ષા:</strong> પાસિંગ 40%, 120 ગુણ મળ્યા અને 40 ગુણે નાપાસ →
+(120 + 40) × 100 ÷ 40 = <strong>400</strong>.</p></li>
+<li><p><strong>ચૂંટણી:</strong> જીતનાર 60%, હારનાર 40%, તફાવત 20% = 2,000
+મત → કુલ <strong>10,000</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>250 ના 40% + 160 ના 25% = ?</p></li>
@@ -1760,6 +1950,10 @@ class="testbtn" href="tests/25.html">ટકાવારી
 <p><strong>⚡ શોર્ટ ટ્રિક:</strong> સમય સરખો હોય તો નફો = મૂડીના ગુણોત્તરમાં;
 મૂડી સરખી હોય તો નફો = સમયના ગુણોત્તરમાં. ગુણાકાર કરતાં પહેલાં સામાન્ય શૂન્ય અને
 અવયવ કાઢી નાખો.</p>
+<p><strong>⚡ ટ્રિકનું ઉદાહરણ:</strong> A ₹30,000 અને B ₹45,000, બંને આખું વર્ષ →
+સમય સરખો → નફો મૂડીના ગુણોત્તરમાં: 30 : 45 (શૂન્ય કાઢી) = <strong>2 :
+3</strong>. મૂડી સરખી અને A 12 મહિના, B 8 મહિના → <strong>3 :
+2</strong>.</p>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>A, B, C એ ₹4,000, ₹6,000, ₹10,000 એક વર્ષ માટે. નફો ₹4,000. દરેકનો
@@ -1813,6 +2007,16 @@ class="testbtn" href="tests/26.html">ભાગીદારી
 (બંને વેચાણ કિંમતનો સરવાળો) ÷ 2.</p></li>
 <li><p>નફો અને વળતર બંનેને ક્રમિક ટકાના ફેરફાર તરીકે ગણો: +40% અને −25% → 40 −
 25 − 10 = 5% નફો.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>પ.કિ. : વે.કિ.:</strong> 20% નફો → 5 : 6; વે.કિ. ₹600 →
+પ.કિ. = 600 × 5/6 = <strong>₹500</strong>.</p></li>
+<li><p><strong>બે કિંમતે વેચાણ:</strong> એક જ પ.કિ.ની વસ્તુ ₹1,200 માં (20%
+નફો) અને ₹800 માં (20% ખોટ) વેચાઈ → પ.કિ. = (1200 + 800)/2 =
+<strong>₹1,000</strong>.</p></li>
+<li><p><strong>ક્રમિક ટકા:</strong> છાપેલી કિંમત 25% વધુ, પછી 20% વળતર → 25
+− 20 − (25 × 20)/100 = <strong>0%</strong> (ન નફો, ન ખોટ).</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -1874,6 +2078,15 @@ P(R/100)² × (3 + R/100).</p></li>
 <li><p>ચ.વ્યા.માં સળંગ બે વર્ષના વ્યાજમૂળ A₁ અને A₂ આપ્યાં હોય તો દર = (A₂ −
 A₁)/A₁ × 100.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>વર્ષવાર વ્યાજ:</strong> ₹5,000 પર 10% ચ.વ્યા.: 1લું વર્ષ 500,
+2જું 550, 3જું <strong>605</strong>.</p></li>
+<li><p><strong>10% નું ટેબલ:</strong> ₹8,000 પર 10% દરે 2 વર્ષનું ચ.વ્યા. =
+8,000 ના 21% = <strong>₹1,680</strong>.</p></li>
+<li><p><strong>બે વ્યાજમૂળ પરથી દર:</strong> 2 વર્ષે ₹12,100, 3 વર્ષે ₹13,310 →
+(13310 − 12100)/12100 × 100 = <strong>10%</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>₹5,000 પર 8% દરે 3 વર્ષનું સા.વ્યા.?</p></li>
@@ -1927,6 +2140,16 @@ d).</p></li>
 બાકી દૂધ = V × (1 − x/V)ⁿ.</p></li>
 <li><p>વિકલ્પમાંની સંખ્યા ગુણોત્તરના સરવાળાનો ગુણિત હોવી જોઈએ. 2 : 3 માં વહેંચેલી
 રકમ 5 નો ગુણિત જ હોય.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>પ્રમાણ:</strong> a/b = 5/3 → (a + b)/(a − b) = 8/2 =
+<strong>4</strong>.</p></li>
+<li><p><strong>કાઢીને ભરવું:</strong> 40 લિટર દૂધમાંથી 8 લિટર કાઢી પાણી ભરો,
+2 વાર → 40 × (1 − 8/40)² = 40 × 16/25 = <strong>25.6 લિટર</strong>
+દૂધ.</p></li>
+<li><p><strong>ગુણિત ચકાસો:</strong> 3 : 4 માં વહેંચેલી રકમ 7 નો ગુણિત હોય:
+₹350 ✓, ₹360 ✗.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -1989,6 +2212,15 @@ class="testbtn" href="tests/29.html">ગુણોત્તર
 <li><p>ત્રણ વ્યક્તિ a, b, c દિવસ → સાથે = abc/(ab + bc + ca).</p></li>
 <li><p>કાર્યક્ષમતા નો ગુણોત્તર a : b તો સમયનો ગુણોત્તર b : a.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>B એકલો:</strong> A અને B સાથે 6 દિવસ, A એકલો 10 દિવસ → B =
+60/(10 − 6) = <strong>15 દિવસ</strong>.</p></li>
+<li><p><strong>ત્રણ વ્યક્તિ:</strong> 10, 15, 30 દિવસ → 4500/(150 + 450 +
+300) = 4500/900 = <strong>5 દિવસ</strong>.</p></li>
+<li><p><strong>કાર્યક્ષમતા ↔︎ સમય:</strong> A અને B ની કાર્યક્ષમતા 3 : 2, A 10
+દિવસ લે → B = 10 × 3/2 = <strong>15 દિવસ</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>A 10 દિવસ, B 15 દિવસ. સાથે?</p></li>
@@ -2049,6 +2281,15 @@ class="testbtn" href="tests/30.html">સમય અને
 × (t₁ + t₂) / (S₂ − S₁). બંને મોડા હોય તો (t₁ − t₂) લો.</p></li>
 <li><p>સામસામે આવતાં મળવાનો સમય = અંતર ÷ (બંને ઝડપનો સરવાળો).</p></li>
 <li><p>અંતર સરખું હોય તો ઝડપ a : b ના ગુણોત્તરમાં હોય તો સમય b : a.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>મોડું-વહેલું:</strong> 4 કિમી/કલાકે 10 મિનિટ મોડો, 6 કિમી/કલાકે
+10 મિનિટ વહેલો → 4 × 6 × (20/60) ÷ 2 = <strong>4 કિમી</strong>.</p></li>
+<li><p><strong>સામસામે:</strong> 300 કિમી દૂરથી 70 અને 80 કિમી/કલાકે સામસામે
+→ 300/150 = <strong>2 કલાક</strong>.</p></li>
+<li><p><strong>ઝડપ ↔︎ સમય:</strong> સરખું અંતર, ઝડપ 3 : 4 → સમય <strong>4 :
+3</strong>.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -2111,6 +2352,14 @@ f₀)/(2f₁ − f₀ − f₂)] × h.</p></li>
 પહેલી n બેકી સંખ્યાની = n + 1.</p></li>
 <li><p>ખોટી સંખ્યા સુધારી: નવી સરેરાશ = જૂની સરેરાશ + (સાચી −
 ખોટી)/n.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>તૈયાર સરેરાશ:</strong> પહેલી 25 એકી સંખ્યાની સરેરાશ =
+<strong>25</strong>; પહેલી 10 બેકી સંખ્યાની = <strong>11</strong>; 1 થી 99
+ની = <strong>50</strong>.</p></li>
+<li><p><strong>ખોટી સંખ્યા સુધારો:</strong> 20 સંખ્યાની સરેરાશ 40, પણ 72 ને 32
+વાંચ્યું → 40 + (72 − 32)/20 = <strong>42</strong>.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -2182,6 +2431,15 @@ x = 12: 1300 + 144 = 1444.</p></li>
 <li><p>99 વડે ગુણાકાર: n × 99 = n × 100 − n. 47 × 99 = 4700 − 47 =
 4653.</p></li>
 <li><p>(a + b)² + (a − b)² = 2(a² + b²).</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>50 થી નાની સંખ્યાનો વર્ગ:</strong> 43² → x = 7 → 25 − 7 =
+18, પછી 7² = 49 → <strong>1849</strong>.</p></li>
+<li><p><strong>99 વડે ગુણાકાર:</strong> 64 × 99 = 6400 − 64 =
+<strong>6336</strong>.</p></li>
+<li><p><strong>નિત્યસમ:</strong> 13² + 7² = (10 + 3)² + (10 − 3)² = 2(100
++ 9) = <strong>218</strong>.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -2276,6 +2534,18 @@ x² − (α + β)x + αβ = 0.</p></li>
 અવયવ છે.</p></li>
 <li><p>ax² + bx + c માં બીજ પરસ્પર વ્યસ્ત હોય તો a = c; બીજ સમાન પણ વિરુદ્ધ
 ચિહ્નના હોય તો b = 0.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>(x − 1) અવયવ:</strong> x³ − 6x² + 11x − 6 → 1 − 6 + 11 −
+6 = 0 → <strong>(x − 1) અવયવ છે</strong>.</p></li>
+<li><p><strong>(x + 1) અવયવ:</strong> x³ + 2x² − x − 2 → બેકી ઘાત 2 +
+(−2) = 0, એકી ઘાત 1 + (−1) = 0, સરખા → <strong>(x + 1) અવયવ
+છે</strong>.</p></li>
+<li><p><strong>પરસ્પર વ્યસ્ત બીજ:</strong> 3x² + 10x + 3 માં a = c = 3 → બીજ
+−3 અને <strong>−1/3</strong>.</p></li>
+<li><p><strong>વિરુદ્ધ ચિહ્નનાં બીજ:</strong> x² − 9 = 0 માં b = 0 →
+<strong>±3</strong>.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -2402,6 +2672,17 @@ class="testbtn" href="tests/34.html">બહુપદી અને
 <li><p>22/7 વાપરતાં જવાબ સામાન્ય રીતે 11 નો ગુણિત નીકળે (154, 616, 1540):
 વિકલ્પ ઝડપથી ઓળખો.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>વિકર્ણ પરથી ચોરસ:</strong> d = 12 → 144/2 =
+<strong>72</strong>.</p></li>
+<li><p><strong>સમબાજુ ત્રિકોણની ઊંચાઈ:</strong> બાજુ 10 → 5√3 ≈
+<strong>8.66</strong>.</p></li>
+<li><p><strong>માપ બદલાય:</strong> ત્રિજ્યા 3 ગણી → ક્ષેત્રફળ <strong>9
+ગણું</strong>, ઘનફળ <strong>27 ગણું</strong>.</p></li>
+<li><p><strong>11 નો ગુણિત:</strong> r = 14 વર્તુળ → 22/7 × 196 =
+<strong>616</strong>; વિકલ્પ 610 તરત ખોટો.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>12 × 8 લંબચોરસનું ક્ષેત્રફળ અને 6 × 8 નો વિકર્ણ?</p></li>
@@ -2460,6 +2741,15 @@ n)).</p></li>
 <li><p>ઉદ્ગમબિંદુ, (x₁, y₁) અને (x₂, y₂) વાળા ત્રિકોણનું ક્ષેત્રફળ = ½ |x₁y₂ −
 x₂y₁|.</p></li>
 <li><p>x-અક્ષ પરનું બિંદુ (x, 0), y-અક્ષ પરનું (0, y).</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>પ્રતિબિંબ:</strong> (4, −3) નું y-અક્ષમાં → <strong>(−4,
+−3)</strong>; ઉદ્ગમબિંદુમાં → <strong>(−4, 3)</strong>.</p></li>
+<li><p><strong>ઉદ્ગમબિંદુવાળો ત્રિકોણ:</strong> (0, 0), (4, 1), (2, 5) → ½
+|4 × 5 − 2 × 1| = <strong>9</strong>.</p></li>
+<li><p><strong>અક્ષ પરનું બિંદુ:</strong> (3, 4) થી 5 અંતરે x-અક્ષ પરનું બિંદુ (k,
+0): (k − 3)² + 16 = 25 → k = <strong>6 અથવા 0</strong>.</p></li>
 </ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
@@ -2561,6 +2851,18 @@ cosec²θ.</p></li>
 1/2.</p></li>
 <li><p>ઊંચાઈ-અંતર: 30° → ઊંચાઈ = અંતર/√3, 60° → ઊંચાઈ = અંતર × √3.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>A + B = 90°:</strong> sin 3θ = cos (θ + 10°) → 3θ + θ +
+10° = 90° → θ = <strong>20°</strong>.</p></li>
+<li><p><strong>ગુણાકાર = 1:</strong> tan 35° × tan 55° = tan 35° × cot
+35° = <strong>1</strong>.</p></li>
+<li><p><strong>(sin θ + cos θ)²:</strong> sin θ + cos θ = √2 → 2 = 1 + 2
+sin θ cos θ → sin θ cos θ = <strong>1/2</strong> (વધુમાં વધુ કિંમત, θ =
+45°).</p></li>
+<li><p><strong>ઊંચાઈ-અંતર:</strong> 60° ખૂણો, અંતર 10 મી → ઊંચાઈ =
+<strong>10√3 ≈ 17.32 મી</strong>.</p></li>
+</ul>
 <p><strong>પ્રેક્ટિસ.</strong></p>
 <ol type="1">
 <li><p>sin 30° + cos 60° = ?</p></li>
@@ -2646,4 +2948,21 @@ class="testbtn" href="tests/37.html">ત્રિકોણમિતિ
 </ol></details>
 <p>વધુ પ્રેક્ટિસ માટે GSSSB અને GPSC વર્ગ-3 ના જૂના પેપર ઉકેલો. દરેક પેપર પછી લખો કે
 કયા પ્રશ્નમાં કઈ ઝડપી રીત વપરાઈ.</p>
-</main></div><footer>GSSSB Technical Assistant પરીક્ષાની તૈયારી માટે. મફત ઉપયોગ માટે.</footer></body></html>
+</main></div><button class="tocbtn" id="tocbtn">☰ વિષયસૂચિ</button><footer>GSSSB Technical Assistant પરીક્ષાની તૈયારી માટે મફત અભ્યાસ સામગ્રી.</footer><script>
+(()=>{const T=document.getElementById('top'),b=document.getElementById('burger');
+b&&b.addEventListener('click',()=>{const o=T.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'});
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{T.classList.remove('open');b.textContent='☰'}));
+const pg=location.pathname.split('/').pop()||'index.html';const K='gs-pos-'+pg;
+const st={get:k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const toc=document.querySelector('.toc'),tb=document.getElementById('tocbtn');
+if(tb){tb.addEventListener('click',()=>document.body.classList.toggle('tocopen'));toc.addEventListener('click',e=>{if(e.target.closest('a'))document.body.classList.remove('tocopen')})}
+if(toc){
+ const links=[...toc.querySelectorAll('a')],hs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+ let cur=null;const mark=h=>{if(cur===h)return;cur=h;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h.id));const on=toc.querySelector('a.on');if(on&&!document.body.classList.contains('tocopen'))on.scrollIntoView({block:'nearest'})};
+ const pick=()=>{let h=hs[0];for(const x of hs){if(x.getBoundingClientRect().top<120)h=x;else break}if(h)mark(h);return h};
+ let t=0;addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const h=pick();st.set(K,{y:scrollY,id:h&&h.id});st.set('gs-last',{page:pg,title:document.title,sec:h?h.textContent.trim().slice(0,80):'',id:h&&h.id})},150)},{passive:true});
+ const s=st.get(K);if(!location.hash&&s&&s.y){requestAnimationFrame(()=>setTimeout(()=>{scrollTo(0,s.y);pick()},60))}else pick();
+}
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script></body></html>

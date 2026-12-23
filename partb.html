@@ -1,49 +1,7 @@
-<!DOCTYPE html><html lang="gu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ભાગ B: ટેક્નિકલ વિષયો (120 ગુણ)</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&display=swap" rel="stylesheet"><style>:root{--ink:#1f2a44;--acc:#c2410c;--bg:#faf7f2;--card:#fff;--line:#e6dfd3;--mut:#6b6457}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#222;font:17px/1.7 'Hind Vadodara',system-ui,sans-serif}
-a{color:var(--acc)}
-nav.top{position:sticky;top:0;z-index:20;background:var(--ink);display:flex;gap:18px;padding:10px 18px;flex-wrap:wrap}
-nav.top a{color:#fff;text-decoration:none;font-weight:600}nav.top .brand{color:#ffd27a;margin-right:auto}
-.hero{max-width:980px;margin:0 auto;padding:40px 20px 10px}.hero h1{font-size:34px;line-height:1.3;color:var(--ink);margin:0 0 10px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
-.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:6px 14px;border-radius:8px;font-weight:600}
-.btn.big{padding:12px 22px;font-size:19px}.btn.alt{background:var(--ink)}
-.feat{display:flex;gap:10px;flex-wrap:wrap;list-style:none;padding:0}.feat li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px}
-.tests{max-width:980px;margin:0 auto;padding:10px 20px 40px}.part{grid-column:1/-1;margin:18px 0 0;color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:12px}
-.card .num{font-weight:700;color:#fff;background:var(--ink);border-radius:50%;min-width:34px;height:34px;display:grid;place-items:center}
-.card .nm{flex:1;font-weight:600;line-height:1.35}.acts{display:flex;flex-direction:column;align-items:center;gap:2px}.lnk{font-size:14px}
-.layout{display:flex;max-width:1200px;margin:0 auto}
-.toc{position:sticky;top:48px;align-self:flex-start;width:260px;max-height:calc(100vh - 60px);overflow:auto;padding:16px;font-size:14px;line-height:1.4;border-right:1px solid var(--line)}
-.toc a{display:block;color:#333;text-decoration:none;padding:3px 0}.toc a:hover{color:var(--acc)}
-.doc{flex:1;min-width:0;padding:20px 28px 60px;max-width:860px}.doc h1{color:var(--ink);line-height:1.3}
-.doc h2{color:var(--ink);border-top:2px solid var(--line);padding-top:18px;margin-top:40px;scroll-margin-top:56px}
-.doc h3{scroll-margin-top:56px}.doc table{border-collapse:collapse;margin:12px 0;display:block;overflow-x:auto}
-.doc td,.doc th{border:1px solid var(--line);padding:6px 10px;vertical-align:top}.doc th{background:#f1ebe0}
-details.ans{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 14px;margin:10px 0}
-details.ans summary{cursor:pointer;font-weight:600;color:var(--ink)}
-a.testbtn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:8px 18px;border-radius:8px;font-weight:600}
-a.testbtn::before{content:"▶ "}
-footer{text-align:center;color:var(--mut);font-size:14px;padding:24px}
-@media(max-width:800px){.toc{display:none}.doc{padding:14px}.hero h1{font-size:26px}}
-</style></head><body><nav class="top"><a class="brand" href="index.html">GSSSB પ્રેક્ટિસ</a><a href="notes.html">રીઝનિંગ-ગણિત</a><a href="parta.html">બંધારણ-કોમ્પ્રિ.</a><a href="partb.html">ભાગ B ટેક્નિકલ</a><a href="index.html#tests">ટેસ્ટ</a></nav><div class="layout"><aside class="toc"><b>વિષયસૂચિ</b><a href="#આ-ડકયમનટ-વશ">આ ડૉક્યુમેન્ટ વિશે</a><a href="#b-1">1. Programming and Data
-Structures</a><a href="#પરગરમગ-ખયલ">1.1 પ્રોગ્રામિંગ ખ્યાલ</a><a href="#data-structures">1.2 Data structures</a><a href="#searching-sorting-complexity">1.3 Searching, sorting,
-complexity</a><a href="#શરટ-ટરક">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-2">2. Software Engineering</a><a href="#sdlc-અન-process-models">2.1 SDLC અને process models</a><a href="#requirements-design-project-management">2.2 Requirements,
-design, project management</a><a href="#testing-quality-maintenance">2.3 Testing, quality,
-maintenance</a><a href="#version-control-devops-secure-sdlc">2.4 Version control, DevOps,
-Secure SDLC</a><a href="#શરટ-ટરક-1">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-1">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-1">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-3">3. Application Development</a><a href="#web-technologies">3.1 Web technologies</a><a href="#apis">3.2 APIs</a><a href="#cloud-અન-modern-apps">3.3 Cloud અને modern apps</a><a href="#શરટ-ટરક-2">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-2">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-2">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-4">4. Databases</a><a href="#મળભત-ખયલ">4.1 મૂળભૂત ખ્યાલ</a><a href="#normalization">4.2 Normalization</a><a href="#sql">4.3 SQL</a><a href="#transactions-acid-cap-administration">4.4 Transactions, ACID,
-CAP, administration</a><a href="#શરટ-ટરક-3">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-3">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-3">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-5">5. Hardware and Software
-Licenses</a><a href="#software-licensing">5.1 Software licensing</a><a href="#hardware-warranty-amc-lifecycle-biosuefi">5.2 Hardware:
-warranty, AMC, lifecycle, BIOS/UEFI</a><a href="#શરટ-ટરક-4">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-4">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-4">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-6">6. Computer Networks</a><a href="#પરકર-topology-devices">6.1 પ્રકાર, topology, devices</a><a href="#transmission">6.2 Transmission</a><a href="#osi-અન-tcpip">6.3 OSI અને TCP/IP</a><a href="#ip-addressing">6.4 IP addressing</a><a href="#internet-services-emerging">6.5 Internet, services,
-emerging</a><a href="#શરટ-ટરક-5">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-5">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-5">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-7">7. Data Analytics</a><a href="#data-અન-analytics-પરકર">7.1 Data અને analytics પ્રકાર</a><a href="#warehouse-olap-bi">7.2 Warehouse, OLAP, BI</a><a href="#big-data">7.3 Big Data</a><a href="#શરટ-ટરક-6">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-6">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-6">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-8">8. Data Centre and Cloud</a><a href="#storage">8.1 Storage</a><a href="#high-availability-અન-disaster-recovery">8.2 High availability અને
-disaster recovery</a><a href="#virtualization">8.3 Virtualization</a><a href="#cloud-computing">8.4 Cloud computing</a><a href="#શરટ-ટરક-7">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-7">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-7">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-9">9. Cyber Security and
-Network Security</a><a href="#મળભત-ખયલ-1">9.1 મૂળભૂત ખ્યાલ</a><a href="#હમલ">9.2 હુમલા</a><a href="#સરકષ-ઉપય">9.3 સુરક્ષા ઉપાયો</a><a href="#ભરતન-સસથઓ-અન-કયદ">9.4 ભારતની સંસ્થાઓ અને કાયદા</a><a href="#શરટ-ટરક-8">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-8">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-8">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-10">10. e-Governance</a><a href="#મળભત">10.1 મૂળભૂત</a><a href="#platforms-અન-interoperability">10.2 Platforms અને
-interoperability</a><a href="#smart-governance-અન-dpi">10.3 Smart governance અને DPI</a><a href="#શરટ-ટરક-9">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-9">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-9">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-11">11. ગુજરાત અને કેન્દ્ર સરકારની IT/ITeS
-પહેલ</a><a href="#રષટરય-e-governance-તતર">11.1 રાષ્ટ્રીય e-Governance તંત્ર</a><a href="#ગજરતન-પહલ">11.2 ગુજરાતની પહેલ</a><a href="#નતઓ-અન-સસથઓ">11.3 નીતિઓ અને સંસ્થાઓ</a><a href="#શરટ-ટરક-10">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-10">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-10">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-12">12. Emerging Technologies</a><a href="#ai-ml-generative-ai">12.1 AI, ML, Generative AI</a><a href="#blockchain-iot-hpc-quantum-spatial">12.2 Blockchain, IoT, HPC,
-Quantum, Spatial</a><a href="#શરટ-ટરક-11">⚡ શોર્ટ ટ્રિક</a><a href="#પરકટસ-11">પ્રેક્ટિસ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-વભગ-12-અન-13">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ (વિભાગ 12 અને
-13)</a><a href="#b-13">13. ICT ના તાજેતરના પ્રવાહો</a><a href="#શરટ-ટરક-12">⚡ શોર્ટ ટ્રિક</a></aside><main class="doc"><h1>ભાગ B: ટેક્નિકલ વિષયો (120 ગુણ)</h1>
-<p>Dec 22, 2026 · @Chintan Ambaliya</p>
+<!DOCTYPE html><html lang="gu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ભાગ B: ટેક્નિકલ વિષયો (120 ગુણ)</title><meta name="theme-color" content="#ea580c"><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><nav class="top" id="top"><div class="in"><a class="brand" href="index.html"><img src="assets/icon-192.png" alt="">GSSSB પ્રેક્ટિસ</a><div class="links"><a href="index.html">હોમ</a><a href="notes.html">રીઝનિંગ-ગણિત</a><a href="parta.html">બંધારણ, કરન્ટ, કોમ્પ્રિ.</a><a href="partb.html" aria-current=page>ભાગ B ટેક્નિકલ</a><a href="index.html#tests">બધા ટેસ્ટ</a><a href="tests/mock.html" class=mock>મોક ટેસ્ટ</a></div><button class="burger" id="burger" aria-label="મેનૂ" aria-expanded="false">☰</button></div></nav><div class="layout"><aside class="toc"><b>વિષયસૂચિ</b><a class="l2" href="#આ-ડકયમનટ-વશ">આ ડૉક્યુમેન્ટ વિશે</a><a href="#b-1">1. Programming and Data Structures</a><a class="l2" href="#પરગરમગ-ખયલ">1.1 પ્રોગ્રામિંગ ખ્યાલ</a><a class="l2" href="#data-structures">1.2 Data structures</a><a class="l2" href="#searching-sorting-complexity">1.3 Searching, sorting, complexity</a><a class="l2" href="#શરટ-ટરક">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-2">2. Software Engineering</a><a class="l2" href="#sdlc-અન-process-models">2.1 SDLC અને process models</a><a class="l2" href="#requirements-design-project-management">2.2 Requirements, design, project management</a><a class="l2" href="#testing-quality-maintenance">2.3 Testing, quality, maintenance</a><a class="l2" href="#version-control-devops-secure-sdlc">2.4 Version control, DevOps, Secure SDLC</a><a class="l2" href="#શરટ-ટરક-1">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-1">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-1">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-3">3. Application Development</a><a class="l2" href="#web-technologies">3.1 Web technologies</a><a class="l2" href="#apis">3.2 APIs</a><a class="l2" href="#cloud-અન-modern-apps">3.3 Cloud અને modern apps</a><a class="l2" href="#શરટ-ટરક-2">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-2">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-2">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-4">4. Databases</a><a class="l2" href="#મળભત-ખયલ">4.1 મૂળભૂત ખ્યાલ</a><a class="l2" href="#normalization">4.2 Normalization</a><a class="l2" href="#sql">4.3 SQL</a><a class="l2" href="#transactions-acid-cap-administration">4.4 Transactions, ACID, CAP, administration</a><a class="l2" href="#શરટ-ટરક-3">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-3">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-3">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-5">5. Hardware and Software Licenses</a><a class="l2" href="#software-licensing">5.1 Software licensing</a><a class="l2" href="#hardware-warranty-amc-lifecycle-biosuefi">5.2 Hardware: warranty, AMC, lifecycle, BIOS/UEFI</a><a class="l2" href="#શરટ-ટરક-4">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-4">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-4">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-6">6. Computer Networks</a><a class="l2" href="#પરકર-topology-devices">6.1 પ્રકાર, topology, devices</a><a class="l2" href="#transmission">6.2 Transmission</a><a class="l2" href="#osi-અન-tcpip">6.3 OSI અને TCP/IP</a><a class="l2" href="#ip-addressing">6.4 IP addressing</a><a class="l2" href="#internet-services-emerging">6.5 Internet, services, emerging</a><a class="l2" href="#શરટ-ટરક-5">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-5">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-5">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-7">7. Data Analytics</a><a class="l2" href="#data-અન-analytics-પરકર">7.1 Data અને analytics પ્રકાર</a><a class="l2" href="#warehouse-olap-bi">7.2 Warehouse, OLAP, BI</a><a class="l2" href="#big-data">7.3 Big Data</a><a class="l2" href="#શરટ-ટરક-6">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-6">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-6">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-8">8. Data Centre and Cloud</a><a class="l2" href="#storage">8.1 Storage</a><a class="l2" href="#high-availability-અન-disaster-recovery">8.2 High availability અને disaster recovery</a><a class="l2" href="#virtualization">8.3 Virtualization</a><a class="l2" href="#cloud-computing">8.4 Cloud computing</a><a class="l2" href="#શરટ-ટરક-7">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-7">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-7">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-9">9. Cyber Security and Network Security</a><a class="l2" href="#મળભત-ખયલ-1">9.1 મૂળભૂત ખ્યાલ</a><a class="l2" href="#હમલ">9.2 હુમલા</a><a class="l2" href="#સરકષ-ઉપય">9.3 સુરક્ષા ઉપાયો</a><a class="l2" href="#ભરતન-સસથઓ-અન-કયદ">9.4 ભારતની સંસ્થાઓ અને કાયદા</a><a class="l2" href="#શરટ-ટરક-8">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-8">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-8">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-10">10. e-Governance</a><a class="l2" href="#મળભત">10.1 મૂળભૂત</a><a class="l2" href="#platforms-અન-interoperability">10.2 Platforms અને interoperability</a><a class="l2" href="#smart-governance-અન-dpi">10.3 Smart governance અને DPI</a><a class="l2" href="#શરટ-ટરક-9">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-9">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-9">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-11">11. ગુજરાત અને કેન્દ્ર સરકારની IT/ITeS પહેલ</a><a class="l2" href="#રષટરય-e-governance-તતર">11.1 રાષ્ટ્રીય e-Governance તંત્ર</a><a class="l2" href="#ગજરતન-પહલ">11.2 ગુજરાતની પહેલ</a><a class="l2" href="#નતઓ-અન-સસથઓ">11.3 નીતિઓ અને સંસ્થાઓ</a><a class="l2" href="#શરટ-ટરક-10">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-10">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-10">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ</a><a href="#b-12">12. Emerging Technologies</a><a class="l2" href="#ai-ml-generative-ai">12.1 AI, ML, Generative AI</a><a class="l2" href="#blockchain-iot-hpc-quantum-spatial">12.2 Blockchain, IoT, HPC, Quantum, Spatial</a><a class="l2" href="#શરટ-ટરક-11">⚡ શોર્ટ ટ્રિક</a><a class="l2" href="#પરકટસ-11">પ્રેક્ટિસ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-વભગ-12-અન-13">ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ (વિભાગ 12 અને 13)</a><a href="#b-13">13. ICT ના તાજેતરના પ્રવાહો</a><a class="l2" href="#શરટ-ટરક-12">⚡ શોર્ટ ટ્રિક</a></aside><main class="doc"><h1>ભાગ B: ટેક્નિકલ વિષયો (120 ગુણ)</h1>
 <h2 id="આ-ડકયમનટ-વશ">આ ડૉક્યુમેન્ટ વિશે</h2>
 <p>ભાગ B માં 120 પ્રશ્નો, 120 ગુણ છે, અને તેમાં પણ અલગથી 40% (48 ગુણ) જરૂરી છે. 13
 વિષયોમાંથી પ્રશ્નો આવે છે. સમજૂતી ગુજરાતીમાં છે અને ટેક્નિકલ શબ્દો અંગ્રેજીમાં રાખ્યા છે,
@@ -254,6 +212,20 @@ class નો એક જ object (logger, config). <strong>Factory</strong> = obje
 <li><p>BFS → shortest path (unweighted), level order. DFS → topological
 sort, cycle detection.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>Stack:</strong> push 5, 8, 2 પછી pop, pop → પહેલાં 2, પછી
+<strong>8</strong> નીકળે; stack માં 5 બાકી.</p></li>
+<li><p><strong>Queue:</strong> A, B, C લાઇનમાં આવ્યા → dequeue કરતાં પહેલો
+<strong>A</strong>.</p></li>
+<li><p><strong>Binary search:</strong> 1000 sorted elements → વધુમાં વધુ
+<strong>10</strong> સરખામણી (2¹⁰ = 1024).</p></li>
+<li><p><strong>Full binary tree:</strong> height 3 → 2⁴ − 1 = <strong>15
+nodes</strong>.</p></li>
+<li><p><strong>BFS/DFS:</strong> નકશામાં સરખા વજનવાળા રસ્તામાં સૌથી ટૂંકો
+માર્ગ → <strong>BFS</strong>; course prerequisite નો ક્રમ → <strong>DFS
+(topological sort)</strong>.</p></li>
+</ul>
 <h2 id="પરકટસ">પ્રેક્ટિસ</h2>
 <ol type="1">
 <li><p>Function calls સંભાળવા કયું data structure વપરાય છે?</p></li>
@@ -357,6 +329,17 @@ local repo → push → remote</strong>.</p></li>
 <li><p>Coupling <strong>ઓછું</strong>, cohesion <strong>વધુ</strong> = સારું
 design (“LC-HC”).</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>મોડેલ ઓળખો:</strong> "ગ્રાહકને requirement સ્પષ્ટ નથી, પહેલાં
+નમૂનો જોવો છે" → <strong>Prototype</strong>; "મોટો, જોખમી સંરક્ષણ પ્રોજેક્ટ" →
+<strong>Spiral</strong>.</p></li>
+<li><p><strong>Git ક્રમ:</strong> ફાઇલ બદલી → git add (staging) → git
+commit (local repo) → git push (remote).</p></li>
+<li><p><strong>LC-HC:</strong> Billing module બીજા module ની અંદરની
+variable સીધી બદલે → <strong>high coupling</strong> → ખરાબ
+design.</p></li>
+</ul>
 <h2 id="પરકટસ-1">પ્રેક્ટિસ</h2>
 <ol type="1">
 <li><p>Risk analysis પર સૌથી વધુ ભાર કયું model આપે છે?</p></li>
@@ -459,6 +442,18 @@ Native</strong> (Meta, JavaScript).</p></li>
 ભૂલ</strong>”.</p></li>
 <li><p>401 = ઓળખ નથી (login કરો); 403 = ઓળખ છે પણ પરવાનગી નથી.</p></li>
 <li><p>Flutter → <strong>Dart</strong>; React Native →
+<strong>JavaScript</strong>.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>Status code:</strong> 503 → “5 = અમારી ભૂલ” →
+<strong>server ભૂલ</strong> (service unavailable); 301 → બીજે જાઓ
+(redirect).</p></li>
+<li><p><strong>401 vs 403:</strong> login વગર page ખોલ્યું →
+<strong>401</strong>; login કર્યું પણ admin page ની પરવાનગી નથી →
+<strong>403</strong>.</p></li>
+<li><p><strong>Framework → ભાષા:</strong> Flutter app →
+<strong>Dart</strong>; React Native app →
 <strong>JavaScript</strong>.</p></li>
 </ul>
 <h2 id="પરકટસ-2">પ્રેક્ટિસ</h2>
@@ -603,6 +598,17 @@ optimization: indexes, EXPLAIN plan, SELECT * ટાળો.</p></li>
 nothing but the key (3NF)</strong>”.</p></li>
 <li><p>CROSS JOIN માં rows = m × n; 5 અને 4 rows → 20.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>SQL પ્રકાર:</strong> TRUNCATE → માળખું →
+<strong>DDL</strong>; GRANT → પરવાનગી → <strong>DCL</strong>; ROLLBACK →
+<strong>TCL</strong>.</p></li>
+<li><p><strong>Normal form:</strong> Student(ID, Course, StudentName) માં
+key (ID, Course) પણ StudentName ફક્ત ID પર આધારિત → “whole key” નહીં →
+<strong>2NF ભંગ</strong>.</p></li>
+<li><p><strong>CROSS JOIN:</strong> 6 rows × 3 rows = <strong>18
+rows</strong>.</p></li>
+</ul>
 <h2 id="પરકટસ-3">પ્રેક્ટિસ</h2>
 <ol type="1">
 <li><p>GRANT અને REVOKE કયા પ્રકારના commands છે?</p></li>
@@ -702,6 +708,15 @@ MIT/Apache/BSD = છૂટવાળાં.</p></li>
 <li><p>Patent grant ની વાત હોય તો જવાબ ઘણીવાર <strong>Apache
 2.0</strong>.</p></li>
 <li><p>BIOS ↔︎ MBR, UEFI ↔︎ GPT + Secure Boot.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>GPL:</strong> GPL library વાપરીને બનાવેલું app વિતરણ કરો →
+તમારો source code પણ <strong>GPL હેઠળ ખુલ્લો</strong> રાખવો પડે.</p></li>
+<li><p><strong>Patent grant:</strong> "કયું permissive license patent
+grant સ્પષ્ટ આપે?" → <strong>Apache 2.0</strong>.</p></li>
+<li><p><strong>BIOS/UEFI:</strong> 3 TB ડિસ્ક પરથી boot કરવું છે → MBR 2 TB
+સુધી જ → <strong>GPT + UEFI</strong>.</p></li>
 </ul>
 <h2 id="પરકટસ-4">પ્રેક્ટિસ</h2>
 <ol type="1">
@@ -895,6 +910,17 @@ Presentation, Application).</p></li>
 <li><p>Usable hosts = 2^(host bits) − 2: /26 → 2⁶ − 2 =
 <strong>62</strong>.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>OSI લેયર:</strong> TCP/UDP → “Throw” → 4થો
+<strong>Transport</strong>; IP address → “Not” → 3જો
+<strong>Network</strong>.</p></li>
+<li><p><strong>ઉપકરણ:</strong> MAC address વાપરીને frame મોકલે →
+<strong>Switch (લેયર 2)</strong>; બે network જોડે → <strong>Router (લેયર
+3)</strong>.</p></li>
+<li><p><strong>Usable hosts:</strong> /27 → host bits 5 → 2⁵ − 2 =
+<strong>30</strong>.</p></li>
+</ul>
 <h2 id="પરકટસ-5">પ્રેક્ટિસ</h2>
 <ol type="1">
 <li><p>HTTPS નો default port?</p></li>
@@ -1036,6 +1062,17 @@ metadata, privacy, access નિયમો.</p></li>
 સ્તર</strong>.</p></li>
 <li><p>OLTP = <strong>T</strong>ransaction (કાઉન્ટર), OLAP =
 <strong>A</strong>nalysis (રિપોર્ટ).</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>Analytics પ્રકાર:</strong> "ગયા મહિને ગ્રાહકો કેમ ઘટ્યા?" → કેમ
+→ <strong>Diagnostic</strong>; "આવતા મહિને કેટલું વેચાણ?" →
+<strong>Predictive</strong>.</p></li>
+<li><p><strong>Schema:</strong> Product dimension આગળ Category અને Brand
+table માં વહેંચાયેલ → ઘણાં સ્તર → <strong>Snowflake</strong>.</p></li>
+<li><p><strong>OLTP/OLAP:</strong> ATM માંથી પૈસા ઉપાડ →
+<strong>OLTP</strong>; 5 વર્ષનો વેચાણ ટ્રેન્ડ રિપોર્ટ →
+<strong>OLAP</strong>.</p></li>
 </ul>
 <h2 id="પરકટસ-6">પ્રેક્ટિસ</h2>
 <ol type="1">
@@ -1186,6 +1223,19 @@ network બધું software થી નિયંત્રિત).</p></li>
 સમય</strong>”.</p></li>
 <li><p>Pizza ઉદાહરણ: IaaS = સામગ્રી મળે, ઘરે બનાવો; PaaS = બનેલું ઘરે આવે; SaaS
 = રેસ્ટોરન્ટમાં ખાઓ.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>NAS/SAN:</strong> ઓફિસના બધા લોકો shared folder ખોલે →
+<strong>NAS (File)</strong>; database server ને raw disk volume જોઈએ →
+<strong>SAN (Block)</strong>.</p></li>
+<li><p><strong>RPO/RTO:</strong> "છેલ્લા 1 કલાકથી વધુ ડેટા ન ગુમાવાય" →
+<strong>RPO = 1 કલાક</strong>; “4 કલાકમાં સેવા પાછી” → <strong>RTO = 4
+કલાક</strong>.</p></li>
+<li><p><strong>Pizza:</strong> ખાલી virtual machine ભાડે →
+<strong>IaaS</strong>; ફક્ત code upload કરો, platform તૈયાર →
+<strong>PaaS</strong>; browser માં ઈમેલ સેવા →
+<strong>SaaS</strong>.</p></li>
 </ul>
 <h2 id="પરકટસ-7">પ્રેક્ટિસ</h2>
 <ol type="1">
@@ -1381,6 +1431,19 @@ Availability.</p></li>
 Smishing.</p></li>
 <li><p>70A = NCIIPC, 70B = CERT-In.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>CIA:</strong> SHA-256 hash મેળવીને ફાઇલ બદલાઈ નથી તે ચકાસ્યું →
+<strong>Integrity</strong>; વેબસાઇટ ટ્રાફિકથી બંધ →
+<strong>Availability</strong> પર હુમલો.</p></li>
+<li><p><strong>IDS/IPS:</strong> શંકાસ્પદ packet પર ફક્ત alert આપે →
+<strong>IDS</strong>; packet રોકી દે → <strong>IPS</strong>.</p></li>
+<li><p><strong>Phishing પ્રકાર:</strong> બેંકના નામે ફોન કરી OTP માગે →
+<strong>Vishing</strong>; SMS માં link →
+<strong>Smishing</strong>.</p></li>
+<li><p><strong>IT Act:</strong> સાયબર ઘટનાની રાષ્ટ્રીય એજન્સી → <strong>70B
+= CERT-In</strong>.</p></li>
+</ul>
 <h2 id="પરકટસ-8">પ્રેક્ટિસ</h2>
 <ol type="1">
 <li><p>Hashing CIA ના કયા ઘટકને ટેકો આપે છે?</p></li>
@@ -1462,6 +1525,16 @@ Accessibility: GIGW માર્ગદર્શિકા, બહુભાષી 
 કર્મચારી.</p></li>
 <li><p>“SDC + SWAN + CSC” = NeGP નું મૂળભૂત માળખું.</p></li>
 <li><p>NPCI → UPI, RuPay, BHIM, NETC, AePS.</p></li>
+</ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>બીજો અક્ષર:</strong> કંપની ઑનલાઇન GST રિટર્ન ભરે → સરકાર →
+વ્યવસાય → <strong>G2B</strong>; નાગરિક જન્મનો દાખલો કાઢે →
+<strong>G2C</strong>.</p></li>
+<li><p><strong>NeGP માળખું:</strong> "રાજ્યની બધી કચેરીઓને જોડતું નેટવર્ક" →
+<strong>SWAN</strong>; "ગામમાં સેવા કેન્દ્ર" → <strong>CSC</strong>.</p></li>
+<li><p><strong>NPCI:</strong> હાઇવે ટોલ FASTag → <strong>NETC</strong>
+(NPCI).</p></li>
 </ul>
 <h2 id="પરકટસ-9">પ્રેક્ટિસ</h2>
 <ol type="1">
@@ -1639,6 +1712,14 @@ SWAGAT = સ્વાગત (ફરિયાદ સાંભળવી).</p></li>
 <li><p>વર્ષો: NIC 1976, C-DAC 1988, STPI 1991, NeGP 2006, Digital India
 2015.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>નામમાંથી કામ:</strong> જમીનનો 7/12 ઉતારો ઑનલાઇન → Record
+of Rights → <strong>AnyROR</strong>; ખેડૂત સહાય યોજનાની અરજી →
+<strong>iKhedut</strong>.</p></li>
+<li><p><strong>વર્ષો:</strong> “NIC ની સ્થાપના?” → <strong>1976</strong>;
+“Digital India નો પ્રારંભ?” → <strong>2015</strong>.</p></li>
+</ul>
 <h2 id="પરકટસ-10">પ્રેક્ટિસ</h2>
 <ol type="1">
 <li><p>જમીનના 7/12 ના ઉતારા કયા પોર્ટલ પર મળે?</p></li>
@@ -1725,6 +1806,18 @@ Reinforcement".</p></li>
 <li><p>Federated = “<strong>data ઘરે, model મુસાફરીએ</strong>”.</p></li>
 <li><p>AR = ઉમેરે, VR = બદલે, MR = ભેળવે.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>ML પ્રકાર:</strong> ઈમેલ spam/not spam લેબલ સાથે શીખવું →
+<strong>Supervised</strong>; ગ્રાહકોને જૂથમાં વહેંચવા (લેબલ નથી) →
+<strong>Unsupervised</strong>; રોબોટ ઇનામથી ચાલતાં શીખે →
+<strong>Reinforcement</strong>.</p></li>
+<li><p><strong>Federated:</strong> ફોનનું keyboard તમારા ફોન પર જ શીખે, ફક્ત
+model update સર્વરે જાય → <strong>Federated learning</strong>.</p></li>
+<li><p><strong>AR/VR/MR:</strong> કેમેરામાં તમારા રૂમ પર નવું ફર્નિચર મૂકીને જોવું
+→ <strong>AR</strong>; headset માં આખું નવું દૃશ્ય →
+<strong>VR</strong>.</p></li>
+</ul>
 <h2 id="પરકટસ-11">પ્રેક્ટિસ</h2>
 <ol type="1">
 <li><p>લેબલ વગરના ડેટામાં જૂથ શોધવા કઈ રીત?</p></li>
@@ -1774,4 +1867,30 @@ edge AI, green computing, quantum-safe cryptography.</p></li>
 <li><p>મિશનનું નામ + વર્ષ + મંત્રાલય કોષ્ટકમાં લખો (દા.ત. NSM 2015, ISM 2021,
 NQM 2023, IndiaAI 2024).</p></li>
 </ul>
-</main></div><footer>GSSSB Technical Assistant પરીક્ષાની તૈયારી માટે. મફત ઉપયોગ માટે.</footer></body></html>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>જૂનો ખ્યાલ, નવો પ્રશ્ન:</strong> "નવું ડિજિટલ રેકર્ડ પ્લેટફોર્મ
+blockchain વાપરે છે, તેનો મુખ્ય ફાયદો?" → blockchain નો મૂળ ગુણ → <strong>રેકર્ડ
+બદલી ન શકાય (immutable)</strong>.</p></li>
+<li><p><strong>મિશન કોષ્ટક:</strong> “National Quantum Mission કયા વર્ષે
+મંજૂર થયું?” → <strong>2023</strong>; “IndiaAI Mission?” →
+<strong>2024</strong>.</p></li>
+</ul>
+</main></div><button class="tocbtn" id="tocbtn">☰ વિષયસૂચિ</button><footer>GSSSB Technical Assistant પરીક્ષાની તૈયારી માટે મફત અભ્યાસ સામગ્રી.</footer><script>
+(()=>{const T=document.getElementById('top'),b=document.getElementById('burger');
+b&&b.addEventListener('click',()=>{const o=T.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'});
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{T.classList.remove('open');b.textContent='☰'}));
+const pg=location.pathname.split('/').pop()||'index.html';const K='gs-pos-'+pg;
+const st={get:k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const toc=document.querySelector('.toc'),tb=document.getElementById('tocbtn');
+if(tb){tb.addEventListener('click',()=>document.body.classList.toggle('tocopen'));toc.addEventListener('click',e=>{if(e.target.closest('a'))document.body.classList.remove('tocopen')})}
+if(toc){
+ const links=[...toc.querySelectorAll('a')],hs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+ let cur=null;const mark=h=>{if(cur===h)return;cur=h;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h.id));const on=toc.querySelector('a.on');if(on&&!document.body.classList.contains('tocopen'))on.scrollIntoView({block:'nearest'})};
+ const pick=()=>{let h=hs[0];for(const x of hs){if(x.getBoundingClientRect().top<120)h=x;else break}if(h)mark(h);return h};
+ let t=0;addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const h=pick();st.set(K,{y:scrollY,id:h&&h.id});st.set('gs-last',{page:pg,title:document.title,sec:h?h.textContent.trim().slice(0,80):'',id:h&&h.id})},150)},{passive:true});
+ const s=st.get(K);if(!location.hash&&s&&s.y){requestAnimationFrame(()=>setTimeout(()=>{scrollTo(0,s.y);pick()},60))}else pick();
+}
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script></body></html>

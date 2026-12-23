@@ -1,41 +1,7 @@
-<!DOCTYPE html><html lang="gu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>ભાગ A: બંધારણ, કરન્ટ અફેર્સ અને કોમ્પ્રિહેન્શન</title>
-<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&display=swap" rel="stylesheet"><style>:root{--ink:#1f2a44;--acc:#c2410c;--bg:#faf7f2;--card:#fff;--line:#e6dfd3;--mut:#6b6457}
-*{box-sizing:border-box}body{margin:0;background:var(--bg);color:#222;font:17px/1.7 'Hind Vadodara',system-ui,sans-serif}
-a{color:var(--acc)}
-nav.top{position:sticky;top:0;z-index:20;background:var(--ink);display:flex;gap:18px;padding:10px 18px;flex-wrap:wrap}
-nav.top a{color:#fff;text-decoration:none;font-weight:600}nav.top .brand{color:#ffd27a;margin-right:auto}
-.hero{max-width:980px;margin:0 auto;padding:40px 20px 10px}.hero h1{font-size:34px;line-height:1.3;color:var(--ink);margin:0 0 10px}
-.cta{display:flex;gap:12px;flex-wrap:wrap;margin:18px 0}
-.btn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:6px 14px;border-radius:8px;font-weight:600}
-.btn.big{padding:12px 22px;font-size:19px}.btn.alt{background:var(--ink)}
-.feat{display:flex;gap:10px;flex-wrap:wrap;list-style:none;padding:0}.feat li{background:#fff;border:1px solid var(--line);border-radius:20px;padding:4px 12px;font-size:15px}
-.tests{max-width:980px;margin:0 auto;padding:10px 20px 40px}.part{grid-column:1/-1;margin:18px 0 0;color:var(--ink)}
-.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:12px}
-.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;align-items:center;gap:12px}
-.card .num{font-weight:700;color:#fff;background:var(--ink);border-radius:50%;min-width:34px;height:34px;display:grid;place-items:center}
-.card .nm{flex:1;font-weight:600;line-height:1.35}.acts{display:flex;flex-direction:column;align-items:center;gap:2px}.lnk{font-size:14px}
-.layout{display:flex;max-width:1200px;margin:0 auto}
-.toc{position:sticky;top:48px;align-self:flex-start;width:260px;max-height:calc(100vh - 60px);overflow:auto;padding:16px;font-size:14px;line-height:1.4;border-right:1px solid var(--line)}
-.toc a{display:block;color:#333;text-decoration:none;padding:3px 0}.toc a:hover{color:var(--acc)}
-.doc{flex:1;min-width:0;padding:20px 28px 60px;max-width:860px}.doc h1{color:var(--ink);line-height:1.3}
-.doc h2{color:var(--ink);border-top:2px solid var(--line);padding-top:18px;margin-top:40px;scroll-margin-top:56px}
-.doc h3{scroll-margin-top:56px}.doc table{border-collapse:collapse;margin:12px 0;display:block;overflow-x:auto}
-.doc td,.doc th{border:1px solid var(--line);padding:6px 10px;vertical-align:top}.doc th{background:#f1ebe0}
-details.ans{background:#fff;border:1px solid var(--line);border-radius:10px;padding:6px 14px;margin:10px 0}
-details.ans summary{cursor:pointer;font-weight:600;color:var(--ink)}
-a.testbtn{display:inline-block;background:var(--acc);color:#fff;text-decoration:none;padding:8px 18px;border-radius:8px;font-weight:600}
-a.testbtn::before{content:"▶ "}
-footer{text-align:center;color:var(--mut);font-size:14px;padding:24px}
-@media(max-width:800px){.toc{display:none}.doc{padding:14px}.hero h1{font-size:26px}}
-</style></head><body><nav class="top"><a class="brand" href="index.html">GSSSB પ્રેક્ટિસ</a><a href="notes.html">રીઝનિંગ-ગણિત</a><a href="parta.html">બંધારણ-કોમ્પ્રિ.</a><a href="partb.html">ભાગ B ટેક્નિકલ</a><a href="index.html#tests">ટેસ્ટ</a></nav><div class="layout"><aside class="toc"><b>વિષયસૂચિ</b><a href="#આ-ડકયમનટ-વશ">આ ડૉક્યુમેન્ટ વિશે</a><a href="#a-1">1. ભારતનું બંધારણ (10 ગુણ)</a><a href="#રજયશસતરન-સકલપન">1.1 રાજ્યશાસ્ત્રની સંકલ્પના</a><a href="#આમખ-preamble">1.2 આમુખ (Preamble)</a><a href="#લકશહ-રષટરવદ-બનસપરદયકત-અધકર-અન-નગરકતવ">1.3 લોકશાહી, રાષ્ટ્રવાદ,
-બિનસાંપ્રદાયિકતા, અધિકાર અને નાગરિકત્વ</a><a href="#બધરણન-ઘડતર-અન-લકષણ">1.4 બંધારણનું ઘડતર અને લક્ષણો</a><a href="#મળભત-અધકર-ફરજ-અન-મરગદરશક-સદધત">1.5 મૂળભૂત અધિકાર, ફરજો અને માર્ગદર્શક
-સિદ્ધાંતો</a><a href="#કનદર-અન-રજય-સતર-ધરસભ-કરબર-અન-નયયતતર">1.6 કેન્દ્ર અને રાજ્ય સ્તરે
-ધારાસભા, કારોબારી અને ન્યાયતંત્ર</a><a href="#સથનક-સવરજયન-સસથઓ">1.7 સ્થાનિક સ્વરાજ્યની સંસ્થાઓ</a><a href="#ભરતમ-પકષ-પદધતન-સવરપ">1.8 ભારતમાં પક્ષ પદ્ધતિનું સ્વરૂપ</a><a href="#ભરતમ-ચટણઓ">1.9 ભારતમાં ચૂંટણીઓ</a><a href="#ભરતય-લકશહ-પડકર-અન-પરતભવ">1.10 ભારતીય લોકશાહી: પડકારો અને
-પ્રતિભાવ</a><a href="#વકસ-અન-લકશહ">1.11 વિકાસ અને લોકશાહી</a><a href="#શરટ-ટરક-બધરણ">⚡ શોર્ટ ટ્રિક: બંધારણ</a><a href="#પરકટસ-બધરણ">પ્રેક્ટિસ: બંધારણ</a><a href="#ઓનલઇન-પરકટસ-ટસટ-બધરણ">1.12 ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ: બંધારણ</a><a href="#a-2">2. કરન્ટ અફેર્સ (10 ગુણ)</a><a href="#શ-વચવ-8-ખન">2.1 શું વાંચવું: 8 ખાનાં</a><a href="#તયરન-રત">2.2 તૈયારીની રીત</a><a href="#પયન-સથર-મહત-ઘણ-વર-પછય">2.3 પાયાની સ્થિર માહિતી (ઘણી વાર
-પુછાય)</a><a href="#શરટ-ટરક-કરનટ-અફરસ">⚡ શોર્ટ ટ્રિક: કરન્ટ અફેર્સ</a><a href="#a-3">3. કોમ્પ્રિહેન્શન: ગુજરાતી (5) + અંગ્રેજી
-(5)</a><a href="#રત-બન-ભષ-મટ">3.1 રીત (બંને ભાષા માટે)</a><a href="#વધન-અન-કરણ-assertion-reason">3.2 વિધાન અને કારણ
-(Assertion-Reason)</a><a href="#અગરજ-મટ-ઝડપ-ટપસ">3.3 અંગ્રેજી માટે ઝડપી ટિપ્સ</a><a href="#પરકટસ-ગજરત-ફકર">પ્રેક્ટિસ: ગુજરાતી ફકરો</a><a href="#practice-english-passage">Practice: English passage</a><a href="#ઓનલઇન-પરકટસ-ટસટ-કમપરહનશન">3.4 ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ: કોમ્પ્રિહેન્શન</a></aside><main class="doc"><h1>ભાગ A: બંધારણ, કરન્ટ અફેર્સ અને કોમ્પ્રિહેન્શન</h1>
-<p>Dec 22, 2026 · @Chintan Ambaliya</p>
+<!DOCTYPE html><html lang="gu"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>ભાગ A: બંધારણ, કરન્ટ અફેર્સ અને કોમ્પ્રિહેન્શન</title><meta name="theme-color" content="#ea580c"><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"></head><body><nav class="top" id="top"><div class="in"><a class="brand" href="index.html"><img src="assets/icon-192.png" alt="">GSSSB પ્રેક્ટિસ</a><div class="links"><a href="index.html">હોમ</a><a href="notes.html">રીઝનિંગ-ગણિત</a><a href="parta.html" aria-current=page>બંધારણ, કરન્ટ, કોમ્પ્રિ.</a><a href="partb.html">ભાગ B ટેક્નિકલ</a><a href="index.html#tests">બધા ટેસ્ટ</a><a href="tests/mock.html" class=mock>મોક ટેસ્ટ</a></div><button class="burger" id="burger" aria-label="મેનૂ" aria-expanded="false">☰</button></div></nav><div class="layout"><aside class="toc"><b>વિષયસૂચિ</b><a class="l2" href="#આ-ડકયમનટ-વશ">આ ડૉક્યુમેન્ટ વિશે</a><a href="#a-1">1. ભારતનું બંધારણ (10 ગુણ)</a><a class="l2" href="#રજયશસતરન-સકલપન">1.1 રાજ્યશાસ્ત્રની સંકલ્પના</a><a class="l2" href="#આમખ-preamble">1.2 આમુખ (Preamble)</a><a class="l2" href="#લકશહ-રષટરવદ-બનસપરદયકત-અધકર-અન-નગરકતવ">1.3 લોકશાહી, રાષ્ટ્રવાદ, બિનસાંપ્રદાયિકતા, અધિકાર અને નાગરિકત્વ</a><a class="l2" href="#બધરણન-ઘડતર-અન-લકષણ">1.4 બંધારણનું ઘડતર અને લક્ષણો</a><a class="l2" href="#મળભત-અધકર-ફરજ-અન-મરગદરશક-સદધત">1.5 મૂળભૂત અધિકાર, ફરજો અને માર્ગદર્શક સિદ્ધાંતો</a><a class="l2" href="#કનદર-અન-રજય-સતર-ધરસભ-કરબર-અન-નયયતતર">1.6 કેન્દ્ર અને રાજ્ય સ્તરે ધારાસભા, કારોબારી અને ન્યાયતંત્ર</a><a class="l2" href="#સથનક-સવરજયન-સસથઓ">1.7 સ્થાનિક સ્વરાજ્યની સંસ્થાઓ</a><a class="l2" href="#ભરતમ-પકષ-પદધતન-સવરપ">1.8 ભારતમાં પક્ષ પદ્ધતિનું સ્વરૂપ</a><a class="l2" href="#ભરતમ-ચટણઓ">1.9 ભારતમાં ચૂંટણીઓ</a><a class="l2" href="#ભરતય-લકશહ-પડકર-અન-પરતભવ">1.10 ભારતીય લોકશાહી: પડકારો અને પ્રતિભાવ</a><a class="l2" href="#વકસ-અન-લકશહ">1.11 વિકાસ અને લોકશાહી</a><a class="l2" href="#શરટ-ટરક-બધરણ">⚡ શોર્ટ ટ્રિક: બંધારણ</a><a class="l2" href="#પરકટસ-બધરણ">પ્રેક્ટિસ: બંધારણ</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-બધરણ">1.12 ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ: બંધારણ</a><a href="#a-2">2. કરન્ટ અફેર્સ (10 ગુણ)</a><a class="l2" href="#શ-વચવ-8-ખન">2.1 શું વાંચવું: 8 ખાનાં</a><a class="l2" href="#તયરન-રત">2.2 તૈયારીની રીત</a><a class="l2" href="#પયન-સથર-મહત-ઘણ-વર-પછય">2.3 પાયાની સ્થિર માહિતી (ઘણી વાર પુછાય)</a><a class="l2" href="#શરટ-ટરક-કરનટ-અફરસ">⚡ શોર્ટ ટ્રિક: કરન્ટ અફેર્સ</a><a href="#a-3">3. કોમ્પ્રિહેન્શન: ગુજરાતી (5) + અંગ્રેજી (5)</a><a class="l2" href="#રત-બન-ભષ-મટ">3.1 રીત (બંને ભાષા માટે)</a><a class="l2" href="#વધન-અન-કરણ-assertion-reason">3.2 વિધાન અને કારણ (Assertion-Reason)</a><a class="l2" href="#અગરજ-મટ-ઝડપ-ટપસ">3.3 અંગ્રેજી માટે ઝડપી ટિપ્સ</a><a class="l2" href="#પરકટસ-ગજરત-ફકર">પ્રેક્ટિસ: ગુજરાતી ફકરો</a><a class="l2" href="#practice-english-passage">Practice: English passage</a><a class="l2" href="#ઓનલઇન-પરકટસ-ટસટ-કમપરહનશન">3.4 ઓનલાઇન પ્રેક્ટિસ ટેસ્ટ: કોમ્પ્રિહેન્શન</a></aside><main class="doc"><h1>ભાગ A: બંધારણ, કરન્ટ અફેર્સ અને કોમ્પ્રિહેન્શન</h1>
 <h2 id="આ-ડકયમનટ-વશ">આ ડૉક્યુમેન્ટ વિશે</h2>
 <p>ભાગ A ના બાકીના ત્રણ વિષયો અહીં છે. રીઝનિંગ અને ગણિત માટે અલગ ડૉક્યુમેન્ટ
 "રીઝનિંગ અને ગણિત: સમજ, ઝડપી રીતો અને પ્રેક્ટિસ" જુઓ.</p>
@@ -372,6 +338,19 @@ GST).</p></li>
 <li><p><strong>વિકલ્પ ખોટા પાડવા:</strong> "માર્ગદર્શક સિદ્ધાંત અદાલતમાં લાગુ
 થાય" જેવું વાક્ય હંમેશાં ખોટું; "રાજ્યસભા વિસર્જન" ખોટું (કાયમી ગૃહ).</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>આંકડા 395-22-8:</strong> "મૂળ બંધારણમાં કેટલી અનુસૂચિ હતી?" →
+ત્રીજો આંકડો → <strong>8</strong> (395 અનુચ્છેદ, 22 ભાગ). "બંધારણ ઘડતાં કેટલો
+સમય લાગ્યો?" → <strong>2 વર્ષ 11 મહિના 18 દિવસ</strong>.</p></li>
+<li><p><strong>સુધારા જોડી:</strong> "મતદાનની ઉંમર 21 થી 18 કયા સુધારાથી?"
+→ 61 (1988) → <strong>61મો સુધારો</strong>.</p></li>
+<li><p><strong>અનુચ્છેદ જોડી:</strong> "રાજ્યમાં રાષ્ટ્રપતિ શાસન કયા અનુચ્છેદ
+હેઠળ?" → 352 / <strong>356</strong> / 360 ની ત્રિપુટીમાં વચ્ચેનો →
+<strong>356</strong>.</p></li>
+<li><p><strong>વિકલ્પ ખોટા પાડો:</strong> "રાષ્ટ્રપતિ રાજ્યસભાનું વિસર્જન કરી
+શકે" → રાજ્યસભા કાયમી ગૃહ → <strong>ખોટું</strong>.</p></li>
+</ul>
 <h2 id="પરકટસ-બધરણ">પ્રેક્ટિસ: બંધારણ</h2>
 <ol type="1">
 <li><p>આમુખમાં "સમાજવાદી" અને "બિનસાંપ્રદાયિક" શબ્દો કયા સુધારાથી
@@ -491,6 +470,18 @@ UNESCO વિશ્વ ધરોહર.</p></li>
 <li><p>આંકડા ગોળ યાદ રાખો (જેમ કે "આશરે 7%"), વિકલ્પો સામાન્ય રીતે દૂર-દૂર હોય
 છે.</p></li>
 </ul>
+<p><strong>⚡ ટ્રિકનાં ઉદાહરણ</strong></p>
+<ul>
+<li><p><strong>ગુજરાત-જોડાણ પહેલાં:</strong> “2023 માં UNWTO એ Best Tourism
+Village તરીકે કયું ગામ પસંદ કર્યું?” વિકલ્પોમાં ગુજરાતનું ધોરડો (કચ્છ) હોય તો તેને પહેલાં
+ચકાસો → <strong>ધોરડો</strong>.</p></li>
+<li><p><strong>50-50 નિયમ:</strong> 4 માંથી 2 વિકલ્પ કાઢી શકો તો અપેક્ષિત ગુણ
+= ½ × 1 − ½ × 0.25 = <strong>+0.375</strong>; એકેય ન કાઢી શકો તો ફક્ત
++0.06, એટલે સમય બચાવી આગળ વધો.</p></li>
+<li><p><strong>આંકડા ગોળ:</strong> "ભારતનો GDP વૃદ્ધિ દર આશરે કેટલો?" વિકલ્પ
+3.5%, 7.2%, 11%, 15% → "આશરે 7%" યાદ હોય તો
+<strong>7.2%</strong>.</p></li>
+</ul>
 <h1 id="a-3">3. કોમ્પ્રિહેન્શન: ગુજરાતી (5) + અંગ્રેજી
 (5)</h1>
 <h2 id="રત-બન-ભષ-મટ">3.1 રીત (બંને ભાષા માટે)</h2>
@@ -580,4 +571,21 @@ quickly”.</p></li>
 <p><a
 class="testbtn" href="tests/cm.html">કોમ્પ્રિહેન્શન
 પ્રેક્ટિસ ટેસ્ટ</a></p>
-</main></div><footer>GSSSB Technical Assistant પરીક્ષાની તૈયારી માટે. મફત ઉપયોગ માટે.</footer></body></html>
+</main></div><button class="tocbtn" id="tocbtn">☰ વિષયસૂચિ</button><footer>GSSSB Technical Assistant પરીક્ષાની તૈયારી માટે મફત અભ્યાસ સામગ્રી.</footer><script>
+(()=>{const T=document.getElementById('top'),b=document.getElementById('burger');
+b&&b.addEventListener('click',()=>{const o=T.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'});
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{T.classList.remove('open');b.textContent='☰'}));
+const pg=location.pathname.split('/').pop()||'index.html';const K='gs-pos-'+pg;
+const st={get:k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const toc=document.querySelector('.toc'),tb=document.getElementById('tocbtn');
+if(tb){tb.addEventListener('click',()=>document.body.classList.toggle('tocopen'));toc.addEventListener('click',e=>{if(e.target.closest('a'))document.body.classList.remove('tocopen')})}
+if(toc){
+ const links=[...toc.querySelectorAll('a')],hs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+ let cur=null;const mark=h=>{if(cur===h)return;cur=h;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h.id));const on=toc.querySelector('a.on');if(on&&!document.body.classList.contains('tocopen'))on.scrollIntoView({block:'nearest'})};
+ const pick=()=>{let h=hs[0];for(const x of hs){if(x.getBoundingClientRect().top<120)h=x;else break}if(h)mark(h);return h};
+ let t=0;addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const h=pick();st.set(K,{y:scrollY,id:h&&h.id});st.set('gs-last',{page:pg,title:document.title,sec:h?h.textContent.trim().slice(0,80):'',id:h&&h.id})},150)},{passive:true});
+ const s=st.get(K);if(!location.hash&&s&&s.y){requestAnimationFrame(()=>setTimeout(()=>{scrollTo(0,s.y);pick()},60))}else pick();
+}
+if('serviceWorker' in navigator&&location.protocol.startsWith('http'))navigator.serviceWorker.register('sw.js').catch(()=>{});
+})();
+</script></body></html>
