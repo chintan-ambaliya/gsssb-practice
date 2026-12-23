@@ -118,12 +118,18 @@ h2.h{font-size:26px;margin:8px 0 12px}
 .filt select{border:1.5px solid var(--line);background:var(--card);padding:4px 10px;min-height:40px}
 table.mt{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
 table.mt td,table.mt th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:start}
+html[data-lang=en] .lg-gu{display:none}html:not([data-lang=en]) .lg-en{display:none}
+.en2{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--mut);font-size:.95em}
+.en2i{display:block;color:var(--mut);font-size:.9em;margin-top:2px}
+.langsel{display:flex;align-items:center;gap:8px;justify-content:flex-end;font-size:14px;color:var(--mut);margin:-4px 0 6px}
+.langsel select,.langmini{font:inherit;font-size:14px;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 8px}
+.langmini{color:var(--ink);padding:5px 6px}
 </style>
-<script>(()=>{try{const r=document.documentElement,t=localStorage.getItem('gs-theme'),a=localStorage.getItem('gs-accent');if(t)r.dataset.theme=t;if(a)r.dataset.accent=a}catch(e){}})()</script><style>:root[data-accent]{--acc:light-dark(var(--pa),var(--pb));--acc2:light-dark(var(--pt),color-mix(in srgb,var(--pb) 20%,#141a2e));--bg:light-dark(color-mix(in srgb,var(--pt) 45%,#fff),color-mix(in srgb,var(--pb) 6%,#0b1020));--soft:light-dark(color-mix(in srgb,var(--pt) 55%,#fff),#1b2238);--line:light-dark(color-mix(in srgb,var(--pt) 70%,#dfe3ec),#262f4a)}:root[data-theme=dark][data-accent] .card .btn,:root[data-theme=dark][data-accent] .tocbtn{color:#0b1020}:root[data-accent=peach]{--pa:#ea580c;--pb:#fb923c;--pt:#ffedd5}:root[data-accent=mint]{--pa:#059669;--pb:#34d399;--pt:#d1fae5}:root[data-accent=sky]{--pa:#0284c7;--pb:#38bdf8;--pt:#e0f2fe}:root[data-accent=lavender]{--pa:#7c3aed;--pb:#a78bfa;--pt:#ede9fe}:root[data-accent=rose]{--pa:#e11d48;--pb:#fb7185;--pt:#ffe4e6}:root[data-accent=lemon]{--pa:#a16207;--pb:#facc15;--pt:#fef9c3}:root[data-accent=teal]{--pa:#0d9488;--pb:#2dd4bf;--pt:#ccfbf1}:root[data-accent=lilac]{--pa:#c026d3;--pb:#e879f9;--pt:#fae8ff}:root[data-accent=indigo]{--pa:#4f46e5;--pb:#818cf8;--pt:#e0e7ff}.palpop{position:fixed;z-index:60;background:var(--card,#fff);color:var(--ink,#111);border:1px solid var(--line,#ddd);border-radius:16px;padding:12px;box-shadow:0 16px 40px rgb(0 0 0/.25);display:grid;grid-template-columns:repeat(3,auto);gap:8px;font:600 13px "Hind Vadodara",sans-serif}.palpop button{display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px;border-radius:10px}.palpop i{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px rgb(0 0 0/.15)}.palpop button.on i{box-shadow:0 0 0 3px var(--acc)}</style><link rel="manifest" href="../manifest.json"><link rel="icon" href="../assets/icon-192.png"><style>.sitebar{background:#0f172a;padding:6px 14px;font:600 14px 'Hind Vadodara',sans-serif;display:flex;gap:16px;flex-wrap:wrap}.sitebar a{color:#fff;text-decoration:none}.sitebar a.n{color:#ffd27a}</style></head>
-<body><div class="sitebar"><a href="../index.html#tests">← બધા ટેસ્ટ</a><a href="../index.html">હોમ</a><a class="n" href="../notes.html#sec-18">આ વિષયની નોંધ</a><a href="#" style="margin-left:auto" onclick="var r=document.documentElement,d=(r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark'?'light':'dark';r.dataset.theme=d;try{localStorage.setItem('gs-theme',d)}catch(e){}return false">🌓 મોડ</a><a href="#" data-pal>🎨 રંગ</a></div>
-<header class="hd"><div class="wrap"><div><h1>ગાણિતિક ક્રિયાઓ</h1><p>દરેક ટેસ્ટમાં નવા પ્રશ્નો · 4 વિકલ્પ · ટાઇમર અથવા ટાઇમર વગર · +1 / −0.25</p></div><p id="best"></p></div></header>
+<script>(()=>{try{const r=document.documentElement,t=localStorage.getItem('gs-theme'),a=localStorage.getItem('gs-accent');if(t)r.dataset.theme=t;if(a)r.dataset.accent=a}catch(e){}})()</script><style>:root[data-accent]{--acc:light-dark(var(--pa),var(--pb));--acc2:light-dark(var(--pt),color-mix(in srgb,var(--pb) 20%,#141a2e));--bg:light-dark(color-mix(in srgb,var(--pt) 45%,#fff),color-mix(in srgb,var(--pb) 6%,#0b1020));--soft:light-dark(color-mix(in srgb,var(--pt) 55%,#fff),#1b2238);--line:light-dark(color-mix(in srgb,var(--pt) 70%,#dfe3ec),#262f4a)}:root[data-theme=dark][data-accent] .card .btn,:root[data-theme=dark][data-accent] .tocbtn{color:#0b1020}:root[data-accent=peach]{--pa:#ea580c;--pb:#fb923c;--pt:#ffedd5}:root[data-accent=mint]{--pa:#059669;--pb:#34d399;--pt:#d1fae5}:root[data-accent=sky]{--pa:#0284c7;--pb:#38bdf8;--pt:#e0f2fe}:root[data-accent=lavender]{--pa:#7c3aed;--pb:#a78bfa;--pt:#ede9fe}:root[data-accent=rose]{--pa:#e11d48;--pb:#fb7185;--pt:#ffe4e6}:root[data-accent=lemon]{--pa:#a16207;--pb:#facc15;--pt:#fef9c3}:root[data-accent=teal]{--pa:#0d9488;--pb:#2dd4bf;--pt:#ccfbf1}:root[data-accent=lilac]{--pa:#c026d3;--pb:#e879f9;--pt:#fae8ff}:root[data-accent=indigo]{--pa:#4f46e5;--pb:#818cf8;--pt:#e0e7ff}.palpop{position:fixed;z-index:60;background:var(--card,#fff);color:var(--ink,#111);border:1px solid var(--line,#ddd);border-radius:16px;padding:12px;box-shadow:0 16px 40px rgb(0 0 0/.25);display:grid;grid-template-columns:repeat(3,auto);gap:8px;font:600 13px "Hind Vadodara",sans-serif}.palpop button{display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px;border-radius:10px}.palpop i{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px rgb(0 0 0/.15)}.palpop button.on i{box-shadow:0 0 0 3px var(--acc)}html[data-lang=en] .lg-gu{display:none}html:not([data-lang=en]) .lg-en{display:none}.langsel2{font:600 14px inherit;background:transparent;color:#fff;border:1px solid rgb(255 255 255/.25);border-radius:10px;height:40px;padding:0 6px;flex:none}.langsel2 option{color:#111}</style><link rel="manifest" href="../manifest.json"><link rel="icon" href="../assets/icon-192.png"><style>.sitebar{background:#0f172a;padding:6px 14px;font:600 14px 'Hind Vadodara',sans-serif;display:flex;gap:16px;flex-wrap:wrap}.sitebar a{color:#fff;text-decoration:none}.sitebar a.n{color:#ffd27a}</style></head>
+<body><div class="sitebar"><a href="../index.html#tests"><span class="lg-gu">← બધા ટેસ્ટ</span><span class="lg-en">← All tests</span></a><a href="../index.html"><span class="lg-gu">હોમ</span><span class="lg-en">Home</span></a><a class="n" href="../notes.html#sec-18"><span class="lg-gu">આ વિષયની નોંધ</span><span class="lg-en">Notes for this topic</span></a><a href="#" style="margin-left:auto" onclick="var r=document.documentElement,d=(r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark'?'light':'dark';r.dataset.theme=d;try{localStorage.setItem('gs-theme',d)}catch(e){}return false">🌓 <span class="lg-gu">મોડ</span><span class="lg-en">Mode</span></a><a href="#" data-pal>🎨 <span class="lg-gu">રંગ</span><span class="lg-en">Colour</span></a></div>
+<header class="hd"><div class="wrap"><div><h1><span class="lg-gu">ગાણિતિક ક્રિયાઓ</span><span class="lg-en">Mathematical Operations</span></h1><p><span class="lg-gu">દરેક ટેસ્ટમાં નવા પ્રશ્નો · 4 વિકલ્પ · ટાઇમર અથવા ટાઇમર વગર · +1 / −0.25</span><span class="lg-en">New questions in every test · 4 options · with or without timer · +1 / −0.25</span></p></div><p id="best"></p></div></header>
 <main class="wrap" id="app"></main>
-<script>
+<script>const TITLE_EN="Mathematical Operations";</script><script>
 {
 const R=n=>Math.floor(Math.random()*n), pick=a=>a[R(a.length)], rng=(a,b)=>a+R(b-a+1);
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -154,7 +160,13 @@ const fixed=(list,ai)=>({o:list.slice(),a:ai});
 const try_=(f,n=400)=>{for(let i=0;i<n;i++){const r=f();if(r)return r}return null};
 // question-bank helper: rows = [question, answer, [wrong1, wrong2, wrong3], explanation]
 const bank=(name,rows)=>({n:name,f:g=>{const r=pick(rows);return Q(g,r[0],pack(r[1],r[2],[],''),r[3]?`${r[3]}`:`સાચો જવાબ: ${r[1]}.`)}});
-const G=(function(){
+const GF=(function(EN){const NM=[(EN?"Amit":'અમિત'),(EN?"Ravi":'રવિ'),(EN?"Mahesh":'મહેશ'),(EN?"Ketan":'કેતન'),(EN?"Nirav":'નીરવ'),(EN?"Parth":'પાર્થ'),(EN?"Suresh":'સુરેશ'),(EN?"Dhruv":'ધ્રુવ'),(EN?"Hardik":'હાર્દિક'),(EN?"Vivek":'વિવેક')];
+const FM=[(EN?"Reena":'રીના'),(EN?"Pooja":'પૂજા'),(EN?"Neha":'નેહા'),(EN?"Hetal":'હેતલ'),(EN?"Kajal":'કાજલ'),(EN?"Bhumi":'ભૂમિ'),(EN?"Mansi":'માનસી'),(EN?"Priya":'પ્રિયા'),(EN?"Shruti":'શ્રુતિ'),(EN?"Komal":'કોમલ')];
+const NAMES=[...NM,...FM];
+const names=k=>shuf(NAMES).slice(0,k);
+const bank=(name,rows)=>({n:name,f:g=>{const r=pick(rows);return Q(g,r[0],pack(r[1],r[2],[],''),r[3]?`${r[3]}`:(EN?`Correct answer: ${r[1]}.`:`સાચો જવાબ: ${r[1]}.`))}});
+
+return (function(){
 const OPS=['+','−','×','÷'];
 const ev=(nums,ops)=>{let a=nums.slice(),o=ops.slice();for(const set of [['×','÷'],['+','−']]){for(let i=0;i<o.length;){if(set.includes(o[i])){const x=a[i],y=a[i+1];let r;if(o[i]==='×')r=x*y;else if(o[i]==='÷'){if(y===0||x%y)return NaN;r=x/y}else if(o[i]==='+')r=x+y;else r=x-y;a.splice(i,2,r);o.splice(i,1)}else i++}}return a[0]};
 const lr=(nums,ops)=>{let r=nums[0];ops.forEach((o,i)=>{const y=nums[i+1];r=o==='+'?r+y:o==='−'?r-y:o==='×'?r*y:r/y});return r};
@@ -164,35 +176,40 @@ function subQ(g){return try_(()=>{const perm=shuf(OPS);while(perm.some((p,i)=>p=
  const raw=ev(nums,ops),l=lr(nums,real);
  const p=pack(v,[raw,l,v+2,v-2,v+5].filter(x=>Number.isInteger(x)),[],'');
  const expr=nums.map((n,i)=>i<k?`${n} ${ops[i]} `:n).join('');
- return Q(g,`જો ${OPS.map(o=>`'${o}' નો અર્થ '${map[o]}'`).join(', ')} હોય, તો ${expr} = ?`,p,`ચિહ્ન બદલો: ${nums.map((n,i)=>i<k?`${n} ${real[i]} `:n).join('')}. હવે BODMAS (પહેલાં ÷ ×, પછી + −) = ${v}.`)})}
+ return Q(g,(EN?`If ${OPS.map(o=>`'${o}' means '${map[o]}'`).join(', ')}, then ${expr} = ?`:`જો ${OPS.map(o=>`'${o}' નો અર્થ '${map[o]}'`).join(', ')} હોય, તો ${expr} = ?`),p,(EN?`Replace the signs: ${nums.map((n,i)=>i<k?`${n} ${real[i]} `:n).join('')}. Now BODMAS (first ÷ ×, then + −) = ${v}.`:`ચિહ્ન બદલો: ${nums.map((n,i)=>i<k?`${n} ${real[i]} `:n).join('')}. હવે BODMAS (પહેલાં ÷ ×, પછી + −) = ${v}.`))})}
 function bodQ(g){return try_(()=>{const k=rng(3,5),nums=[...Array(k+1)].map(()=>rng(2,25)),ops=[...Array(k)].map(()=>pick(OPS));const v=ev(nums,ops);if(!Number.isInteger(v)||v<=0||v>400)return null;
  const l=lr(nums,ops);const p=pack(v,[l,v+1,v-1,v+3].filter(x=>Number.isInteger(x)),[],'');
- return Q(g,`સાદું રૂપ આપો: ${nums.map((n,i)=>i<k?`${n} ${ops[i]} `:n).join('')}`,p,`BODMAS: પહેલાં ÷ અને × ડાબેથી જમણે, પછી + અને −. જવાબ ${v}. ${Number.isInteger(l)&&l!==v?`જાળ: ડાબેથી સીધું ગણવું (${l}).`:''}`)})}
+ return Q(g,(EN?`Simplify: ${nums.map((n,i)=>i<k?`${n} ${ops[i]} `:n).join('')}`:`સાદું રૂપ આપો: ${nums.map((n,i)=>i<k?`${n} ${ops[i]} `:n).join('')}`),p,(EN?`BODMAS: first ÷ and × from left to right, then + and −. Answer ${v}. ${Number.isInteger(l)&&l!==v?`Trap: working straight from left to right (${l}).`:''}`:`BODMAS: પહેલાં ÷ અને × ડાબેથી જમણે, પછી + અને −. જવાબ ${v}. ${Number.isInteger(l)&&l!==v?`જાળ: ડાબેથી સીધું ગણવું (${l}).`:''}`))})}
 const CF=[{s:'a ⊕ b = a² + b²',f:(a,b)=>a*a+b*b},{s:'a ⊕ b = a² − ab + b',f:(a,b)=>a*a-a*b+b},{s:'a ⊕ b = (a + b)² − ab',f:(a,b)=>(a+b)**2-a*b},{s:'a ⊕ b = 2a + 3b',f:(a,b)=>2*a+3*b},{s:'a ⊕ b = ab + a − b',f:(a,b)=>a*b+a-b},{s:'a ⊕ b = (a − b)² + 2ab',f:(a,b)=>(a-b)**2+2*a*b}];
 function customQ(g){return try_(()=>{const c=pick(CF),a=rng(2,9),b=rng(2,9),nest=R(3)===0;let v,q,e;
- if(nest){const x=c.f(a,b),z=rng(1,4);v=c.f(x,z);q=`જો ${c.s} હોય, તો (${a} ⊕ ${b}) ⊕ ${z} = ?`;e=`${a} ⊕ ${b} = ${x}. પછી ${x} ⊕ ${z} = ${v}.`}
- else{v=c.f(a,b);q=`જો ${c.s} હોય, તો ${a} ⊕ ${b} = ?`;e=`a = ${a}, b = ${b} મૂકો: ${v}.`}
- if(v<=0||v>20000)return null;const p=pack(v,[c.f(b,a),v+a,v-b,v+1],[],'');return Q(g,q,p,e+' ધ્યાન: a અને b નો ક્રમ ઉલટાવવો નહીં.')})}
+ if(nest){const x=c.f(a,b),z=rng(1,4);v=c.f(x,z);q=(EN?`If ${c.s}, then (${a} ⊕ ${b}) ⊕ ${z} = ?`:`જો ${c.s} હોય, તો (${a} ⊕ ${b}) ⊕ ${z} = ?`);e=(EN?`${a} ⊕ ${b} = ${x}. Then ${x} ⊕ ${z} = ${v}.`:`${a} ⊕ ${b} = ${x}. પછી ${x} ⊕ ${z} = ${v}.`)}
+ else{v=c.f(a,b);q=(EN?`If ${c.s}, then ${a} ⊕ ${b} = ?`:`જો ${c.s} હોય, તો ${a} ⊕ ${b} = ?`);e=(EN?`Put a = ${a}, b = ${b}: ${v}.`:`a = ${a}, b = ${b} મૂકો: ${v}.`)}
+ if(v<=0||v>20000)return null;const p=pack(v,[c.f(b,a),v+a,v-b,v+1],[],'');return Q(g,q,p,e+(EN?" Note: do not swap the order of a and b.":' ધ્યાન: a અને b નો ક્રમ ઉલટાવવો નહીં.'))})}
 function signQ(g){return try_(()=>{const nums=[...Array(4)].map(()=>rng(2,15)),ops=shuf(OPS).slice(0,3);const v=ev(nums,ops);if(!Number.isInteger(v)||v<=0)return null;
  const [x,y]=shuf(['+','−','×','÷']).slice(0,2);const sw=o=>o===x?y:o===y?x:o;const wrongOps=ops.map(sw);
  const shown=`${nums.map((n,i)=>i<3?`${n} ${wrongOps[i]} `:n).join('')} = ${v}`;
- const ans=`${x} અને ${y}`;const others=[['+','×'],['−','÷'],['+','−'],['×','÷'],['+','÷'],['−','×']].map(([a,b])=>`${a} અને ${b}`).filter(s=>s!==ans&&s!==`${y} અને ${x}`);
+ const ans=(EN?`${x} and ${y}`:`${x} અને ${y}`);const others=[['+','×'],['−','÷'],['+','−'],['×','÷'],['+','÷'],['−','×']].map(([a,b])=>(EN?`${a} and ${b}`:`${a} અને ${b}`)).filter(s=>s!==ans&&s!==(EN?`${y} and ${x}`:`${y} અને ${x}`));
  if(ev(nums,wrongOps)===v)return null;
  // ensure no other pair makes it true
  const pairs=[['+','×'],['−','÷'],['+','−'],['×','÷'],['+','÷'],['−','×']];let cnt=0;for(const[a,b]of pairs){const r=ev(nums,wrongOps.map(o=>o===a?b:o===b?a:o));if(r===v)cnt++}if(cnt!==1)return null;
  const p=pack(ans,others,[],'');
- return Q(g,`કયાં બે ચિહ્નોની અદલાબદલી કરતાં આ સમીકરણ સાચું બને? ${shown}`,p,`${x} અને ${y} બદલતાં: ${nums.map((n,i)=>i<3?`${n} ${ops[i]} `:n).join('')} = ${v} ✓.`)})}
-const G={sub:{n:'ચિહ્ન બદલીને કિંમત',f:subQ},bodmas:{n:'BODMAS',f:bodQ},custom:{n:'નવી ક્રિયા (⊕)',f:customQ},sign:{n:'ચિહ્ન અદલાબદલી',f:signQ}};
+ return Q(g,(EN?`Interchanging which two signs makes this equation correct? ${shown}`:`કયાં બે ચિહ્નોની અદલાબદલી કરતાં આ સમીકરણ સાચું બને? ${shown}`),p,(EN?`Interchanging ${x} and ${y}: ${nums.map((n,i)=>i<3?`${n} ${ops[i]} `:n).join('')} = ${v} ✓.`:`${x} અને ${y} બદલતાં: ${nums.map((n,i)=>i<3?`${n} ${ops[i]} `:n).join('')} = ${v} ✓.`))})}
+const G={sub:{n:(EN?"Value after replacing signs":'ચિહ્ન બદલીને કિંમત'),f:subQ},bodmas:{n:'BODMAS',f:bodQ},custom:{n:(EN?"New operation (⊕)":'નવી ક્રિયા (⊕)'),f:customQ},sign:{n:(EN?"Swapping signs":'ચિહ્ન અદલાબદલી'),f:signQ}};
 
-;const __T={"sub": "પહેલાં ચિહ્ન બદલીને આખું વાક્ય ફરી લખો, પછી BODMAS. ઉદા. '+' = '×': 4 + 3 − 2 → 4 × 3 − 2 = 10.", "bodmas": "પહેલાં ÷ ×, ડાબેથી જમણે; પછી + −. ઉદા. 18 ÷ 3 × 2 + 4 = 12 + 4 = 16.", "custom": "a અને b ની કિંમત સીધી સૂત્રમાં મૂકો; ક્રમ ન બદલો. ઉદા. a ⊕ b = a² + b → 3 ⊕ 2 = 11.", "sign": "દરેક વિકલ્પની અદલાબદલી કરી ગણો; પહેલો સાચો મળે ત્યાં અટકો. ઉદા. 6 + 2 × 3 = 24 માં + ↔ × → 6 × 2 + 3 = 15 ખોટું."};for(const g in G){if(!__T[g])throw new Error("no trick 18 "+g);G[g].t=__T[g]}
-return G})();
+;const __T=EN?{"sub": "First rewrite the whole expression with the signs replaced, then BODMAS. E.g. '+' = '×': 4 + 3 − 2 → 4 × 3 − 2 = 10.", "bodmas": "First ÷ ×, left to right; then + −. E.g. 18 ÷ 3 × 2 + 4 = 12 + 4 = 16.", "custom": "Put the values of a and b straight into the formula; do not swap them. E.g. a ⊕ b = a² + b → 3 ⊕ 2 = 11.", "sign": "Try each swap and calculate; stop at the first correct one. E.g. in 6 + 2 × 3 = 24, + ↔ × → 6 × 2 + 3 = 15, wrong."}:{"sub": "પહેલાં ચિહ્ન બદલીને આખું વાક્ય ફરી લખો, પછી BODMAS. ઉદા. '+' = '×': 4 + 3 − 2 → 4 × 3 − 2 = 10.", "bodmas": "પહેલાં ÷ ×, ડાબેથી જમણે; પછી + −. ઉદા. 18 ÷ 3 × 2 + 4 = 12 + 4 = 16.", "custom": "a અને b ની કિંમત સીધી સૂત્રમાં મૂકો; ક્રમ ન બદલો. ઉદા. a ⊕ b = a² + b → 3 ⊕ 2 = 11.", "sign": "દરેક વિકલ્પની અદલાબદલી કરી ગણો; પહેલો સાચો મળે ત્યાં અટકો. ઉદા. 6 + 2 × 3 = 24 માં + ↔ × → 6 × 2 + 3 = 15 ખોટું."};for(const g in G){if(!__T[g])throw new Error("no trick 18 "+g);G[g].t=__T[g]}
+return G})()});
+const G=GF(false),GE=GF(true);
 const ALL=Object.keys(G);
 const valid=q=>q&&Array.isArray(q.o)&&q.o.length===4&&new Set(q.o).size===4&&q.a>=0&&q.a<4;
+const __seed=()=>(Math.random()*2147483647)|0;
+function __run(GG,g,seed){let s0=seed;const real=Math.random;Math.random=()=>{s0|=0;s0=s0+0x6D2B79F5|0;let t=Math.imul(s0^s0>>>15,1|s0);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};try{return GG[g].f(g)}catch(e){return null}finally{Math.random=real}}
+function genPair(GG,GGE,g){const sd=__seed();const q=__run(GG,g,sd);if(!valid(q))return null;if(GGE&&GGE[g]){const e=__run(GGE,g,sd);if(valid(e)&&e.a===q.a&&(e.q!==q.q||e.o.join()!==q.o.join()||e.e!==q.e))q.en={q:e.q,o:e.o,e:e.e}}return q}
+
 function makeTest(set){
  const out=[],seen=new Set(),cnt={};let bag=[];
  for(let guard=0;out.length<set.n&&guard<3000;guard++){
   if(!bag.length)bag=shuf(set.grp);const g=bag.pop();let q;
-  try{q=G[g].f(g)}catch(e){q=null}
+  q=genPair(G,GE,g)
   if(!valid(q)||seen.has(q.q))continue;
   if(G[g].cap&&set.grp.length>1&&(cnt[g]||0)>=G[g].cap*Math.ceil(set.n/20))continue;
   seen.add(q.q);cnt[g]=(cnt[g]||0)+1;out.push(q);
@@ -201,22 +218,31 @@ function makeTest(set){
 }
 /* ---------- state ---------- */
 const MOCK=typeof SECS!=='undefined';
-const KEY='p18-',TITLE=document.title.replace(' પ્રેક્ટિસ ટેસ્ટ','');
-const meta=q=>(MOCK?GEN[q.k][q.g]:G[q.g])||{n:'',t:''};
+let LANG=(()=>{try{return localStorage.getItem('gs-lang')||'gu'}catch(e){return 'gu'}})();if(!['gu','en','both'].includes(LANG))LANG='gu';let EN=LANG==='en';
+const applyLang=()=>{document.documentElement.dataset.lang=LANG;document.documentElement.lang=EN?'en':'gu';document.title=EN?TITLE_EN+' Practice Test':TITLE+' '+(EN?"પ્રેક્ટિસ ટેસ્ટ":"પ્રેક્ટિસ ટેસ્ટ")+''};
+const setLang=l=>{LANG=l;EN=l==='en';try{localStorage.setItem('gs-lang',l)}catch(e){}applyLang();render()};
+addEventListener('storage',e=>{if(e.key==='gs-lang'&&e.newValue&&e.newValue!==LANG)setLang(e.newValue)});
+const dual=(g,e)=>{if(LANG==='gu'||e==null||e===g)return g;if(LANG==='en')return e;return `${g}<div class="en2">${e}</div>`};
+const dualI=(g,e)=>{if(LANG==='gu'||e==null||e===g)return g;if(LANG==='en')return e;return `${g}<span class="en2i">${e}</span>`};
+const QQ=q=>dual(q.q,q.en&&q.en.q),QO=(q,i)=>i<0?'—':dualI(q.o[i],q.en&&q.en.o[i]),QE=q=>dual(q.e,q.en&&q.en.e);
+const langSel=()=>`<label class="langsel"><span>${EN?'Language':''+(EN?"ભાષા":"ભાષા")+''}</span><select id="lang"><option value="gu"${LANG==='gu'?' selected':''}>${EN?"ગુજરાતી":"ગુજરાતી"}</option><option value="en"${LANG==='en'?' selected':''}>English</option><option value="both"${LANG==='both'?' selected':''}>${EN?"બંને / Both":"બંને / Both"}</option></select></label>`;
+const KEY='p18-',TITLE=document.title.replace(' '+(EN?"પ્રેક્ટિસ ટેસ્ટ":"પ્રેક્ટિસ ટેસ્ટ")+'','');applyLang();
+const meta=q=>{const m=(MOCK?GEN[q.k]&&GEN[q.k][q.g]:G[q.g])||{n:'',t:''};const e=MOCK?GENE[q.k]&&GENE[q.k][q.g]:GE[q.g];return{n:EN&&e?e.n:m.n,t:dual(m.t,e&&e.t)}};
+const gname=g=>EN&&GE[g]?GE[g].n:G[g].n,sn=x=>EN?x.ne:x.n,ssh=x=>EN?x.she:x.sh;
 const DEF=MOCK?{n:210,sec:180*60/210,timer:true,practice:false}:{n:20,sec:45,grp:ALL.slice(),practice:false};
 let S={phase:'setup',set:{...DEF},qs:[],ans:[],mk:[],spent:[],idx:0,used:0,total:0,when:0};
 const $=id=>document.getElementById(id), app=$('app');
 const ls={get(k){try{return JSON.parse(localStorage.getItem(KEY+k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(KEY+k)}catch(e){}}};
 const saveSet=()=>ls.set('set',S.set);
 const saveExam=()=>{if(S.qs.length)ls.set('exam',{v:2,phase:S.phase,set:S.set,qs:S.qs,ans:S.ans,mk:S.mk,spent:S.spent,idx:S.idx,used:S.used,total:S.total,when:S.when})};
-const showBest=()=>{const b=ls.get('best');$('best').textContent=b?`શ્રેષ્ઠ: ${b.s} / ${b.n} (${b.p}%)`:''};
+const showBest=()=>{const b=ls.get('best');$('best').textContent=b?`${EN?"Best:":"શ્રેષ્ઠ:"} ${b.s} / ${b.n} (${b.p}%)`:''};
 const fmt=ms=>{const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,'0');return h?`${h}:${String(m).padStart(2,'0')}:${x}`:`${String(m).padStart(2,'0')}:${x}`};
 const toast=t=>{const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),3200)};
 const secOf=i=>MOCK?S.qs[i].s:0;
 
 function startTest(qs){
  S.qs=qs||(MOCK?makeMock():makeTest(S.set));
- if(!S.qs.length){toast('પ્રશ્નો બની શક્યા નહીં, ફરી પ્રયત્ન કરો');return}
+ if(!S.qs.length){toast(''+(EN?"Could not make questions, please try again":"પ્રશ્નો બની શક્યા નહીં, ફરી પ્રયત્ન કરો")+'');return}
  S.ans=S.qs.map(()=>-1);S.mk=S.qs.map(()=>false);S.spent=S.qs.map(()=>0);S.idx=0;S.used=0;S.when=Date.now();
  S.total=MOCK?(S.set.timer?180*60000:0):S.qs.length*S.set.sec*1000;
  S.phase='test';ls.del('exam');last=Date.now();saveExam();render();window.scrollTo({top:0});
@@ -239,54 +265,54 @@ function tally(){
 function vSetup(){
  const s=S.set;
  if(MOCK)return `<div class="card">
- <h2 style="font-size:32px">પૂર્ણ મોક ટેસ્ટ</h2>
- <p class="note">અસલ પરીક્ષા જેવી: 210 પ્રશ્ન, 180 મિનિટ, સાચા જવાબના +1 અને ખોટા જવાબના −0.25. ભાગ A અને ભાગ B બંનેમાં અલગ-અલગ 40% જોઈએ. દરેક વખતે નવા પ્રશ્નો.</p>
- <table class="mt"><tr><th>વિભાગ</th><th>ભાગ</th><th>પ્રશ્ન</th></tr>${SECS.map(x=>`<tr><td>${x.n}</td><td>${x.part}</td><td>${x.c}</td></tr>`).join('')}<tr><th>કુલ</th><th></th><th>210</th></tr></table>
- <div class="lbl">સમય</div>
- <div class="seg"><button data-timer="1" aria-pressed="${s.timer}">180 મિનિટ ટાઇમર</button><button data-timer="0" aria-pressed="${!s.timer}">ટાઇમર વગર</button></div>
- <label class="sw"><input type="checkbox" id="practice" ${s.practice?'checked':''}> પ્રેક્ટિસ મોડ: જવાબ આપતાં જ સાચો જવાબ, સમજૂતી અને ⚡ શોર્ટ ટ્રિક બતાવો</label>
- <p class="note">${CA_NOTE}</p>
- <div class="row" style="margin-top:18px"><button class="go" id="start">મોક ટેસ્ટ શરૂ કરો</button><span class="note">પેજ રિફ્રેશ કે બંધ થાય તો પણ ટેસ્ટ જ્યાંથી છોડી ત્યાંથી ચાલુ રહેશે.</span></div></div>`;
+ ${langSel()}<h2 style="font-size:32px">${EN?"Full Mock Test":"પૂર્ણ મોક ટેસ્ટ"}</h2>
+ <p class="note">${EN?"Like the real exam: 210 questions, 180 minutes, +1 for a correct answer and −0.25 for a wrong one. You need 40% separately in Part A and Part B. New questions every time.":"અસલ પરીક્ષા જેવી: 210 પ્રશ્ન, 180 મિનિટ, સાચા જવાબના +1 અને ખોટા જવાબના −0.25. ભાગ A અને ભાગ B બંનેમાં અલગ-અલગ 40% જોઈએ. દરેક વખતે નવા પ્રશ્નો."}</p>
+ <table class="mt"><tr><th>${EN?"Section":"વિભાગ"}</th><th>${EN?"Part":"ભાગ"}</th><th>${EN?"Questions":"પ્રશ્ન"}</th></tr>${SECS.map(x=>`<tr><td>${sn(x)}</td><td>${x.part}</td><td>${x.c}</td></tr>`).join('')}<tr><th>${EN?"Total":"કુલ"}</th><th></th><th>210</th></tr></table>
+ <div class="lbl">${EN?"Time":"સમય"}</div>
+ <div class="seg"><button data-timer="1" aria-pressed="${s.timer}">${EN?"180-minute timer":"180 મિનિટ ટાઇમર"}</button><button data-timer="0" aria-pressed="${!s.timer}">${EN?"No timer":"ટાઇમર વગર"}</button></div>
+ <label class="sw"><input type="checkbox" id="practice" ${s.practice?'checked':''}> ${EN?"Practice mode: show the correct answer, explanation and ⚡ short trick as soon as you answer":"પ્રેક્ટિસ મોડ: જવાબ આપતાં જ સાચો જવાબ, સમજૂતી અને ⚡ શોર્ટ ટ્રિક બતાવો"}</label>
+ <p class="note">${EN?CA_NOTE_EN:CA_NOTE}</p>
+ <div class="row" style="margin-top:18px"><button class="go" id="start">${EN?"Start mock test":"મોક ટેસ્ટ શરૂ કરો"}</button><span class="note">${EN?"Even if the page is refreshed or closed, the test continues from where you left it.":"પેજ રિફ્રેશ કે બંધ થાય તો પણ ટેસ્ટ જ્યાંથી છોડી ત્યાંથી ચાલુ રહેશે."}</span></div></div>`;
  return `<div class="card">
- <h2 style="font-size:32px">નવી ટેસ્ટ</h2>
- <p class="note">દરેક વખતે નવા, અલગ પ્રશ્નો બને છે. પરીક્ષાની જેમ સાચા જવાબના +1 અને ખોટા જવાબના −0.25 ગુણ.</p>
- <div class="lbl">પ્રશ્નોની સંખ્યા</div>
+ ${langSel()}<h2 style="font-size:32px">${EN?"New test":"નવી ટેસ્ટ"}</h2>
+ <p class="note">${EN?"New, different questions are made every time. Like the exam, +1 for a correct answer and −0.25 for a wrong one.":"દરેક વખતે નવા, અલગ પ્રશ્નો બને છે. પરીક્ષાની જેમ સાચા જવાબના +1 અને ખોટા જવાબના −0.25 ગુણ."}</p>
+ <div class="lbl">${EN?"Number of questions":"પ્રશ્નોની સંખ્યા"}</div>
  <div class="seg">${[10,20,30,50].map(n=>`<button data-n="${n}" aria-pressed="${s.n===n}">${n}</button>`).join('')}</div>
- <div class="lbl">દરેક પ્રશ્ન માટે સમય</div>
- <div class="seg"><button data-sec="0" aria-pressed="${s.sec===0}">ટાઇમર વગર</button>${[30,45,60,90].map(n=>`<button data-sec="${n}" aria-pressed="${s.sec===n}">${n} સેકન્ડ</button>`).join('')}</div>
- <div class="lbl">પ્રશ્નના પ્રકાર</div>
- <div class="seg">${ALL.map(g=>`<button class="chip" data-g="${g}" aria-pressed="${s.grp.includes(g)}">${G[g].n}</button>`).join('')}</div>
- <label class="sw"><input type="checkbox" id="practice" ${s.practice?'checked':''}> પ્રેક્ટિસ મોડ: જવાબ આપતાં જ સાચો જવાબ, સમજૂતી અને ⚡ શોર્ટ ટ્રિક બતાવો</label>
- <div class="row" style="margin-top:20px"><button class="go" id="start">ટેસ્ટ શરૂ કરો</button>
- <span class="note">${s.sec?'કુલ સમય: '+fmt(s.n*s.sec*1000):'સમયમર્યાદા નહીં, વપરાયેલો સમય દેખાશે'} · કીબોર્ડ: 1-4 જવાબ, ← → પ્રશ્ન બદલો</span></div>
+ <div class="lbl">${EN?"Time per question":"દરેક પ્રશ્ન માટે સમય"}</div>
+ <div class="seg"><button data-sec="0" aria-pressed="${s.sec===0}">${EN?"No timer":"ટાઇમર વગર"}</button>${[30,45,60,90].map(n=>`<button data-sec="${n}" aria-pressed="${s.sec===n}">${n} ${EN?"seconds":"સેકન્ડ"}</button>`).join('')}</div>
+ <div class="lbl">${EN?"Question types":"પ્રશ્નના પ્રકાર"}</div>
+ <div class="seg">${ALL.map(g=>`<button class="chip" data-g="${g}" aria-pressed="${s.grp.includes(g)}">${gname(g)}</button>`).join('')}</div>
+ <label class="sw"><input type="checkbox" id="practice" ${s.practice?'checked':''}> ${EN?"Practice mode: show the correct answer, explanation and ⚡ short trick as soon as you answer":"પ્રેક્ટિસ મોડ: જવાબ આપતાં જ સાચો જવાબ, સમજૂતી અને ⚡ શોર્ટ ટ્રિક બતાવો"}</label>
+ <div class="row" style="margin-top:20px"><button class="go" id="start">${EN?"Start test":"ટેસ્ટ શરૂ કરો"}</button>
+ <span class="note">${s.sec?''+(EN?"Total time:":"કુલ સમય:")+' '+fmt(s.n*s.sec*1000):''+(EN?"No time limit; the time used will be shown":"સમયમર્યાદા નહીં, વપરાયેલો સમય દેખાશે")+''} ${EN?"· Keyboard: 1-4 answer, ← → change question":"· કીબોર્ડ: 1-4 જવાબ, ← → પ્રશ્ન બદલો"}</span></div>
  </div>`;
 }
-const trickBox=q=>{const t=meta(q).t;return t?`<div class="trick"><b>⚡ શોર્ટ ટ્રિક:</b> ${t}</div>`:''};
+const trickBox=q=>{const t=meta(q).t;return t?`<div class="trick"><b>${EN?"⚡ Short trick:":"⚡ શોર્ટ ટ્રિક:"}</b> ${t}</div>`:''};
 function clockTxt(){return S.total?fmt(S.total-S.used):fmt(S.used)}
 function vTest(){
  const q=S.qs[S.idx],a=S.ans[S.idx],lock=S.set.practice&&a>=0,n=S.qs.length,done=S.ans.filter(x=>x>=0).length,left=S.total-S.used;
  const cs=secOf(S.idx);
- const tabs=MOCK?`<div class="secs">${SECS.map((x,j)=>{const ids=S.qs.map((q,i)=>q.s===j?i:-1).filter(i=>i>=0),d=ids.filter(i=>S.ans[i]>=0).length;return `<button data-sec-j="${ids[0]}" aria-current="${cs===j}">${x.sh} ${d}/${ids.length}</button>`}).join('')}</div>`:'';
+ const tabs=MOCK?`<div class="secs">${SECS.map((x,j)=>{const ids=S.qs.map((q,i)=>q.s===j?i:-1).filter(i=>i>=0),d=ids.filter(i=>S.ans[i]>=0).length;return `<button data-sec-j="${ids[0]}" aria-current="${cs===j}">${ssh(x)} ${d}/${ids.length}</button>`}).join('')}</div>`:'';
  let pal='';
- if(MOCK){SECS.forEach((x,j)=>{pal+=`<h3>${x.n}</h3>`;S.qs.forEach((q,i)=>{if(q.s===j)pal+=pb(i)})})}else pal=S.qs.map((_,i)=>pb(i)).join('');
- return `<div class="top"><div class="in"><div><div class="tt">${TITLE}</div><div class="sub">પ્રશ્ન ${S.idx+1} / ${n} · જવાબ ${done}</div></div>
- <div class="row" style="flex-wrap:nowrap"><span class="clock${S.total?(left<60000?' low':''):' up'}" id="clock" title="${S.total?'બાકી સમય':'વપરાયેલો સમય (ટાઇમર વગર)'}">${clockTxt()}</span><button class="go" id="submit" style="font-size:16px;padding:6px 16px">સબમિટ</button></div></div>
+ if(MOCK){SECS.forEach((x,j)=>{pal+=`<h3>${sn(x)}</h3>`;S.qs.forEach((q,i)=>{if(q.s===j)pal+=pb(i)})})}else pal=S.qs.map((_,i)=>pb(i)).join('');
+ return `<div class="top"><div class="in"><div><div class="tt">${EN?TITLE_EN:TITLE}</div><div class="sub">${EN?"Question":"પ્રશ્ન"} ${S.idx+1} / ${n} ${EN?"· Answered":"· જવાબ"} ${done}</div></div>
+ <div class="row" style="flex-wrap:nowrap"><span class="clock${S.total?(left<60000?' low':''):' up'}" id="clock" title="${S.total?''+(EN?"Time left":"બાકી સમય")+'':''+(EN?"Time used (no timer)":"વપરાયેલો સમય (ટાઇમર વગર)")+''}">${clockTxt()}</span><select id="lang" class="langmini" aria-label="Language"><option value="gu"${LANG==='gu'?' selected':''}>${EN?"ગુ":"ગુ"}</option><option value="en"${LANG==='en'?' selected':''}>EN</option><option value="both"${LANG==='both'?' selected':''}>${EN?"ગુ+EN":"ગુ+EN"}</option></select><button class="go" id="submit" style="font-size:16px;padding:6px 16px">${EN?"Submit":"સબમિટ"}</button></div></div>
  ${S.total?`<div class="bar"><i id="tbar" style="width:${Math.max(0,left/S.total*100)}%"></i></div>`:''}</div>
  ${tabs}
  <div class="card">
- <div class="qn"><span class="pill">${MOCK?SECS[cs].n+' · ':''}${meta(q).n}</span>${S.mk[S.idx]?'<span class="pill mkd">નિશાની કરેલ</span>':''}</div>
- <div class="q">${q.q}</div>
+ <div class="qn"><span class="pill">${MOCK?sn(SECS[cs])+' · ':''}${meta(q).n}</span>${S.mk[S.idx]?'<span class="pill mkd">'+(EN?"Marked":"નિશાની કરેલ")+'</span>':''}</div>
+ <div class="q">${QQ(q)}</div>
  <div class="opts">${q.o.map((v,i)=>{let c='';if(lock){if(i===q.a)c=' ok';else if(i===a)c=' bad'}
-  return `<button class="opt${c}" data-o="${i}" aria-pressed="${!lock&&a===i}" ${lock?'disabled':''}><span class="k">${'ABCD'[i]}</span><span class="v">${v}</span></button>`}).join('')}</div>
- ${lock?`<div class="exp"><b>${a===q.a?'✓ સાચો જવાબ!':'✗ ખોટો. સાચો જવાબ: '+q.o[q.a]}</b><br>${q.e}</div>${trickBox(q)}`:''}
- <div class="nav"><button class="ghost" id="prev" ${S.idx?'':'disabled'}>← પાછળ</button>
- <div class="row mid"><button class="ghost" id="clear" ${a<0||lock?'disabled':''}>જવાબ કાઢો</button><button class="ghost" id="mark">${S.mk[S.idx]?'નિશાની હટાવો':'નિશાની કરો'}</button></div>
- <button class="go" id="next" style="font-size:16px;padding:8px 20px">${S.idx<n-1?'આગળ →':'પૂરું કરો'}</button></div>
+  return `<button class="opt${c}" data-o="${i}" aria-pressed="${!lock&&a===i}" ${lock?'disabled':''}><span class="k">${'ABCD'[i]}</span><span class="v">${QO(q,i)}</span></button>`}).join('')}</div>
+ ${lock?`<div class="exp"><b>${a===q.a?''+(EN?"✓ Correct!":"✓ સાચો જવાબ!")+'':''+(EN?"✗ Wrong. Correct answer:":"✗ ખોટો. સાચો જવાબ:")+' '+QO(q,q.a)}</b><br>${QE(q)}</div>${trickBox(q)}`:''}
+ <div class="nav"><button class="ghost" id="prev" ${S.idx?'':'disabled'}>${EN?"← Back":"← પાછળ"}</button>
+ <div class="row mid"><button class="ghost" id="clear" ${a<0||lock?'disabled':''}>${EN?"Clear answer":"જવાબ કાઢો"}</button><button class="ghost" id="mark">${S.mk[S.idx]?''+(EN?"Unmark":"નિશાની હટાવો")+'':''+(EN?"Mark":"નિશાની કરો")+''}</button></div>
+ <button class="go" id="next" style="font-size:16px;padding:8px 20px">${S.idx<n-1?''+(EN?"Next →":"આગળ →")+'':''+(EN?"Finish":"પૂરું કરો")+''}</button></div>
  </div>
- <details class="palw" ${n<=50||innerWidth>700?'open':''}><summary>બધા પ્રશ્નો (${done}/${n})</summary><div class="pal">${pal}</div>
- <div class="leg"><span class="a">જવાબ આપેલ</span><span class="m">નિશાની કરેલ</span><span>બાકી</span></div></details>`;
+ <details class="palw" ${n<=50||innerWidth>700?'open':''}><summary>${EN?"All questions (":"બધા પ્રશ્નો ("}${done}/${n})</summary><div class="pal">${pal}</div>
+ <div class="leg"><span class="a">${EN?"Answered":"જવાબ આપેલ"}</span><span class="m">${EN?"Marked":"નિશાની કરેલ"}</span><span>${EN?"Not answered":"બાકી"}</span></div></details>`;
 }
-const pb=i=>`<button data-j="${i}" class="${S.ans[i]>=0?'done':''}${S.mk[i]?' mk':''}${i===S.idx?' cur':''}" aria-label="પ્રશ્ન ${i+1}">${i+1}</button>`;
+const pb=i=>`<button data-j="${i}" class="${S.ans[i]>=0?'done':''}${S.mk[i]?' mk':''}${i===S.idx?' cur':''}" aria-label="${EN?"Question":"પ્રશ્ન"} ${i+1}">${i+1}</button>`;
 let filt='all',fsec='all';
 function vResult(){
  const r=tally(),n=S.qs.length,p=Math.max(0,Math.round(r.score/n*100));
@@ -294,25 +320,25 @@ function vResult(){
  let parts='';
  if(MOCK){
   const pt={};SECS.forEach((x,j)=>{const z=r.sec[j]||{c:0,w:0,n:0},P=pt[x.part]||(pt[x.part]={c:0,w:0,n:0});P.c+=z.c;P.w+=z.w;P.n+=z.n});
-  parts=`<div class="parts">${Object.entries(pt).map(([k,P])=>{const s=+(P.c-P.w*.25).toFixed(2),ok=s>=P.n*.4;return `<div class="${ok?'pass':'fail'}"><b>ભાગ ${k}</b>: ${s} / ${P.n}<br><span class="note">${ok?'✓ 40% પાર':'✗ 40% (= '+P.n*.4+') થી ઓછા'}</span></div>`}).join('')}</div>
-  <h2 class="h">વિભાગ પ્રમાણે</h2><div class="types">${SECS.map((x,j)=>{const z=r.sec[j]||{c:0,w:0,n:1};return `<div class="trow"><span>${x.n}</span><div class="trk"><i style="width:${z.c/z.n*100}%"></i></div><span>${+(z.c-z.w*.25).toFixed(2)}/${z.n}</span></div>`}).join('')}</div>`;
+  parts=`<div class="parts">${Object.entries(pt).map(([k,P])=>{const s=+(P.c-P.w*.25).toFixed(2),ok=s>=P.n*.4;return `<div class="${ok?'pass':'fail'}"><b>${EN?"Part":"ભાગ"} ${k}</b>: ${s} / ${P.n}<br><span class="note">${ok?''+(EN?"✓ 40% reached":"✓ 40% પાર")+'':'✗ 40% (= '+P.n*.4+''+(EN?") not reached":") થી ઓછા")+''}</span></div>`}).join('')}</div>
+  <h2 class="h">${EN?"By section":"વિભાગ પ્રમાણે"}</h2><div class="types">${SECS.map((x,j)=>{const z=r.sec[j]||{c:0,w:0,n:1};return `<div class="trow"><span>${sn(x)}</span><div class="trk"><i style="width:${z.c/z.n*100}%"></i></div><span>${+(z.c-z.w*.25).toFixed(2)}/${z.n}</span></div>`}).join('')}</div>`;
  }
  const list=S.qs.map((q,i)=>{const a=S.ans[i],st=a<0?'sk':a===q.a?'ok':'bad';
   if(filt==='wrong'&&st==='ok')return'';if(filt==='mk'&&!S.mk[i])return'';if(MOCK&&fsec!=='all'&&q.s!==+fsec)return'';
-  return `<div class="rv"><span class="tag ${st}">${i+1}. ${st==='ok'?'✓ સાચો':st==='bad'?'✗ ખોટો (−0.25)':'— છોડેલો'}</span> <span class="note">· ${MOCK?SECS[q.s].sh+' · ':''}${meta(q).n} · ${Math.round(S.spent[i]/1000)} સેકન્ડ</span>
-  <div class="q">${q.q}</div>
-  <div class="ans">તમારો જવાબ: <b>${a<0?'—':q.o[a]}</b> · સાચો જવાબ: <b>${q.o[q.a]}</b></div>
-  <div class="exp"><b>સમજૂતી:</b> ${q.e}</div>${trickBox(q)}</div>`}).join('');
- return `<div class="card"><div class="hero"><div class="ring" style="--p:${p}"><div><span><b>${r.score}</b><br><span class="note">/ ${n}</span></span></div></div>
- <div><h2 style="font-size:30px">${p>=60?'સરસ! 🎉':p>=40?'સારો પ્રયાસ':'વધુ પ્રેક્ટિસ કરો'}</h2><p class="note" style="margin:6px 0 0">${p}% ગુણ · ${S.total?'ટાઇમર સાથે':'ટાઇમર વગર'} · નીચે દરેક પ્રશ્નની સમજૂતી અને ⚡ શોર્ટ ટ્રિક છે.</p></div></div>
- <div class="stats"><div><b>${r.c}</b>સાચા</div><div><b>${r.w}</b>ખોટા</div><div><b>${r.sk}</b>છોડેલા</div><div><b>${fmt(S.used)}</b>વાપરેલો સમય</div><div><b>${Math.round(S.used/1000/n)}</b>સેકન્ડ / પ્રશ્ન</div></div>
+  return `<div class="rv"><span class="tag ${st}">${i+1}. ${st==='ok'?''+(EN?"✓ Correct":"✓ સાચો")+'':st==='bad'?''+(EN?"✗ Wrong (−0.25)":"✗ ખોટો (−0.25)")+'':''+(EN?"— Skipped":"— છોડેલો")+''}</span> <span class="note">· ${MOCK?ssh(SECS[q.s])+' · ':''}${meta(q).n} · ${Math.round(S.spent[i]/1000)} ${EN?"seconds":"સેકન્ડ"}</span>
+  <div class="q">${QQ(q)}</div>
+  <div class="ans">${EN?"Your answer:":"તમારો જવાબ:"} <b>${QO(q,a)}</b> ${EN?"· Correct answer:":"· સાચો જવાબ:"} <b>${QO(q,q.a)}</b></div>
+  <div class="exp"><b>${EN?"Explanation:":"સમજૂતી:"}</b> ${QE(q)}</div>${trickBox(q)}</div>`}).join('');
+ return `<div class="card">${langSel()}<div class="hero"><div class="ring" style="--p:${p}"><div><span><b>${r.score}</b><br><span class="note">/ ${n}</span></span></div></div>
+ <div><h2 style="font-size:30px">${p>=60?''+(EN?"Well done! 🎉":"સરસ! 🎉")+'':p>=40?''+(EN?"Good try":"સારો પ્રયાસ")+'':''+(EN?"Practise more":"વધુ પ્રેક્ટિસ કરો")+''}</h2><p class="note" style="margin:6px 0 0">${p}${EN?"% score ·":"% ગુણ ·"} ${S.total?''+(EN?"With timer":"ટાઇમર સાથે")+'':''+(EN?"No timer":"ટાઇમર વગર")+''} ${EN?"· Below is the explanation and ⚡ short trick for every question.":"· નીચે દરેક પ્રશ્નની સમજૂતી અને ⚡ શોર્ટ ટ્રિક છે."}</p></div></div>
+ <div class="stats"><div><b>${r.c}</b>${EN?"Correct":"સાચા"}</div><div><b>${r.w}</b>${EN?"Wrong":"ખોટા"}</div><div><b>${r.sk}</b>${EN?"Skipped":"છોડેલા"}</div><div><b>${fmt(S.used)}</b>${EN?"Time used":"વાપરેલો સમય"}</div><div><b>${Math.round(S.used/1000/n)}</b>${EN?"seconds / question":"સેકન્ડ / પ્રશ્ન"}</div></div>
  ${parts}
- <div class="row"><button class="go" id="again">નવી ટેસ્ટ (નવા પ્રશ્નો)</button><button class="ghost" id="retry">એ જ ટેસ્ટ ફરી</button><button class="ghost" id="settings">સેટિંગ બદલો</button></div></div>
- ${MOCK?'':`<h2 class="h" style="margin-top:24px">પ્રકાર પ્રમાણે</h2><div class="types">${rows}</div>`}
- <div class="filt" style="margin-top:20px"><h2 class="h">સમીક્ષા અને ⚡ ટ્રિક</h2><div class="row">
- <select id="filt"><option value="all"${filt==='all'?' selected':''}>બધા પ્રશ્ન</option><option value="wrong"${filt==='wrong'?' selected':''}>ફક્ત ખોટા અને છોડેલા</option><option value="mk"${filt==='mk'?' selected':''}>ફક્ત નિશાની કરેલ</option></select>
- ${MOCK?`<select id="fsec"><option value="all">બધા વિભાગ</option>${SECS.map((x,j)=>`<option value="${j}"${fsec===String(j)?' selected':''}>${x.n}</option>`).join('')}</select>`:''}</div></div>
- ${list||'<p class="note">આ ફિલ્ટરમાં કોઈ પ્રશ્ન નથી.</p>'}`;
+ <div class="row"><button class="go" id="again">${EN?"New test (new questions)":"નવી ટેસ્ટ (નવા પ્રશ્નો)"}</button><button class="ghost" id="retry">${EN?"Same test again":"એ જ ટેસ્ટ ફરી"}</button><button class="ghost" id="settings">${EN?"Change settings":"સેટિંગ બદલો"}</button></div></div>
+ ${MOCK?'':`<h2 class="h" style="margin-top:24px">${EN?"By type":"પ્રકાર પ્રમાણે"}</h2><div class="types">${rows}</div>`}
+ <div class="filt" style="margin-top:20px"><h2 class="h">${EN?"Review and ⚡ tricks":"સમીક્ષા અને ⚡ ટ્રિક"}</h2><div class="row">
+ <select id="filt"><option value="all"${filt==='all'?' selected':''}>${EN?"All questions":"બધા પ્રશ્ન"}</option><option value="wrong"${filt==='wrong'?' selected':''}>${EN?"Only wrong and skipped":"ફક્ત ખોટા અને છોડેલા"}</option><option value="mk"${filt==='mk'?' selected':''}>${EN?"Only marked":"ફક્ત નિશાની કરેલ"}</option></select>
+ ${MOCK?`<select id="fsec"><option value="all">${EN?"All sections":"બધા વિભાગ"}</option>${SECS.map((x,j)=>`<option value="${j}"${fsec===String(j)?' selected':''}>${sn(x)}</option>`).join('')}</select>`:''}</div></div>
+ ${list||'<p class="note">'+(EN?"No questions in this filter.":"આ ફિલ્ટરમાં કોઈ પ્રશ્ન નથી.")+'</p>'}`;
 }
 function render(){
  document.body.classList.toggle('testing',S.phase==='test');
@@ -347,9 +373,10 @@ app.addEventListener('click',e=>{
 let armed=0;
 function confirmSubmit(){
  const left=S.ans.filter(x=>x<0).length;if(!left||Date.now()-armed<4000){armed=0;return true}
- armed=Date.now();toast(`${left} પ્રશ્ન બાકી છે. સબમિટ કરવા ફરી દબાવો.`);return false;
+ armed=Date.now();toast(`${left} ${EN?"question(s) unanswered. Press again to submit.":"પ્રશ્ન બાકી છે. સબમિટ કરવા ફરી દબાવો."}`);return false;
 }
 app.addEventListener('change',e=>{
+ if(e.target.id==='lang'){setLang(e.target.value);return}
  if(e.target.id==='filt'){filt=e.target.value;render()}
  if(e.target.id==='fsec'){fsec=e.target.value;render()}
  if(e.target.id==='practice'){S.set.practice=e.target.checked;saveSet()}
@@ -384,12 +411,12 @@ const boot=d=>{
  const x=d&&d.phase?d:ls.get('exam');
  if(x&&x.v===2&&Array.isArray(x.qs)&&x.qs.length&&x.qs.every(q=>meta(q).n)){
   Object.assign(S,x);
-  if(!d&&S.phase==='test')toast('તમારી ટેસ્ટ જ્યાંથી છોડી હતી ત્યાંથી ફરી શરૂ થઈ');
+  if(!d&&S.phase==='test')toast(''+(EN?"Your test has resumed from where you left it":"તમારી ટેસ્ટ જ્યાંથી છોડી હતી ત્યાંથી ફરી શરૂ થઈ")+'');
  }
  last=Date.now();showBest();render();
 };
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 }
 </script>
-<script>(()=>{const P=[["peach", "#ffedd5", "#ea580c", "પીચ"], ["mint", "#d1fae5", "#059669", "મિન્ટ"], ["sky", "#e0f2fe", "#0284c7", "આકાશી"], ["lavender", "#ede9fe", "#7c3aed", "લવંડર"], ["rose", "#ffe4e6", "#e11d48", "ગુલાબી"], ["lemon", "#fef9c3", "#a16207", "લીંબુ"], ["teal", "#ccfbf1", "#0d9488", "ટીલ"], ["lilac", "#fae8ff", "#c026d3", "લીલાક"], ["indigo", "#e0e7ff", "#4f46e5", "નીલ"]];document.addEventListener('click',e=>{const b=e.target.closest('[data-pal]');const old=document.querySelector('.palpop');if(old&&!e.target.closest('.palpop')){old.remove();if(!b)return}if(!b)return;e.preventDefault();if(old)return;const cur=document.documentElement.dataset.accent||'peach';const p=document.createElement('div');p.className='palpop';p.innerHTML=P.map(x=>`<button data-k="${x[0]}" class="${x[0]===cur?'on':''}"><i style="background:linear-gradient(135deg,${x[2]},${x[1]})"></i>${x[3]}</button>`).join('');document.body.appendChild(p);const rc=b.getBoundingClientRect();p.style.top=Math.min(rc.bottom+8,innerHeight-p.offsetHeight-8)+'px';p.style.left=Math.max(8,Math.min(rc.right-p.offsetWidth,innerWidth-p.offsetWidth-8))+'px';p.addEventListener('click',ev=>{const k=ev.target.closest('button');if(!k)return;document.documentElement.dataset.accent=k.dataset.k;try{localStorage.setItem('gs-accent',k.dataset.k)}catch(e){}p.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===k))})})})()</script><script>if("serviceWorker" in navigator&&location.protocol.startsWith("http")){let rl=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(rl){rl=false;location.reload()}});navigator.serviceWorker.register("../sw.js").then(r=>r.update()).catch(()=>{})}</script></body>
+<script>(()=>{const P=[["peach", "#ffedd5", "#ea580c", "પીચ"], ["mint", "#d1fae5", "#059669", "મિન્ટ"], ["sky", "#e0f2fe", "#0284c7", "આકાશી"], ["lavender", "#ede9fe", "#7c3aed", "લવંડર"], ["rose", "#ffe4e6", "#e11d48", "ગુલાબી"], ["lemon", "#fef9c3", "#a16207", "લીંબુ"], ["teal", "#ccfbf1", "#0d9488", "ટીલ"], ["lilac", "#fae8ff", "#c026d3", "લીલાક"], ["indigo", "#e0e7ff", "#4f46e5", "નીલ"]];document.addEventListener('click',e=>{const b=e.target.closest('[data-pal]');const old=document.querySelector('.palpop');if(old&&!e.target.closest('.palpop')){old.remove();if(!b)return}if(!b)return;e.preventDefault();if(old)return;const cur=document.documentElement.dataset.accent||'peach';const p=document.createElement('div');p.className='palpop';p.innerHTML=P.map(x=>`<button data-k="${x[0]}" class="${x[0]===cur?'on':''}"><i style="background:linear-gradient(135deg,${x[2]},${x[1]})"></i>${x[3]}</button>`).join('');document.body.appendChild(p);const rc=b.getBoundingClientRect();p.style.top=Math.min(rc.bottom+8,innerHeight-p.offsetHeight-8)+'px';p.style.left=Math.max(8,Math.min(rc.right-p.offsetWidth,innerWidth-p.offsetWidth-8))+'px';p.addEventListener('click',ev=>{const k=ev.target.closest('button');if(!k)return;document.documentElement.dataset.accent=k.dataset.k;try{localStorage.setItem('gs-accent',k.dataset.k)}catch(e){}p.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===k))})})})()</script><script>if("serviceWorker" in navigator&&location.protocol.startsWith("http")){let rl=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(rl){rl=false;location.reload()}});navigator.serviceWorker.register("../sw.js").then(r=>r.update()).catch(()=>{})}</script><script>(()=>{let l='gu';try{l=localStorage.getItem('gs-lang')||'gu'}catch(e){}const f=()=>{const en=document.documentElement.dataset.lang==='en';document.querySelectorAll('.sitebar a.n').forEach(a=>{a.href=a.getAttribute('href').replace(/(notes|parta|partb)(-en)?\.html/,(m,x)=>x+(en?'-en':'')+'.html')})};f();new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']})})()</script></body>
 </html>

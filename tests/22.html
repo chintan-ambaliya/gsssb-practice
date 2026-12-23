@@ -118,12 +118,18 @@ h2.h{font-size:26px;margin:8px 0 12px}
 .filt select{border:1.5px solid var(--line);background:var(--card);padding:4px 10px;min-height:40px}
 table.mt{width:100%;border-collapse:collapse;font-size:15px;margin-top:8px}
 table.mt td,table.mt th{border-bottom:1px solid var(--line);padding:6px 4px;text-align:start}
+html[data-lang=en] .lg-gu{display:none}html:not([data-lang=en]) .lg-en{display:none}
+.en2{margin-top:8px;padding-top:8px;border-top:1px dashed var(--line);color:var(--mut);font-size:.95em}
+.en2i{display:block;color:var(--mut);font-size:.9em;margin-top:2px}
+.langsel{display:flex;align-items:center;gap:8px;justify-content:flex-end;font-size:14px;color:var(--mut);margin:-4px 0 6px}
+.langsel select,.langmini{font:inherit;font-size:14px;color:inherit;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:4px 8px}
+.langmini{color:var(--ink);padding:5px 6px}
 </style>
-<script>(()=>{try{const r=document.documentElement,t=localStorage.getItem('gs-theme'),a=localStorage.getItem('gs-accent');if(t)r.dataset.theme=t;if(a)r.dataset.accent=a}catch(e){}})()</script><style>:root[data-accent]{--acc:light-dark(var(--pa),var(--pb));--acc2:light-dark(var(--pt),color-mix(in srgb,var(--pb) 20%,#141a2e));--bg:light-dark(color-mix(in srgb,var(--pt) 45%,#fff),color-mix(in srgb,var(--pb) 6%,#0b1020));--soft:light-dark(color-mix(in srgb,var(--pt) 55%,#fff),#1b2238);--line:light-dark(color-mix(in srgb,var(--pt) 70%,#dfe3ec),#262f4a)}:root[data-theme=dark][data-accent] .card .btn,:root[data-theme=dark][data-accent] .tocbtn{color:#0b1020}:root[data-accent=peach]{--pa:#ea580c;--pb:#fb923c;--pt:#ffedd5}:root[data-accent=mint]{--pa:#059669;--pb:#34d399;--pt:#d1fae5}:root[data-accent=sky]{--pa:#0284c7;--pb:#38bdf8;--pt:#e0f2fe}:root[data-accent=lavender]{--pa:#7c3aed;--pb:#a78bfa;--pt:#ede9fe}:root[data-accent=rose]{--pa:#e11d48;--pb:#fb7185;--pt:#ffe4e6}:root[data-accent=lemon]{--pa:#a16207;--pb:#facc15;--pt:#fef9c3}:root[data-accent=teal]{--pa:#0d9488;--pb:#2dd4bf;--pt:#ccfbf1}:root[data-accent=lilac]{--pa:#c026d3;--pb:#e879f9;--pt:#fae8ff}:root[data-accent=indigo]{--pa:#4f46e5;--pb:#818cf8;--pt:#e0e7ff}.palpop{position:fixed;z-index:60;background:var(--card,#fff);color:var(--ink,#111);border:1px solid var(--line,#ddd);border-radius:16px;padding:12px;box-shadow:0 16px 40px rgb(0 0 0/.25);display:grid;grid-template-columns:repeat(3,auto);gap:8px;font:600 13px "Hind Vadodara",sans-serif}.palpop button{display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px;border-radius:10px}.palpop i{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px rgb(0 0 0/.15)}.palpop button.on i{box-shadow:0 0 0 3px var(--acc)}</style><link rel="manifest" href="../manifest.json"><link rel="icon" href="../assets/icon-192.png"><style>.sitebar{background:#0f172a;padding:6px 14px;font:600 14px 'Hind Vadodara',sans-serif;display:flex;gap:16px;flex-wrap:wrap}.sitebar a{color:#fff;text-decoration:none}.sitebar a.n{color:#ffd27a}</style></head>
-<body><div class="sitebar"><a href="../index.html#tests">← બધા ટેસ્ટ</a><a href="../index.html">હોમ</a><a class="n" href="../notes.html#sec-22">આ વિષયની નોંધ</a><a href="#" style="margin-left:auto" onclick="var r=document.documentElement,d=(r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark'?'light':'dark';r.dataset.theme=d;try{localStorage.setItem('gs-theme',d)}catch(e){}return false">🌓 મોડ</a><a href="#" data-pal>🎨 રંગ</a></div>
-<header class="hd"><div class="wrap"><div><h1>નિવેદન અને અનુમાન</h1><p>દરેક ટેસ્ટમાં નવા પ્રશ્નો · 4 વિકલ્પ · ટાઇમર અથવા ટાઇમર વગર · +1 / −0.25</p></div><p id="best"></p></div></header>
+<script>(()=>{try{const r=document.documentElement,t=localStorage.getItem('gs-theme'),a=localStorage.getItem('gs-accent');if(t)r.dataset.theme=t;if(a)r.dataset.accent=a}catch(e){}})()</script><style>:root[data-accent]{--acc:light-dark(var(--pa),var(--pb));--acc2:light-dark(var(--pt),color-mix(in srgb,var(--pb) 20%,#141a2e));--bg:light-dark(color-mix(in srgb,var(--pt) 45%,#fff),color-mix(in srgb,var(--pb) 6%,#0b1020));--soft:light-dark(color-mix(in srgb,var(--pt) 55%,#fff),#1b2238);--line:light-dark(color-mix(in srgb,var(--pt) 70%,#dfe3ec),#262f4a)}:root[data-theme=dark][data-accent] .card .btn,:root[data-theme=dark][data-accent] .tocbtn{color:#0b1020}:root[data-accent=peach]{--pa:#ea580c;--pb:#fb923c;--pt:#ffedd5}:root[data-accent=mint]{--pa:#059669;--pb:#34d399;--pt:#d1fae5}:root[data-accent=sky]{--pa:#0284c7;--pb:#38bdf8;--pt:#e0f2fe}:root[data-accent=lavender]{--pa:#7c3aed;--pb:#a78bfa;--pt:#ede9fe}:root[data-accent=rose]{--pa:#e11d48;--pb:#fb7185;--pt:#ffe4e6}:root[data-accent=lemon]{--pa:#a16207;--pb:#facc15;--pt:#fef9c3}:root[data-accent=teal]{--pa:#0d9488;--pb:#2dd4bf;--pt:#ccfbf1}:root[data-accent=lilac]{--pa:#c026d3;--pb:#e879f9;--pt:#fae8ff}:root[data-accent=indigo]{--pa:#4f46e5;--pb:#818cf8;--pt:#e0e7ff}.palpop{position:fixed;z-index:60;background:var(--card,#fff);color:var(--ink,#111);border:1px solid var(--line,#ddd);border-radius:16px;padding:12px;box-shadow:0 16px 40px rgb(0 0 0/.25);display:grid;grid-template-columns:repeat(3,auto);gap:8px;font:600 13px "Hind Vadodara",sans-serif}.palpop button{display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px;border-radius:10px}.palpop i{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px rgb(0 0 0/.15)}.palpop button.on i{box-shadow:0 0 0 3px var(--acc)}html[data-lang=en] .lg-gu{display:none}html:not([data-lang=en]) .lg-en{display:none}.langsel2{font:600 14px inherit;background:transparent;color:#fff;border:1px solid rgb(255 255 255/.25);border-radius:10px;height:40px;padding:0 6px;flex:none}.langsel2 option{color:#111}</style><link rel="manifest" href="../manifest.json"><link rel="icon" href="../assets/icon-192.png"><style>.sitebar{background:#0f172a;padding:6px 14px;font:600 14px 'Hind Vadodara',sans-serif;display:flex;gap:16px;flex-wrap:wrap}.sitebar a{color:#fff;text-decoration:none}.sitebar a.n{color:#ffd27a}</style></head>
+<body><div class="sitebar"><a href="../index.html#tests"><span class="lg-gu">← બધા ટેસ્ટ</span><span class="lg-en">← All tests</span></a><a href="../index.html"><span class="lg-gu">હોમ</span><span class="lg-en">Home</span></a><a class="n" href="../notes.html#sec-22"><span class="lg-gu">આ વિષયની નોંધ</span><span class="lg-en">Notes for this topic</span></a><a href="#" style="margin-left:auto" onclick="var r=document.documentElement,d=(r.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark'?'light':'dark';r.dataset.theme=d;try{localStorage.setItem('gs-theme',d)}catch(e){}return false">🌓 <span class="lg-gu">મોડ</span><span class="lg-en">Mode</span></a><a href="#" data-pal>🎨 <span class="lg-gu">રંગ</span><span class="lg-en">Colour</span></a></div>
+<header class="hd"><div class="wrap"><div><h1><span class="lg-gu">નિવેદન અને અનુમાન</span><span class="lg-en">Statements and Inferences</span></h1><p><span class="lg-gu">દરેક ટેસ્ટમાં નવા પ્રશ્નો · 4 વિકલ્પ · ટાઇમર અથવા ટાઇમર વગર · +1 / −0.25</span><span class="lg-en">New questions in every test · 4 options · with or without timer · +1 / −0.25</span></p></div><p id="best"></p></div></header>
 <main class="wrap" id="app"></main>
-<script>
+<script>const TITLE_EN="Statements and Inferences";</script><script>
 {
 const R=n=>Math.floor(Math.random()*n), pick=a=>a[R(a.length)], rng=(a,b)=>a+R(b-a+1);
 const shuf=a=>{a=a.slice();for(let i=a.length-1;i>0;i--){const j=R(i+1);[a[i],a[j]]=[a[j],a[i]]}return a};
@@ -154,43 +160,54 @@ const fixed=(list,ai)=>({o:list.slice(),a:ai});
 const try_=(f,n=400)=>{for(let i=0;i<n;i++){const r=f();if(r)return r}return null};
 // question-bank helper: rows = [question, answer, [wrong1, wrong2, wrong3], explanation]
 const bank=(name,rows)=>({n:name,f:g=>{const r=pick(rows);return Q(g,r[0],pack(r[1],r[2],[],''),r[3]?`${r[3]}`:`સાચો જવાબ: ${r[1]}.`)}});
-const G=(function(){
-const IT=[
-['ધારણા','"તમારા બાળકને વધુ સારું શિક્ષણ આપવું હોય તો શાળા X માં પ્રવેશ લો." – એક જાહેરાત.','શાળા X માં સારું શિક્ષણ મળે છે એવું વાચકો માનશે.',['બીજી બધી શાળાઓ ખરાબ છે.','શાળા X ની ફી ઓછી છે.','દરેક બાળક શાળા X માં જ ભણે છે.']],
-['ધારણા','"ટ્રેનમાં મુસાફરી કરતી વખતે ટિકિટ સાથે રાખો." – રેલવેની સૂચના.','લોકો સૂચના વાંચે છે અને તેનું પાલન કરે છે.',['બધા મુસાફરો ટિકિટ વગર જ મુસાફરી કરે છે.','ટ્રેન હંમેશાં મોડી ચાલે છે.','ટિકિટ ખૂબ મોંઘી છે.']],
-['ધારણા','"આ દવા દિવસમાં ત્રણ વખત જમ્યા પછી લેવી." – ડૉક્ટરની સલાહ.','દર્દી દિવસમાં ત્રણ વખત જમે છે.',['દવા ખૂબ કડવી છે.','દર્દી ક્યારેય સાજો નહીં થાય.','બધી દવાઓ જમ્યા પછી જ લેવાય.']],
-['ધારણા','"સરકારે ગામડાંમાં ઇન્ટરનેટ સુવિધા વધારવાનું નક્કી કર્યું." ','ઇન્ટરનેટથી ગામડાંના લોકોને લાભ થશે.',['શહેરોમાં ઇન્ટરનેટ નથી.','ગામડાંના બધા લોકો પાસે કમ્પ્યુટર છે.','ઇન્ટરનેટ મફત જ આપવામાં આવશે.']],
-['ધારણા','"પરીક્ષામાં સારા ગુણ મેળવવા રોજ બે કલાક અભ્યાસ કરો." – શિક્ષક.','નિયમિત અભ્યાસથી ગુણ સુધરી શકે છે.',['બે કલાકથી વધુ અભ્યાસ નુકસાનકારક છે.','બધા વિદ્યાર્થીઓ નાપાસ થાય છે.','પરીક્ષા ખૂબ સરળ છે.']],
-['ધારણા','"કૃપા કરીને લિફ્ટનો ઉપયોગ કરતી વખતે બાળકો સાથે રહો." – સોસાયટીની નોટિસ.','બાળકો એકલા લિફ્ટ વાપરે તો જોખમ હોઈ શકે.',['લિફ્ટ હંમેશાં બંધ રહે છે.','બાળકોને લિફ્ટ વાપરવાની મનાઈ છે.','મોટેરાઓ લિફ્ટ વાપરતા નથી.']],
-['ધારણા','"દુકાનદારે કહ્યું: તહેવાર પહેલાં માલનો વધારે જથ્થો મંગાવી લઈએ."','તહેવારમાં માલની માંગ વધશે.',['તહેવાર પછી દુકાન બંધ થશે.','માલ પછીથી મળવાનો જ નથી.','ગ્રાહકો ફક્ત તહેવારમાં જ ખરીદી કરે છે.']],
-['તારણ','"ગયા વર્ષે શહેરમાં 40% વધુ ટુ-વ્હીલર નોંધાયાં."','શહેરમાં ટુ-વ્હીલરની સંખ્યા વધી છે.',['શહેરમાં કારનું વેચાણ ઘટ્યું છે.','આવતા વર્ષે પણ 40% વધારો થશે જ.','શહેરના બધા લોકો પાસે ટુ-વ્હીલર છે.']],
-['તારણ','"વર્ગના બધા વિદ્યાર્થીઓ ગણિતમાં પાસ થયા, પણ થોડા વિજ્ઞાનમાં નાપાસ થયા."','કેટલાક વિદ્યાર્થીઓ બંને વિષયમાં પાસ થયા નથી.',['કોઈ વિદ્યાર્થી વિજ્ઞાનમાં પાસ થયો નથી.','ગણિત વિજ્ઞાન કરતાં સરળ જ છે.','બધા વિદ્યાર્થીઓ બંને વિષયમાં પાસ થયા.']],
-['તારણ','"આ દુકાનમાં રવિવારે સૌથી વધુ ભીડ હોય છે."','રવિવારે ત્યાં ગ્રાહકો વધુ આવે છે.',['બાકીના દિવસોમાં દુકાન બંધ રહે છે.','રવિવારે બધી વસ્તુ સસ્તી મળે છે.','દુકાનદાર રવિવારે જ ખુશ રહે છે.']],
-['તારણ','"નિયમિત કસરત કરનારા લોકોમાં હૃદયરોગનું પ્રમાણ ઓછું જોવા મળ્યું."','નિયમિત કસરત હૃદય માટે લાભદાયી હોઈ શકે.',['કસરત ન કરનારને હૃદયરોગ થાય જ.','કસરતથી બધા રોગ મટી જાય છે.','હૃદયરોગ ફક્ત વૃદ્ધોને જ થાય છે.']],
-['તારણ','"ડુંગળીના ભાવ એક અઠવાડિયામાં બમણા થયા, કારણ કે વરસાદથી પાક બગડ્યો."','પુરવઠો ઘટવાથી ભાવ વધ્યા.',['ડુંગળી હવે ક્યારેય સસ્તી નહીં થાય.','વરસાદ હંમેશાં નુકસાન જ કરે છે.','લોકોએ ડુંગળી ખાવાનું બંધ કર્યું.']],
-['તારણ','"કંપનીએ નવો મોબાઇલ લોન્ચ કર્યો અને પહેલા જ દિવસે બધો સ્ટોક વેચાઈ ગયો."','નવા મોબાઇલની માંગ ઊંચી હતી.',['કંપની હવે બીજો મોબાઇલ નહીં બનાવે.','મોબાઇલ ખૂબ સસ્તો હતો.','બીજી કંપનીઓના મોબાઇલ વેચાતા નથી.']],
-['પગલું','"શહેરના એક વિસ્તારમાં ડેન્ગ્યુના કેસ ઝડપથી વધી રહ્યા છે."','આરોગ્ય વિભાગે ત્યાં મચ્છર નિયંત્રણ અને જાગૃતિ અભિયાન ચલાવવું જોઈએ.',['આખો વિસ્તાર ખાલી કરાવવો જોઈએ.','બધી શાળાઓ કાયમ માટે બંધ કરવી જોઈએ.','કંઈ કરવાની જરૂર નથી, તે આપમેળે ઘટશે.']],
-['પગલું','"ધોરણ 10ના ઘણા વિદ્યાર્થીઓ ગણિતમાં નાપાસ થાય છે."','શાળાઓએ ગણિત માટે વધારાના વર્ગો અને સરળ શીખવવાની રીતો અપનાવવી જોઈએ.',['ગણિત વિષય જ અભ્યાસક્રમમાંથી દૂર કરવો જોઈએ.','નાપાસ વિદ્યાર્થીઓને શાળામાંથી કાઢી મૂકવા જોઈએ.','ગણિતની પરીક્ષા બંધ કરવી જોઈએ.']],
-['પગલું','"એક રસ્તા પર સતત અકસ્માતો થાય છે કારણ કે ત્યાં વળાંક પર સાઇનબોર્ડ નથી."','વળાંક પર ચેતવણીનાં સાઇનબોર્ડ અને સ્પીડ બ્રેકર મૂકવા જોઈએ.',['તે રસ્તો કાયમ માટે બંધ કરવો જોઈએ.','બધાં વાહનો પર પ્રતિબંધ મૂકવો જોઈએ.','અકસ્માત થાય તો ફક્ત દંડ લેવો જોઈએ.']],
-['પગલું','"સરકારી કચેરીમાં લાંબી કતારોને કારણે લોકોનો આખો દિવસ બગડે છે."','ઓનલાઇન અરજી અને ટોકન સિસ્ટમ શરૂ કરવી જોઈએ.',['કચેરી બંધ કરી દેવી જોઈએ.','ફક્ત અમુક લોકોને જ સેવા આપવી જોઈએ.','કર્મચારીઓનો પગાર ઘટાડવો જોઈએ.']],
-['પગલું','"ઉનાળામાં શહેરમાં પાણીની તંગી સર્જાય છે."','પાણીનો કરકસરભર્યો ઉપયોગ અને વરસાદી પાણીનો સંગ્રહ વધારવો જોઈએ.',['ઉનાળામાં શહેર ખાલી કરાવવું જોઈએ.','પાણીનો ભાવ દસ ગણો કરવો જોઈએ.','બધા કૂવા બંધ કરવા જોઈએ.']],
-['પગલું','"એક કંપનીના કર્મચારીઓ વારંવાર નોકરી છોડી રહ્યા છે."','કંપનીએ કારણો જાણવા કર્મચારીઓ સાથે ચર્ચા કરવી જોઈએ.',['કંપની તરત બંધ કરવી જોઈએ.','નવા કર્મચારીઓની ભરતી બંધ કરવી જોઈએ.','નોકરી છોડનારા પર કેસ કરવો જોઈએ.']],
-['ધારણા','"મીટિંગ સવારે 10 વાગ્યે શરૂ થશે; કૃપા કરી 9:45 સુધીમાં આવી જાઓ." – મેનેજર.','કર્મચારીઓ સમયસર આવી શકશે.',['મીટિંગ ક્યારેય સમયસર શરૂ થતી નથી.','કર્મચારીઓ હંમેશાં મોડા જ આવે છે.','મીટિંગ ફક્ત 15 મિનિટ ચાલશે.']],
-['તારણ','"બધા ડૉક્ટરો સ્નાતક છે. રમેશ ડૉક્ટર છે."','રમેશ સ્નાતક છે.',['બધા સ્નાતકો ડૉક્ટર છે.','રમેશ શિક્ષક છે.','રમેશ સ્નાતક નથી.']]];
-const KQ={'ધારણા':'નિવેદનમાં કઈ ધારણા (ગૃહીત બાબત) રહેલી છે?','તારણ':'નિવેદન પરથી કયું તારણ સ્વાભાવિક રીતે નીકળે છે?','પગલું':'નીચેનામાંથી કયું પગલું યોગ્ય છે?'};
-const EX={'ધારણા':'ધારણા એટલે નિવેદન આપનારે મનમાં માની લીધેલી વાત. "બધા", "ક્યારેય", "ફક્ત" જેવા અતિશય શબ્દોવાળા વિકલ્પો સામાન્ય રીતે ખોટા હોય.','તારણ':'તારણ નિવેદનની માહિતીમાંથી સીધું નીકળવું જોઈએ; ભવિષ્યની ખાતરી કે "બધા" જેવી અતિશયોક્તિ ન ચાલે.','પગલું':'યોગ્ય પગલું સમસ્યા ઘટાડે, વ્યવહારુ હોય અને અતિશય (બંધ કરો, કાઢી મૂકો) ન હોય.'};
-function mkT(kind){return g=>{const it=pick(IT.filter(x=>x[0]===kind));const p=pack(it[2],it[3],[],'');return Q(g,`નિવેદન: ${it[1]}<br>${KQ[kind]}`,p,`સાચો જવાબ: ${it[2]} ${EX[kind]}`)}}
-const G={asm:{n:'ધારણા',f:mkT('ધારણા')},con:{n:'તારણ',f:mkT('તારણ')},act:{n:'પગલાં',f:mkT('પગલું')}};
+const GF=(function(EN){const NM=[(EN?"Amit":'અમિત'),(EN?"Ravi":'રવિ'),(EN?"Mahesh":'મહેશ'),(EN?"Ketan":'કેતન'),(EN?"Nirav":'નીરવ'),(EN?"Parth":'પાર્થ'),(EN?"Suresh":'સુરેશ'),(EN?"Dhruv":'ધ્રુવ'),(EN?"Hardik":'હાર્દિક'),(EN?"Vivek":'વિવેક')];
+const FM=[(EN?"Reena":'રીના'),(EN?"Pooja":'પૂજા'),(EN?"Neha":'નેહા'),(EN?"Hetal":'હેતલ'),(EN?"Kajal":'કાજલ'),(EN?"Bhumi":'ભૂમિ'),(EN?"Mansi":'માનસી'),(EN?"Priya":'પ્રિયા'),(EN?"Shruti":'શ્રુતિ'),(EN?"Komal":'કોમલ')];
+const NAMES=[...NM,...FM];
+const names=k=>shuf(NAMES).slice(0,k);
+const bank=(name,rows)=>({n:name,f:g=>{const r=pick(rows);return Q(g,r[0],pack(r[1],r[2],[],''),r[3]?`${r[3]}`:(EN?`Correct answer: ${r[1]}.`:`સાચો જવાબ: ${r[1]}.`))}});
 
-;const __T={"asm": "ધારણા = નિવેદનમાં માની લીધેલી વાત; 'બધા', 'ક્યારેય', 'ફક્ત' વાળા વિકલ્પ ટાળો. ઉદા. 'સમયસર આવો' → ધારણા: લોકો સૂચના પાળે છે.", "con": "તારણ નિવેદનમાંથી સીધું નીકળવું જોઈએ; ભવિષ્યની ખાતરી ખોટી. ઉદા. 'વેચાણ 40% વધ્યું' → વેચાણ વધ્યું (આવતા વર્ષની વાત નહીં).", "act": "યોગ્ય પગલું વ્યવહારુ અને સમસ્યા ઘટાડે; 'બંધ કરો, કાઢી મૂકો' ટાળો. ઉદા. અકસ્માત → સાઇનબોર્ડ મૂકો, રસ્તો બંધ નહીં."};for(const g in G){if(!__T[g])throw new Error("no trick 22 "+g);G[g].t=__T[g]}
-return G})();
+return (function(){
+const IT=[
+[(EN?"assumption":'ધારણા'),(EN?"\"Get your child admitted to School X if you want them to have a better education.\" – an advertisement.":'"તમારા બાળકને વધુ સારું શિક્ષણ આપવું હોય તો શાળા X માં પ્રવેશ લો." – એક જાહેરાત.'),(EN?"Readers will believe that School X gives good education.":'શાળા X માં સારું શિક્ષણ મળે છે એવું વાચકો માનશે.'),[(EN?"All other schools are bad.":'બીજી બધી શાળાઓ ખરાબ છે.'),(EN?"School X has low fees.":'શાળા X ની ફી ઓછી છે.'),(EN?"Every child studies only in School X.":'દરેક બાળક શાળા X માં જ ભણે છે.')]],
+[(EN?"assumption":'ધારણા'),(EN?"\"Carry your ticket while travelling by train.\" – a railway notice.":'"ટ્રેનમાં મુસાફરી કરતી વખતે ટિકિટ સાથે રાખો." – રેલવેની સૂચના.'),(EN?"People read notices and follow them.":'લોકો સૂચના વાંચે છે અને તેનું પાલન કરે છે.'),[(EN?"All passengers travel without a ticket.":'બધા મુસાફરો ટિકિટ વગર જ મુસાફરી કરે છે.'),(EN?"Trains always run late.":'ટ્રેન હંમેશાં મોડી ચાલે છે.'),(EN?"Tickets are very expensive.":'ટિકિટ ખૂબ મોંઘી છે.')]],
+[(EN?"assumption":'ધારણા'),(EN?"\"Take this medicine three times a day after meals.\" – a doctor's advice.":'"આ દવા દિવસમાં ત્રણ વખત જમ્યા પછી લેવી." – ડૉક્ટરની સલાહ.'),(EN?"The patient eats three times a day.":'દર્દી દિવસમાં ત્રણ વખત જમે છે.'),[(EN?"The medicine is very bitter.":'દવા ખૂબ કડવી છે.'),(EN?"The patient will never get well.":'દર્દી ક્યારેય સાજો નહીં થાય.'),(EN?"All medicines are taken only after meals.":'બધી દવાઓ જમ્યા પછી જ લેવાય.')]],
+[(EN?"assumption":'ધારણા'),(EN?"\"The government decided to expand internet facilities in villages.\" ":'"સરકારે ગામડાંમાં ઇન્ટરનેટ સુવિધા વધારવાનું નક્કી કર્યું." '),(EN?"Village people will benefit from the internet.":'ઇન્ટરનેટથી ગામડાંના લોકોને લાભ થશે.'),[(EN?"There is no internet in cities.":'શહેરોમાં ઇન્ટરનેટ નથી.'),(EN?"All village people own a computer.":'ગામડાંના બધા લોકો પાસે કમ્પ્યુટર છે.'),(EN?"The internet will be given free only.":'ઇન્ટરનેટ મફત જ આપવામાં આવશે.')]],
+[(EN?"assumption":'ધારણા'),(EN?"\"Study two hours every day to get good marks in the exam.\" – a teacher.":'"પરીક્ષામાં સારા ગુણ મેળવવા રોજ બે કલાક અભ્યાસ કરો." – શિક્ષક.'),(EN?"Regular study can improve marks.":'નિયમિત અભ્યાસથી ગુણ સુધરી શકે છે.'),[(EN?"Studying more than two hours is harmful.":'બે કલાકથી વધુ અભ્યાસ નુકસાનકારક છે.'),(EN?"All students fail.":'બધા વિદ્યાર્થીઓ નાપાસ થાય છે.'),(EN?"The exam is very easy.":'પરીક્ષા ખૂબ સરળ છે.')]],
+[(EN?"assumption":'ધારણા'),(EN?"\"Please stay with children while using the lift.\" – a society notice.":'"કૃપા કરીને લિફ્ટનો ઉપયોગ કરતી વખતે બાળકો સાથે રહો." – સોસાયટીની નોટિસ.'),(EN?"It may be risky if children use the lift alone.":'બાળકો એકલા લિફ્ટ વાપરે તો જોખમ હોઈ શકે.'),[(EN?"The lift is always closed.":'લિફ્ટ હંમેશાં બંધ રહે છે.'),(EN?"Children are not allowed to use the lift.":'બાળકોને લિફ્ટ વાપરવાની મનાઈ છે.'),(EN?"Adults do not use the lift.":'મોટેરાઓ લિફ્ટ વાપરતા નથી.')]],
+[(EN?"assumption":'ધારણા'),(EN?"\"The shopkeeper said: let us order extra stock before the festival.\"":'"દુકાનદારે કહ્યું: તહેવાર પહેલાં માલનો વધારે જથ્થો મંગાવી લઈએ."'),(EN?"Demand for goods will rise during the festival.":'તહેવારમાં માલની માંગ વધશે.'),[(EN?"The shop will close after the festival.":'તહેવાર પછી દુકાન બંધ થશે.'),(EN?"The goods will never be available later.":'માલ પછીથી મળવાનો જ નથી.'),(EN?"Customers shop only during festivals.":'ગ્રાહકો ફક્ત તહેવારમાં જ ખરીદી કરે છે.')]],
+[(EN?"conclusion":'તારણ'),(EN?"\"40% more two-wheelers were registered in the city last year.\"":'"ગયા વર્ષે શહેરમાં 40% વધુ ટુ-વ્હીલર નોંધાયાં."'),(EN?"The number of two-wheelers in the city has increased.":'શહેરમાં ટુ-વ્હીલરની સંખ્યા વધી છે.'),[(EN?"Car sales in the city have fallen.":'શહેરમાં કારનું વેચાણ ઘટ્યું છે.'),(EN?"There will surely be a 40% rise next year too.":'આવતા વર્ષે પણ 40% વધારો થશે જ.'),(EN?"Everyone in the city owns a two-wheeler.":'શહેરના બધા લોકો પાસે ટુ-વ્હીલર છે.')]],
+[(EN?"conclusion":'તારણ'),(EN?"\"All students of the class passed in Maths, but a few failed in Science.\"":'"વર્ગના બધા વિદ્યાર્થીઓ ગણિતમાં પાસ થયા, પણ થોડા વિજ્ઞાનમાં નાપાસ થયા."'),(EN?"Some students did not pass in both subjects.":'કેટલાક વિદ્યાર્થીઓ બંને વિષયમાં પાસ થયા નથી.'),[(EN?"No student passed in Science.":'કોઈ વિદ્યાર્થી વિજ્ઞાનમાં પાસ થયો નથી.'),(EN?"Maths is surely easier than Science.":'ગણિત વિજ્ઞાન કરતાં સરળ જ છે.'),(EN?"All students passed in both subjects.":'બધા વિદ્યાર્થીઓ બંને વિષયમાં પાસ થયા.')]],
+[(EN?"conclusion":'તારણ'),(EN?"\"This shop is most crowded on Sundays.\"":'"આ દુકાનમાં રવિવારે સૌથી વધુ ભીડ હોય છે."'),(EN?"More customers come there on Sundays.":'રવિવારે ત્યાં ગ્રાહકો વધુ આવે છે.'),[(EN?"The shop stays closed on the other days.":'બાકીના દિવસોમાં દુકાન બંધ રહે છે.'),(EN?"Everything is cheaper on Sundays.":'રવિવારે બધી વસ્તુ સસ્તી મળે છે.'),(EN?"The shopkeeper is happy only on Sundays.":'દુકાનદાર રવિવારે જ ખુશ રહે છે.')]],
+[(EN?"conclusion":'તારણ'),(EN?"\"Heart disease was found to be less common among people who exercise regularly.\"":'"નિયમિત કસરત કરનારા લોકોમાં હૃદયરોગનું પ્રમાણ ઓછું જોવા મળ્યું."'),(EN?"Regular exercise may be good for the heart.":'નિયમિત કસરત હૃદય માટે લાભદાયી હોઈ શકે.'),[(EN?"Those who do not exercise will surely get heart disease.":'કસરત ન કરનારને હૃદયરોગ થાય જ.'),(EN?"Exercise cures all diseases.":'કસરતથી બધા રોગ મટી જાય છે.'),(EN?"Only old people get heart disease.":'હૃદયરોગ ફક્ત વૃદ્ધોને જ થાય છે.')]],
+[(EN?"conclusion":'તારણ'),(EN?"\"Onion prices doubled in a week because rain damaged the crop.\"":'"ડુંગળીના ભાવ એક અઠવાડિયામાં બમણા થયા, કારણ કે વરસાદથી પાક બગડ્યો."'),(EN?"Prices rose because supply fell.":'પુરવઠો ઘટવાથી ભાવ વધ્યા.'),[(EN?"Onions will never be cheap again.":'ડુંગળી હવે ક્યારેય સસ્તી નહીં થાય.'),(EN?"Rain always causes only damage.":'વરસાદ હંમેશાં નુકસાન જ કરે છે.'),(EN?"People stopped eating onions.":'લોકોએ ડુંગળી ખાવાનું બંધ કર્યું.')]],
+[(EN?"conclusion":'તારણ'),(EN?"\"The company launched a new mobile phone and the whole stock sold out on the first day.\"":'"કંપનીએ નવો મોબાઇલ લોન્ચ કર્યો અને પહેલા જ દિવસે બધો સ્ટોક વેચાઈ ગયો."'),(EN?"Demand for the new phone was high.":'નવા મોબાઇલની માંગ ઊંચી હતી.'),[(EN?"The company will not make another phone now.":'કંપની હવે બીજો મોબાઇલ નહીં બનાવે.'),(EN?"The phone was very cheap.":'મોબાઇલ ખૂબ સસ્તો હતો.'),(EN?"Other companies' phones do not sell.":'બીજી કંપનીઓના મોબાઇલ વેચાતા નથી.')]],
+[(EN?"course of action":'પગલું'),(EN?"\"Dengue cases are rising fast in one area of the city.\"":'"શહેરના એક વિસ્તારમાં ડેન્ગ્યુના કેસ ઝડપથી વધી રહ્યા છે."'),(EN?"The health department should run mosquito control and awareness drives there.":'આરોગ્ય વિભાગે ત્યાં મચ્છર નિયંત્રણ અને જાગૃતિ અભિયાન ચલાવવું જોઈએ.'),[(EN?"The whole area should be evacuated.":'આખો વિસ્તાર ખાલી કરાવવો જોઈએ.'),(EN?"All schools should be closed for good.":'બધી શાળાઓ કાયમ માટે બંધ કરવી જોઈએ.'),(EN?"Nothing needs to be done; it will fall by itself.":'કંઈ કરવાની જરૂર નથી, તે આપમેળે ઘટશે.')]],
+[(EN?"course of action":'પગલું'),(EN?"\"Many Class 10 students fail in Maths.\"":'"ધોરણ 10ના ઘણા વિદ્યાર્થીઓ ગણિતમાં નાપાસ થાય છે."'),(EN?"Schools should arrange extra classes and simpler teaching methods for Maths.":'શાળાઓએ ગણિત માટે વધારાના વર્ગો અને સરળ શીખવવાની રીતો અપનાવવી જોઈએ.'),[(EN?"Maths should be removed from the syllabus.":'ગણિત વિષય જ અભ્યાસક્રમમાંથી દૂર કરવો જોઈએ.'),(EN?"Students who fail should be expelled from school.":'નાપાસ વિદ્યાર્થીઓને શાળામાંથી કાઢી મૂકવા જોઈએ.'),(EN?"The Maths exam should be stopped.":'ગણિતની પરીક્ષા બંધ કરવી જોઈએ.')]],
+[(EN?"course of action":'પગલું'),(EN?"\"Accidents keep happening on a road because there are no signboards at the bend.\"":'"એક રસ્તા પર સતત અકસ્માતો થાય છે કારણ કે ત્યાં વળાંક પર સાઇનબોર્ડ નથી."'),(EN?"Warning signboards and speed breakers should be put up at the bend.":'વળાંક પર ચેતવણીનાં સાઇનબોર્ડ અને સ્પીડ બ્રેકર મૂકવા જોઈએ.'),[(EN?"That road should be closed for good.":'તે રસ્તો કાયમ માટે બંધ કરવો જોઈએ.'),(EN?"All vehicles should be banned.":'બધાં વાહનો પર પ્રતિબંધ મૂકવો જોઈએ.'),(EN?"Only a fine should be charged when an accident happens.":'અકસ્માત થાય તો ફક્ત દંડ લેવો જોઈએ.')]],
+[(EN?"course of action":'પગલું'),(EN?"\"Long queues at a government office waste people's whole day.\"":'"સરકારી કચેરીમાં લાંબી કતારોને કારણે લોકોનો આખો દિવસ બગડે છે."'),(EN?"Online applications and a token system should be started.":'ઓનલાઇન અરજી અને ટોકન સિસ્ટમ શરૂ કરવી જોઈએ.'),[(EN?"The office should be shut down.":'કચેરી બંધ કરી દેવી જોઈએ.'),(EN?"Service should be given only to some people.":'ફક્ત અમુક લોકોને જ સેવા આપવી જોઈએ.'),(EN?"The staff's salary should be cut.":'કર્મચારીઓનો પગાર ઘટાડવો જોઈએ.')]],
+[(EN?"course of action":'પગલું'),(EN?"\"The city faces a water shortage in summer.\"":'"ઉનાળામાં શહેરમાં પાણીની તંગી સર્જાય છે."'),(EN?"Water should be used carefully and rainwater harvesting should be increased.":'પાણીનો કરકસરભર્યો ઉપયોગ અને વરસાદી પાણીનો સંગ્રહ વધારવો જોઈએ.'),[(EN?"The city should be evacuated in summer.":'ઉનાળામાં શહેર ખાલી કરાવવું જોઈએ.'),(EN?"The price of water should be made ten times higher.":'પાણીનો ભાવ દસ ગણો કરવો જોઈએ.'),(EN?"All wells should be closed.":'બધા કૂવા બંધ કરવા જોઈએ.')]],
+[(EN?"course of action":'પગલું'),(EN?"\"Employees of a company keep leaving their jobs.\"":'"એક કંપનીના કર્મચારીઓ વારંવાર નોકરી છોડી રહ્યા છે."'),(EN?"The company should talk to the employees to find out the reasons.":'કંપનીએ કારણો જાણવા કર્મચારીઓ સાથે ચર્ચા કરવી જોઈએ.'),[(EN?"The company should be closed at once.":'કંપની તરત બંધ કરવી જોઈએ.'),(EN?"Hiring of new employees should be stopped.":'નવા કર્મચારીઓની ભરતી બંધ કરવી જોઈએ.'),(EN?"Those who leave should be taken to court.":'નોકરી છોડનારા પર કેસ કરવો જોઈએ.')]],
+[(EN?"assumption":'ધારણા'),(EN?"\"The meeting will start at 10 a.m.; please arrive by 9:45.\" – the manager.":'"મીટિંગ સવારે 10 વાગ્યે શરૂ થશે; કૃપા કરી 9:45 સુધીમાં આવી જાઓ." – મેનેજર.'),(EN?"The employees will be able to come on time.":'કર્મચારીઓ સમયસર આવી શકશે.'),[(EN?"The meeting never starts on time.":'મીટિંગ ક્યારેય સમયસર શરૂ થતી નથી.'),(EN?"The employees always come late.":'કર્મચારીઓ હંમેશાં મોડા જ આવે છે.'),(EN?"The meeting will last only 15 minutes.":'મીટિંગ ફક્ત 15 મિનિટ ચાલશે.')]],
+[(EN?"conclusion":'તારણ'),(EN?"\"All doctors are graduates. Ramesh is a doctor.\"":'"બધા ડૉક્ટરો સ્નાતક છે. રમેશ ડૉક્ટર છે."'),(EN?"Ramesh is a graduate.":'રમેશ સ્નાતક છે.'),[(EN?"All graduates are doctors.":'બધા સ્નાતકો ડૉક્ટર છે.'),(EN?"Ramesh is a teacher.":'રમેશ શિક્ષક છે.'),(EN?"Ramesh is not a graduate.":'રમેશ સ્નાતક નથી.')]]];
+const KQ={[(EN?"assumption":'ધારણા')]:(EN?"Which assumption is implicit in the statement?":'નિવેદનમાં કઈ ધારણા (ગૃહીત બાબત) રહેલી છે?'),[(EN?"conclusion":'તારણ')]:(EN?"Which conclusion naturally follows from the statement?":'નિવેદન પરથી કયું તારણ સ્વાભાવિક રીતે નીકળે છે?'),[(EN?"course of action":'પગલું')]:(EN?"Which of the following courses of action is appropriate?":'નીચેનામાંથી કયું પગલું યોગ્ય છે?')};
+const EX={[(EN?"assumption":'ધારણા')]:(EN?"An assumption is something the speaker has taken for granted. Options with extreme words such as \"all\", \"never\", \"only\" are usually wrong.":'ધારણા એટલે નિવેદન આપનારે મનમાં માની લીધેલી વાત. "બધા", "ક્યારેય", "ફક્ત" જેવા અતિશય શબ્દોવાળા વિકલ્પો સામાન્ય રીતે ખોટા હોય.'),[(EN?"conclusion":'તારણ')]:(EN?"A conclusion must follow directly from the information in the statement; certainty about the future or exaggeration like \"all\" is not acceptable.":'તારણ નિવેદનની માહિતીમાંથી સીધું નીકળવું જોઈએ; ભવિષ્યની ખાતરી કે "બધા" જેવી અતિશયોક્તિ ન ચાલે.'),[(EN?"course of action":'પગલું')]:(EN?"A suitable course of action reduces the problem, is practical and is not extreme (shut down, expel).":'યોગ્ય પગલું સમસ્યા ઘટાડે, વ્યવહારુ હોય અને અતિશય (બંધ કરો, કાઢી મૂકો) ન હોય.')};
+function mkT(kind){return g=>{const it=pick(IT.filter(x=>x[0]===kind));const p=pack(it[2],it[3],[],'');return Q(g,(EN?`Statement: ${it[1]}<br>${KQ[kind]}`:`નિવેદન: ${it[1]}<br>${KQ[kind]}`),p,(EN?`Correct answer: ${it[2]} ${EX[kind]}`:`સાચો જવાબ: ${it[2]} ${EX[kind]}`))}}
+const G={asm:{n:(EN?"assumption":'ધારણા'),f:mkT((EN?"assumption":'ધારણા'))},con:{n:(EN?"conclusion":'તારણ'),f:mkT((EN?"conclusion":'તારણ'))},act:{n:(EN?"Courses of action":'પગલાં'),f:mkT((EN?"course of action":'પગલું'))}};
+
+;const __T=EN?{"asm": "Assumption = something taken for granted in the statement; avoid options with 'all', 'never', 'only'. E.g. 'come on time' → assumption: people follow instructions.", "con": "A conclusion must follow directly from the statement; certainty about the future is wrong. E.g. 'sales rose 40%' → sales rose (nothing about next year).", "act": "A suitable action is practical and reduces the problem; avoid 'shut it, expel them'. E.g. accidents → put up signboards, not close the road."}:{"asm": "ધારણા = નિવેદનમાં માની લીધેલી વાત; 'બધા', 'ક્યારેય', 'ફક્ત' વાળા વિકલ્પ ટાળો. ઉદા. 'સમયસર આવો' → ધારણા: લોકો સૂચના પાળે છે.", "con": "તારણ નિવેદનમાંથી સીધું નીકળવું જોઈએ; ભવિષ્યની ખાતરી ખોટી. ઉદા. 'વેચાણ 40% વધ્યું' → વેચાણ વધ્યું (આવતા વર્ષની વાત નહીં).", "act": "યોગ્ય પગલું વ્યવહારુ અને સમસ્યા ઘટાડે; 'બંધ કરો, કાઢી મૂકો' ટાળો. ઉદા. અકસ્માત → સાઇનબોર્ડ મૂકો, રસ્તો બંધ નહીં."};for(const g in G){if(!__T[g])throw new Error("no trick 22 "+g);G[g].t=__T[g]}
+return G})()});
+const G=GF(false),GE=GF(true);
 const ALL=Object.keys(G);
 const valid=q=>q&&Array.isArray(q.o)&&q.o.length===4&&new Set(q.o).size===4&&q.a>=0&&q.a<4;
+const __seed=()=>(Math.random()*2147483647)|0;
+function __run(GG,g,seed){let s0=seed;const real=Math.random;Math.random=()=>{s0|=0;s0=s0+0x6D2B79F5|0;let t=Math.imul(s0^s0>>>15,1|s0);t=t+Math.imul(t^t>>>7,61|t)^t;return((t^t>>>14)>>>0)/4294967296};try{return GG[g].f(g)}catch(e){return null}finally{Math.random=real}}
+function genPair(GG,GGE,g){const sd=__seed();const q=__run(GG,g,sd);if(!valid(q))return null;if(GGE&&GGE[g]){const e=__run(GGE,g,sd);if(valid(e)&&e.a===q.a&&(e.q!==q.q||e.o.join()!==q.o.join()||e.e!==q.e))q.en={q:e.q,o:e.o,e:e.e}}return q}
+
 function makeTest(set){
  const out=[],seen=new Set(),cnt={};let bag=[];
  for(let guard=0;out.length<set.n&&guard<3000;guard++){
   if(!bag.length)bag=shuf(set.grp);const g=bag.pop();let q;
-  try{q=G[g].f(g)}catch(e){q=null}
+  q=genPair(G,GE,g)
   if(!valid(q)||seen.has(q.q))continue;
   if(G[g].cap&&set.grp.length>1&&(cnt[g]||0)>=G[g].cap*Math.ceil(set.n/20))continue;
   seen.add(q.q);cnt[g]=(cnt[g]||0)+1;out.push(q);
@@ -199,22 +216,31 @@ function makeTest(set){
 }
 /* ---------- state ---------- */
 const MOCK=typeof SECS!=='undefined';
-const KEY='p22-',TITLE=document.title.replace(' પ્રેક્ટિસ ટેસ્ટ','');
-const meta=q=>(MOCK?GEN[q.k][q.g]:G[q.g])||{n:'',t:''};
+let LANG=(()=>{try{return localStorage.getItem('gs-lang')||'gu'}catch(e){return 'gu'}})();if(!['gu','en','both'].includes(LANG))LANG='gu';let EN=LANG==='en';
+const applyLang=()=>{document.documentElement.dataset.lang=LANG;document.documentElement.lang=EN?'en':'gu';document.title=EN?TITLE_EN+' Practice Test':TITLE+' '+(EN?"પ્રેક્ટિસ ટેસ્ટ":"પ્રેક્ટિસ ટેસ્ટ")+''};
+const setLang=l=>{LANG=l;EN=l==='en';try{localStorage.setItem('gs-lang',l)}catch(e){}applyLang();render()};
+addEventListener('storage',e=>{if(e.key==='gs-lang'&&e.newValue&&e.newValue!==LANG)setLang(e.newValue)});
+const dual=(g,e)=>{if(LANG==='gu'||e==null||e===g)return g;if(LANG==='en')return e;return `${g}<div class="en2">${e}</div>`};
+const dualI=(g,e)=>{if(LANG==='gu'||e==null||e===g)return g;if(LANG==='en')return e;return `${g}<span class="en2i">${e}</span>`};
+const QQ=q=>dual(q.q,q.en&&q.en.q),QO=(q,i)=>i<0?'—':dualI(q.o[i],q.en&&q.en.o[i]),QE=q=>dual(q.e,q.en&&q.en.e);
+const langSel=()=>`<label class="langsel"><span>${EN?'Language':''+(EN?"ભાષા":"ભાષા")+''}</span><select id="lang"><option value="gu"${LANG==='gu'?' selected':''}>${EN?"ગુજરાતી":"ગુજરાતી"}</option><option value="en"${LANG==='en'?' selected':''}>English</option><option value="both"${LANG==='both'?' selected':''}>${EN?"બંને / Both":"બંને / Both"}</option></select></label>`;
+const KEY='p22-',TITLE=document.title.replace(' '+(EN?"પ્રેક્ટિસ ટેસ્ટ":"પ્રેક્ટિસ ટેસ્ટ")+'','');applyLang();
+const meta=q=>{const m=(MOCK?GEN[q.k]&&GEN[q.k][q.g]:G[q.g])||{n:'',t:''};const e=MOCK?GENE[q.k]&&GENE[q.k][q.g]:GE[q.g];return{n:EN&&e?e.n:m.n,t:dual(m.t,e&&e.t)}};
+const gname=g=>EN&&GE[g]?GE[g].n:G[g].n,sn=x=>EN?x.ne:x.n,ssh=x=>EN?x.she:x.sh;
 const DEF=MOCK?{n:210,sec:180*60/210,timer:true,practice:false}:{n:20,sec:45,grp:ALL.slice(),practice:false};
 let S={phase:'setup',set:{...DEF},qs:[],ans:[],mk:[],spent:[],idx:0,used:0,total:0,when:0};
 const $=id=>document.getElementById(id), app=$('app');
 const ls={get(k){try{return JSON.parse(localStorage.getItem(KEY+k)||'null')}catch(e){return null}},set(k,v){try{localStorage.setItem(KEY+k,JSON.stringify(v))}catch(e){}},del(k){try{localStorage.removeItem(KEY+k)}catch(e){}}};
 const saveSet=()=>ls.set('set',S.set);
 const saveExam=()=>{if(S.qs.length)ls.set('exam',{v:2,phase:S.phase,set:S.set,qs:S.qs,ans:S.ans,mk:S.mk,spent:S.spent,idx:S.idx,used:S.used,total:S.total,when:S.when})};
-const showBest=()=>{const b=ls.get('best');$('best').textContent=b?`શ્રેષ્ઠ: ${b.s} / ${b.n} (${b.p}%)`:''};
+const showBest=()=>{const b=ls.get('best');$('best').textContent=b?`${EN?"Best:":"શ્રેષ્ઠ:"} ${b.s} / ${b.n} (${b.p}%)`:''};
 const fmt=ms=>{const s=Math.max(0,Math.ceil(ms/1000)),h=Math.floor(s/3600),m=Math.floor(s%3600/60),x=String(s%60).padStart(2,'0');return h?`${h}:${String(m).padStart(2,'0')}:${x}`:`${String(m).padStart(2,'0')}:${x}`};
 const toast=t=>{const d=document.createElement('div');d.className='toast';d.textContent=t;document.body.appendChild(d);setTimeout(()=>d.remove(),3200)};
 const secOf=i=>MOCK?S.qs[i].s:0;
 
 function startTest(qs){
  S.qs=qs||(MOCK?makeMock():makeTest(S.set));
- if(!S.qs.length){toast('પ્રશ્નો બની શક્યા નહીં, ફરી પ્રયત્ન કરો');return}
+ if(!S.qs.length){toast(''+(EN?"Could not make questions, please try again":"પ્રશ્નો બની શક્યા નહીં, ફરી પ્રયત્ન કરો")+'');return}
  S.ans=S.qs.map(()=>-1);S.mk=S.qs.map(()=>false);S.spent=S.qs.map(()=>0);S.idx=0;S.used=0;S.when=Date.now();
  S.total=MOCK?(S.set.timer?180*60000:0):S.qs.length*S.set.sec*1000;
  S.phase='test';ls.del('exam');last=Date.now();saveExam();render();window.scrollTo({top:0});
@@ -237,54 +263,54 @@ function tally(){
 function vSetup(){
  const s=S.set;
  if(MOCK)return `<div class="card">
- <h2 style="font-size:32px">પૂર્ણ મોક ટેસ્ટ</h2>
- <p class="note">અસલ પરીક્ષા જેવી: 210 પ્રશ્ન, 180 મિનિટ, સાચા જવાબના +1 અને ખોટા જવાબના −0.25. ભાગ A અને ભાગ B બંનેમાં અલગ-અલગ 40% જોઈએ. દરેક વખતે નવા પ્રશ્નો.</p>
- <table class="mt"><tr><th>વિભાગ</th><th>ભાગ</th><th>પ્રશ્ન</th></tr>${SECS.map(x=>`<tr><td>${x.n}</td><td>${x.part}</td><td>${x.c}</td></tr>`).join('')}<tr><th>કુલ</th><th></th><th>210</th></tr></table>
- <div class="lbl">સમય</div>
- <div class="seg"><button data-timer="1" aria-pressed="${s.timer}">180 મિનિટ ટાઇમર</button><button data-timer="0" aria-pressed="${!s.timer}">ટાઇમર વગર</button></div>
- <label class="sw"><input type="checkbox" id="practice" ${s.practice?'checked':''}> પ્રેક્ટિસ મોડ: જવાબ આપતાં જ સાચો જવાબ, સમજૂતી અને ⚡ શોર્ટ ટ્રિક બતાવો</label>
- <p class="note">${CA_NOTE}</p>
- <div class="row" style="margin-top:18px"><button class="go" id="start">મોક ટેસ્ટ શરૂ કરો</button><span class="note">પેજ રિફ્રેશ કે બંધ થાય તો પણ ટેસ્ટ જ્યાંથી છોડી ત્યાંથી ચાલુ રહેશે.</span></div></div>`;
+ ${langSel()}<h2 style="font-size:32px">${EN?"Full Mock Test":"પૂર્ણ મોક ટેસ્ટ"}</h2>
+ <p class="note">${EN?"Like the real exam: 210 questions, 180 minutes, +1 for a correct answer and −0.25 for a wrong one. You need 40% separately in Part A and Part B. New questions every time.":"અસલ પરીક્ષા જેવી: 210 પ્રશ્ન, 180 મિનિટ, સાચા જવાબના +1 અને ખોટા જવાબના −0.25. ભાગ A અને ભાગ B બંનેમાં અલગ-અલગ 40% જોઈએ. દરેક વખતે નવા પ્રશ્નો."}</p>
+ <table class="mt"><tr><th>${EN?"Section":"વિભાગ"}</th><th>${EN?"Part":"ભાગ"}</th><th>${EN?"Questions":"પ્રશ્ન"}</th></tr>${SECS.map(x=>`<tr><td>${sn(x)}</td><td>${x.part}</td><td>${x.c}</td></tr>`).join('')}<tr><th>${EN?"Total":"કુલ"}</th><th></th><th>210</th></tr></table>
+ <div class="lbl">${EN?"Time":"સમય"}</div>
+ <div class="seg"><button data-timer="1" aria-pressed="${s.timer}">${EN?"180-minute timer":"180 મિનિટ ટાઇમર"}</button><button data-timer="0" aria-pressed="${!s.timer}">${EN?"No timer":"ટાઇમર વગર"}</button></div>
+ <label class="sw"><input type="checkbox" id="practice" ${s.practice?'checked':''}> ${EN?"Practice mode: show the correct answer, explanation and ⚡ short trick as soon as you answer":"પ્રેક્ટિસ મોડ: જવાબ આપતાં જ સાચો જવાબ, સમજૂતી અને ⚡ શોર્ટ ટ્રિક બતાવો"}</label>
+ <p class="note">${EN?CA_NOTE_EN:CA_NOTE}</p>
+ <div class="row" style="margin-top:18px"><button class="go" id="start">${EN?"Start mock test":"મોક ટેસ્ટ શરૂ કરો"}</button><span class="note">${EN?"Even if the page is refreshed or closed, the test continues from where you left it.":"પેજ રિફ્રેશ કે બંધ થાય તો પણ ટેસ્ટ જ્યાંથી છોડી ત્યાંથી ચાલુ રહેશે."}</span></div></div>`;
  return `<div class="card">
- <h2 style="font-size:32px">નવી ટેસ્ટ</h2>
- <p class="note">દરેક વખતે નવા, અલગ પ્રશ્નો બને છે. પરીક્ષાની જેમ સાચા જવાબના +1 અને ખોટા જવાબના −0.25 ગુણ.</p>
- <div class="lbl">પ્રશ્નોની સંખ્યા</div>
+ ${langSel()}<h2 style="font-size:32px">${EN?"New test":"નવી ટેસ્ટ"}</h2>
+ <p class="note">${EN?"New, different questions are made every time. Like the exam, +1 for a correct answer and −0.25 for a wrong one.":"દરેક વખતે નવા, અલગ પ્રશ્નો બને છે. પરીક્ષાની જેમ સાચા જવાબના +1 અને ખોટા જવાબના −0.25 ગુણ."}</p>
+ <div class="lbl">${EN?"Number of questions":"પ્રશ્નોની સંખ્યા"}</div>
  <div class="seg">${[10,20,30,50].map(n=>`<button data-n="${n}" aria-pressed="${s.n===n}">${n}</button>`).join('')}</div>
- <div class="lbl">દરેક પ્રશ્ન માટે સમય</div>
- <div class="seg"><button data-sec="0" aria-pressed="${s.sec===0}">ટાઇમર વગર</button>${[30,45,60,90].map(n=>`<button data-sec="${n}" aria-pressed="${s.sec===n}">${n} સેકન્ડ</button>`).join('')}</div>
- <div class="lbl">પ્રશ્નના પ્રકાર</div>
- <div class="seg">${ALL.map(g=>`<button class="chip" data-g="${g}" aria-pressed="${s.grp.includes(g)}">${G[g].n}</button>`).join('')}</div>
- <label class="sw"><input type="checkbox" id="practice" ${s.practice?'checked':''}> પ્રેક્ટિસ મોડ: જવાબ આપતાં જ સાચો જવાબ, સમજૂતી અને ⚡ શોર્ટ ટ્રિક બતાવો</label>
- <div class="row" style="margin-top:20px"><button class="go" id="start">ટેસ્ટ શરૂ કરો</button>
- <span class="note">${s.sec?'કુલ સમય: '+fmt(s.n*s.sec*1000):'સમયમર્યાદા નહીં, વપરાયેલો સમય દેખાશે'} · કીબોર્ડ: 1-4 જવાબ, ← → પ્રશ્ન બદલો</span></div>
+ <div class="lbl">${EN?"Time per question":"દરેક પ્રશ્ન માટે સમય"}</div>
+ <div class="seg"><button data-sec="0" aria-pressed="${s.sec===0}">${EN?"No timer":"ટાઇમર વગર"}</button>${[30,45,60,90].map(n=>`<button data-sec="${n}" aria-pressed="${s.sec===n}">${n} ${EN?"seconds":"સેકન્ડ"}</button>`).join('')}</div>
+ <div class="lbl">${EN?"Question types":"પ્રશ્નના પ્રકાર"}</div>
+ <div class="seg">${ALL.map(g=>`<button class="chip" data-g="${g}" aria-pressed="${s.grp.includes(g)}">${gname(g)}</button>`).join('')}</div>
+ <label class="sw"><input type="checkbox" id="practice" ${s.practice?'checked':''}> ${EN?"Practice mode: show the correct answer, explanation and ⚡ short trick as soon as you answer":"પ્રેક્ટિસ મોડ: જવાબ આપતાં જ સાચો જવાબ, સમજૂતી અને ⚡ શોર્ટ ટ્રિક બતાવો"}</label>
+ <div class="row" style="margin-top:20px"><button class="go" id="start">${EN?"Start test":"ટેસ્ટ શરૂ કરો"}</button>
+ <span class="note">${s.sec?''+(EN?"Total time:":"કુલ સમય:")+' '+fmt(s.n*s.sec*1000):''+(EN?"No time limit; the time used will be shown":"સમયમર્યાદા નહીં, વપરાયેલો સમય દેખાશે")+''} ${EN?"· Keyboard: 1-4 answer, ← → change question":"· કીબોર્ડ: 1-4 જવાબ, ← → પ્રશ્ન બદલો"}</span></div>
  </div>`;
 }
-const trickBox=q=>{const t=meta(q).t;return t?`<div class="trick"><b>⚡ શોર્ટ ટ્રિક:</b> ${t}</div>`:''};
+const trickBox=q=>{const t=meta(q).t;return t?`<div class="trick"><b>${EN?"⚡ Short trick:":"⚡ શોર્ટ ટ્રિક:"}</b> ${t}</div>`:''};
 function clockTxt(){return S.total?fmt(S.total-S.used):fmt(S.used)}
 function vTest(){
  const q=S.qs[S.idx],a=S.ans[S.idx],lock=S.set.practice&&a>=0,n=S.qs.length,done=S.ans.filter(x=>x>=0).length,left=S.total-S.used;
  const cs=secOf(S.idx);
- const tabs=MOCK?`<div class="secs">${SECS.map((x,j)=>{const ids=S.qs.map((q,i)=>q.s===j?i:-1).filter(i=>i>=0),d=ids.filter(i=>S.ans[i]>=0).length;return `<button data-sec-j="${ids[0]}" aria-current="${cs===j}">${x.sh} ${d}/${ids.length}</button>`}).join('')}</div>`:'';
+ const tabs=MOCK?`<div class="secs">${SECS.map((x,j)=>{const ids=S.qs.map((q,i)=>q.s===j?i:-1).filter(i=>i>=0),d=ids.filter(i=>S.ans[i]>=0).length;return `<button data-sec-j="${ids[0]}" aria-current="${cs===j}">${ssh(x)} ${d}/${ids.length}</button>`}).join('')}</div>`:'';
  let pal='';
- if(MOCK){SECS.forEach((x,j)=>{pal+=`<h3>${x.n}</h3>`;S.qs.forEach((q,i)=>{if(q.s===j)pal+=pb(i)})})}else pal=S.qs.map((_,i)=>pb(i)).join('');
- return `<div class="top"><div class="in"><div><div class="tt">${TITLE}</div><div class="sub">પ્રશ્ન ${S.idx+1} / ${n} · જવાબ ${done}</div></div>
- <div class="row" style="flex-wrap:nowrap"><span class="clock${S.total?(left<60000?' low':''):' up'}" id="clock" title="${S.total?'બાકી સમય':'વપરાયેલો સમય (ટાઇમર વગર)'}">${clockTxt()}</span><button class="go" id="submit" style="font-size:16px;padding:6px 16px">સબમિટ</button></div></div>
+ if(MOCK){SECS.forEach((x,j)=>{pal+=`<h3>${sn(x)}</h3>`;S.qs.forEach((q,i)=>{if(q.s===j)pal+=pb(i)})})}else pal=S.qs.map((_,i)=>pb(i)).join('');
+ return `<div class="top"><div class="in"><div><div class="tt">${EN?TITLE_EN:TITLE}</div><div class="sub">${EN?"Question":"પ્રશ્ન"} ${S.idx+1} / ${n} ${EN?"· Answered":"· જવાબ"} ${done}</div></div>
+ <div class="row" style="flex-wrap:nowrap"><span class="clock${S.total?(left<60000?' low':''):' up'}" id="clock" title="${S.total?''+(EN?"Time left":"બાકી સમય")+'':''+(EN?"Time used (no timer)":"વપરાયેલો સમય (ટાઇમર વગર)")+''}">${clockTxt()}</span><select id="lang" class="langmini" aria-label="Language"><option value="gu"${LANG==='gu'?' selected':''}>${EN?"ગુ":"ગુ"}</option><option value="en"${LANG==='en'?' selected':''}>EN</option><option value="both"${LANG==='both'?' selected':''}>${EN?"ગુ+EN":"ગુ+EN"}</option></select><button class="go" id="submit" style="font-size:16px;padding:6px 16px">${EN?"Submit":"સબમિટ"}</button></div></div>
  ${S.total?`<div class="bar"><i id="tbar" style="width:${Math.max(0,left/S.total*100)}%"></i></div>`:''}</div>
  ${tabs}
  <div class="card">
- <div class="qn"><span class="pill">${MOCK?SECS[cs].n+' · ':''}${meta(q).n}</span>${S.mk[S.idx]?'<span class="pill mkd">નિશાની કરેલ</span>':''}</div>
- <div class="q">${q.q}</div>
+ <div class="qn"><span class="pill">${MOCK?sn(SECS[cs])+' · ':''}${meta(q).n}</span>${S.mk[S.idx]?'<span class="pill mkd">'+(EN?"Marked":"નિશાની કરેલ")+'</span>':''}</div>
+ <div class="q">${QQ(q)}</div>
  <div class="opts">${q.o.map((v,i)=>{let c='';if(lock){if(i===q.a)c=' ok';else if(i===a)c=' bad'}
-  return `<button class="opt${c}" data-o="${i}" aria-pressed="${!lock&&a===i}" ${lock?'disabled':''}><span class="k">${'ABCD'[i]}</span><span class="v">${v}</span></button>`}).join('')}</div>
- ${lock?`<div class="exp"><b>${a===q.a?'✓ સાચો જવાબ!':'✗ ખોટો. સાચો જવાબ: '+q.o[q.a]}</b><br>${q.e}</div>${trickBox(q)}`:''}
- <div class="nav"><button class="ghost" id="prev" ${S.idx?'':'disabled'}>← પાછળ</button>
- <div class="row mid"><button class="ghost" id="clear" ${a<0||lock?'disabled':''}>જવાબ કાઢો</button><button class="ghost" id="mark">${S.mk[S.idx]?'નિશાની હટાવો':'નિશાની કરો'}</button></div>
- <button class="go" id="next" style="font-size:16px;padding:8px 20px">${S.idx<n-1?'આગળ →':'પૂરું કરો'}</button></div>
+  return `<button class="opt${c}" data-o="${i}" aria-pressed="${!lock&&a===i}" ${lock?'disabled':''}><span class="k">${'ABCD'[i]}</span><span class="v">${QO(q,i)}</span></button>`}).join('')}</div>
+ ${lock?`<div class="exp"><b>${a===q.a?''+(EN?"✓ Correct!":"✓ સાચો જવાબ!")+'':''+(EN?"✗ Wrong. Correct answer:":"✗ ખોટો. સાચો જવાબ:")+' '+QO(q,q.a)}</b><br>${QE(q)}</div>${trickBox(q)}`:''}
+ <div class="nav"><button class="ghost" id="prev" ${S.idx?'':'disabled'}>${EN?"← Back":"← પાછળ"}</button>
+ <div class="row mid"><button class="ghost" id="clear" ${a<0||lock?'disabled':''}>${EN?"Clear answer":"જવાબ કાઢો"}</button><button class="ghost" id="mark">${S.mk[S.idx]?''+(EN?"Unmark":"નિશાની હટાવો")+'':''+(EN?"Mark":"નિશાની કરો")+''}</button></div>
+ <button class="go" id="next" style="font-size:16px;padding:8px 20px">${S.idx<n-1?''+(EN?"Next →":"આગળ →")+'':''+(EN?"Finish":"પૂરું કરો")+''}</button></div>
  </div>
- <details class="palw" ${n<=50||innerWidth>700?'open':''}><summary>બધા પ્રશ્નો (${done}/${n})</summary><div class="pal">${pal}</div>
- <div class="leg"><span class="a">જવાબ આપેલ</span><span class="m">નિશાની કરેલ</span><span>બાકી</span></div></details>`;
+ <details class="palw" ${n<=50||innerWidth>700?'open':''}><summary>${EN?"All questions (":"બધા પ્રશ્નો ("}${done}/${n})</summary><div class="pal">${pal}</div>
+ <div class="leg"><span class="a">${EN?"Answered":"જવાબ આપેલ"}</span><span class="m">${EN?"Marked":"નિશાની કરેલ"}</span><span>${EN?"Not answered":"બાકી"}</span></div></details>`;
 }
-const pb=i=>`<button data-j="${i}" class="${S.ans[i]>=0?'done':''}${S.mk[i]?' mk':''}${i===S.idx?' cur':''}" aria-label="પ્રશ્ન ${i+1}">${i+1}</button>`;
+const pb=i=>`<button data-j="${i}" class="${S.ans[i]>=0?'done':''}${S.mk[i]?' mk':''}${i===S.idx?' cur':''}" aria-label="${EN?"Question":"પ્રશ્ન"} ${i+1}">${i+1}</button>`;
 let filt='all',fsec='all';
 function vResult(){
  const r=tally(),n=S.qs.length,p=Math.max(0,Math.round(r.score/n*100));
@@ -292,25 +318,25 @@ function vResult(){
  let parts='';
  if(MOCK){
   const pt={};SECS.forEach((x,j)=>{const z=r.sec[j]||{c:0,w:0,n:0},P=pt[x.part]||(pt[x.part]={c:0,w:0,n:0});P.c+=z.c;P.w+=z.w;P.n+=z.n});
-  parts=`<div class="parts">${Object.entries(pt).map(([k,P])=>{const s=+(P.c-P.w*.25).toFixed(2),ok=s>=P.n*.4;return `<div class="${ok?'pass':'fail'}"><b>ભાગ ${k}</b>: ${s} / ${P.n}<br><span class="note">${ok?'✓ 40% પાર':'✗ 40% (= '+P.n*.4+') થી ઓછા'}</span></div>`}).join('')}</div>
-  <h2 class="h">વિભાગ પ્રમાણે</h2><div class="types">${SECS.map((x,j)=>{const z=r.sec[j]||{c:0,w:0,n:1};return `<div class="trow"><span>${x.n}</span><div class="trk"><i style="width:${z.c/z.n*100}%"></i></div><span>${+(z.c-z.w*.25).toFixed(2)}/${z.n}</span></div>`}).join('')}</div>`;
+  parts=`<div class="parts">${Object.entries(pt).map(([k,P])=>{const s=+(P.c-P.w*.25).toFixed(2),ok=s>=P.n*.4;return `<div class="${ok?'pass':'fail'}"><b>${EN?"Part":"ભાગ"} ${k}</b>: ${s} / ${P.n}<br><span class="note">${ok?''+(EN?"✓ 40% reached":"✓ 40% પાર")+'':'✗ 40% (= '+P.n*.4+''+(EN?") not reached":") થી ઓછા")+''}</span></div>`}).join('')}</div>
+  <h2 class="h">${EN?"By section":"વિભાગ પ્રમાણે"}</h2><div class="types">${SECS.map((x,j)=>{const z=r.sec[j]||{c:0,w:0,n:1};return `<div class="trow"><span>${sn(x)}</span><div class="trk"><i style="width:${z.c/z.n*100}%"></i></div><span>${+(z.c-z.w*.25).toFixed(2)}/${z.n}</span></div>`}).join('')}</div>`;
  }
  const list=S.qs.map((q,i)=>{const a=S.ans[i],st=a<0?'sk':a===q.a?'ok':'bad';
   if(filt==='wrong'&&st==='ok')return'';if(filt==='mk'&&!S.mk[i])return'';if(MOCK&&fsec!=='all'&&q.s!==+fsec)return'';
-  return `<div class="rv"><span class="tag ${st}">${i+1}. ${st==='ok'?'✓ સાચો':st==='bad'?'✗ ખોટો (−0.25)':'— છોડેલો'}</span> <span class="note">· ${MOCK?SECS[q.s].sh+' · ':''}${meta(q).n} · ${Math.round(S.spent[i]/1000)} સેકન્ડ</span>
-  <div class="q">${q.q}</div>
-  <div class="ans">તમારો જવાબ: <b>${a<0?'—':q.o[a]}</b> · સાચો જવાબ: <b>${q.o[q.a]}</b></div>
-  <div class="exp"><b>સમજૂતી:</b> ${q.e}</div>${trickBox(q)}</div>`}).join('');
- return `<div class="card"><div class="hero"><div class="ring" style="--p:${p}"><div><span><b>${r.score}</b><br><span class="note">/ ${n}</span></span></div></div>
- <div><h2 style="font-size:30px">${p>=60?'સરસ! 🎉':p>=40?'સારો પ્રયાસ':'વધુ પ્રેક્ટિસ કરો'}</h2><p class="note" style="margin:6px 0 0">${p}% ગુણ · ${S.total?'ટાઇમર સાથે':'ટાઇમર વગર'} · નીચે દરેક પ્રશ્નની સમજૂતી અને ⚡ શોર્ટ ટ્રિક છે.</p></div></div>
- <div class="stats"><div><b>${r.c}</b>સાચા</div><div><b>${r.w}</b>ખોટા</div><div><b>${r.sk}</b>છોડેલા</div><div><b>${fmt(S.used)}</b>વાપરેલો સમય</div><div><b>${Math.round(S.used/1000/n)}</b>સેકન્ડ / પ્રશ્ન</div></div>
+  return `<div class="rv"><span class="tag ${st}">${i+1}. ${st==='ok'?''+(EN?"✓ Correct":"✓ સાચો")+'':st==='bad'?''+(EN?"✗ Wrong (−0.25)":"✗ ખોટો (−0.25)")+'':''+(EN?"— Skipped":"— છોડેલો")+''}</span> <span class="note">· ${MOCK?ssh(SECS[q.s])+' · ':''}${meta(q).n} · ${Math.round(S.spent[i]/1000)} ${EN?"seconds":"સેકન્ડ"}</span>
+  <div class="q">${QQ(q)}</div>
+  <div class="ans">${EN?"Your answer:":"તમારો જવાબ:"} <b>${QO(q,a)}</b> ${EN?"· Correct answer:":"· સાચો જવાબ:"} <b>${QO(q,q.a)}</b></div>
+  <div class="exp"><b>${EN?"Explanation:":"સમજૂતી:"}</b> ${QE(q)}</div>${trickBox(q)}</div>`}).join('');
+ return `<div class="card">${langSel()}<div class="hero"><div class="ring" style="--p:${p}"><div><span><b>${r.score}</b><br><span class="note">/ ${n}</span></span></div></div>
+ <div><h2 style="font-size:30px">${p>=60?''+(EN?"Well done! 🎉":"સરસ! 🎉")+'':p>=40?''+(EN?"Good try":"સારો પ્રયાસ")+'':''+(EN?"Practise more":"વધુ પ્રેક્ટિસ કરો")+''}</h2><p class="note" style="margin:6px 0 0">${p}${EN?"% score ·":"% ગુણ ·"} ${S.total?''+(EN?"With timer":"ટાઇમર સાથે")+'':''+(EN?"No timer":"ટાઇમર વગર")+''} ${EN?"· Below is the explanation and ⚡ short trick for every question.":"· નીચે દરેક પ્રશ્નની સમજૂતી અને ⚡ શોર્ટ ટ્રિક છે."}</p></div></div>
+ <div class="stats"><div><b>${r.c}</b>${EN?"Correct":"સાચા"}</div><div><b>${r.w}</b>${EN?"Wrong":"ખોટા"}</div><div><b>${r.sk}</b>${EN?"Skipped":"છોડેલા"}</div><div><b>${fmt(S.used)}</b>${EN?"Time used":"વાપરેલો સમય"}</div><div><b>${Math.round(S.used/1000/n)}</b>${EN?"seconds / question":"સેકન્ડ / પ્રશ્ન"}</div></div>
  ${parts}
- <div class="row"><button class="go" id="again">નવી ટેસ્ટ (નવા પ્રશ્નો)</button><button class="ghost" id="retry">એ જ ટેસ્ટ ફરી</button><button class="ghost" id="settings">સેટિંગ બદલો</button></div></div>
- ${MOCK?'':`<h2 class="h" style="margin-top:24px">પ્રકાર પ્રમાણે</h2><div class="types">${rows}</div>`}
- <div class="filt" style="margin-top:20px"><h2 class="h">સમીક્ષા અને ⚡ ટ્રિક</h2><div class="row">
- <select id="filt"><option value="all"${filt==='all'?' selected':''}>બધા પ્રશ્ન</option><option value="wrong"${filt==='wrong'?' selected':''}>ફક્ત ખોટા અને છોડેલા</option><option value="mk"${filt==='mk'?' selected':''}>ફક્ત નિશાની કરેલ</option></select>
- ${MOCK?`<select id="fsec"><option value="all">બધા વિભાગ</option>${SECS.map((x,j)=>`<option value="${j}"${fsec===String(j)?' selected':''}>${x.n}</option>`).join('')}</select>`:''}</div></div>
- ${list||'<p class="note">આ ફિલ્ટરમાં કોઈ પ્રશ્ન નથી.</p>'}`;
+ <div class="row"><button class="go" id="again">${EN?"New test (new questions)":"નવી ટેસ્ટ (નવા પ્રશ્નો)"}</button><button class="ghost" id="retry">${EN?"Same test again":"એ જ ટેસ્ટ ફરી"}</button><button class="ghost" id="settings">${EN?"Change settings":"સેટિંગ બદલો"}</button></div></div>
+ ${MOCK?'':`<h2 class="h" style="margin-top:24px">${EN?"By type":"પ્રકાર પ્રમાણે"}</h2><div class="types">${rows}</div>`}
+ <div class="filt" style="margin-top:20px"><h2 class="h">${EN?"Review and ⚡ tricks":"સમીક્ષા અને ⚡ ટ્રિક"}</h2><div class="row">
+ <select id="filt"><option value="all"${filt==='all'?' selected':''}>${EN?"All questions":"બધા પ્રશ્ન"}</option><option value="wrong"${filt==='wrong'?' selected':''}>${EN?"Only wrong and skipped":"ફક્ત ખોટા અને છોડેલા"}</option><option value="mk"${filt==='mk'?' selected':''}>${EN?"Only marked":"ફક્ત નિશાની કરેલ"}</option></select>
+ ${MOCK?`<select id="fsec"><option value="all">${EN?"All sections":"બધા વિભાગ"}</option>${SECS.map((x,j)=>`<option value="${j}"${fsec===String(j)?' selected':''}>${sn(x)}</option>`).join('')}</select>`:''}</div></div>
+ ${list||'<p class="note">'+(EN?"No questions in this filter.":"આ ફિલ્ટરમાં કોઈ પ્રશ્ન નથી.")+'</p>'}`;
 }
 function render(){
  document.body.classList.toggle('testing',S.phase==='test');
@@ -345,9 +371,10 @@ app.addEventListener('click',e=>{
 let armed=0;
 function confirmSubmit(){
  const left=S.ans.filter(x=>x<0).length;if(!left||Date.now()-armed<4000){armed=0;return true}
- armed=Date.now();toast(`${left} પ્રશ્ન બાકી છે. સબમિટ કરવા ફરી દબાવો.`);return false;
+ armed=Date.now();toast(`${left} ${EN?"question(s) unanswered. Press again to submit.":"પ્રશ્ન બાકી છે. સબમિટ કરવા ફરી દબાવો."}`);return false;
 }
 app.addEventListener('change',e=>{
+ if(e.target.id==='lang'){setLang(e.target.value);return}
  if(e.target.id==='filt'){filt=e.target.value;render()}
  if(e.target.id==='fsec'){fsec=e.target.value;render()}
  if(e.target.id==='practice'){S.set.practice=e.target.checked;saveSet()}
@@ -382,12 +409,12 @@ const boot=d=>{
  const x=d&&d.phase?d:ls.get('exam');
  if(x&&x.v===2&&Array.isArray(x.qs)&&x.qs.length&&x.qs.every(q=>meta(q).n)){
   Object.assign(S,x);
-  if(!d&&S.phase==='test')toast('તમારી ટેસ્ટ જ્યાંથી છોડી હતી ત્યાંથી ફરી શરૂ થઈ');
+  if(!d&&S.phase==='test')toast(''+(EN?"Your test has resumed from where you left it":"તમારી ટેસ્ટ જ્યાંથી છોડી હતી ત્યાંથી ફરી શરૂ થઈ")+'');
  }
  last=Date.now();showBest();render();
 };
 window.claude?.hot?.ready?window.claude.hot.ready(boot):boot(window.claude?.hot?.data);
 }
 </script>
-<script>(()=>{const P=[["peach", "#ffedd5", "#ea580c", "પીચ"], ["mint", "#d1fae5", "#059669", "મિન્ટ"], ["sky", "#e0f2fe", "#0284c7", "આકાશી"], ["lavender", "#ede9fe", "#7c3aed", "લવંડર"], ["rose", "#ffe4e6", "#e11d48", "ગુલાબી"], ["lemon", "#fef9c3", "#a16207", "લીંબુ"], ["teal", "#ccfbf1", "#0d9488", "ટીલ"], ["lilac", "#fae8ff", "#c026d3", "લીલાક"], ["indigo", "#e0e7ff", "#4f46e5", "નીલ"]];document.addEventListener('click',e=>{const b=e.target.closest('[data-pal]');const old=document.querySelector('.palpop');if(old&&!e.target.closest('.palpop')){old.remove();if(!b)return}if(!b)return;e.preventDefault();if(old)return;const cur=document.documentElement.dataset.accent||'peach';const p=document.createElement('div');p.className='palpop';p.innerHTML=P.map(x=>`<button data-k="${x[0]}" class="${x[0]===cur?'on':''}"><i style="background:linear-gradient(135deg,${x[2]},${x[1]})"></i>${x[3]}</button>`).join('');document.body.appendChild(p);const rc=b.getBoundingClientRect();p.style.top=Math.min(rc.bottom+8,innerHeight-p.offsetHeight-8)+'px';p.style.left=Math.max(8,Math.min(rc.right-p.offsetWidth,innerWidth-p.offsetWidth-8))+'px';p.addEventListener('click',ev=>{const k=ev.target.closest('button');if(!k)return;document.documentElement.dataset.accent=k.dataset.k;try{localStorage.setItem('gs-accent',k.dataset.k)}catch(e){}p.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===k))})})})()</script><script>if("serviceWorker" in navigator&&location.protocol.startsWith("http")){let rl=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(rl){rl=false;location.reload()}});navigator.serviceWorker.register("../sw.js").then(r=>r.update()).catch(()=>{})}</script></body>
+<script>(()=>{const P=[["peach", "#ffedd5", "#ea580c", "પીચ"], ["mint", "#d1fae5", "#059669", "મિન્ટ"], ["sky", "#e0f2fe", "#0284c7", "આકાશી"], ["lavender", "#ede9fe", "#7c3aed", "લવંડર"], ["rose", "#ffe4e6", "#e11d48", "ગુલાબી"], ["lemon", "#fef9c3", "#a16207", "લીંબુ"], ["teal", "#ccfbf1", "#0d9488", "ટીલ"], ["lilac", "#fae8ff", "#c026d3", "લીલાક"], ["indigo", "#e0e7ff", "#4f46e5", "નીલ"]];document.addEventListener('click',e=>{const b=e.target.closest('[data-pal]');const old=document.querySelector('.palpop');if(old&&!e.target.closest('.palpop')){old.remove();if(!b)return}if(!b)return;e.preventDefault();if(old)return;const cur=document.documentElement.dataset.accent||'peach';const p=document.createElement('div');p.className='palpop';p.innerHTML=P.map(x=>`<button data-k="${x[0]}" class="${x[0]===cur?'on':''}"><i style="background:linear-gradient(135deg,${x[2]},${x[1]})"></i>${x[3]}</button>`).join('');document.body.appendChild(p);const rc=b.getBoundingClientRect();p.style.top=Math.min(rc.bottom+8,innerHeight-p.offsetHeight-8)+'px';p.style.left=Math.max(8,Math.min(rc.right-p.offsetWidth,innerWidth-p.offsetWidth-8))+'px';p.addEventListener('click',ev=>{const k=ev.target.closest('button');if(!k)return;document.documentElement.dataset.accent=k.dataset.k;try{localStorage.setItem('gs-accent',k.dataset.k)}catch(e){}p.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===k))})})})()</script><script>if("serviceWorker" in navigator&&location.protocol.startsWith("http")){let rl=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener("controllerchange",()=>{if(rl){rl=false;location.reload()}});navigator.serviceWorker.register("../sw.js").then(r=>r.update()).catch(()=>{})}</script><script>(()=>{let l='gu';try{l=localStorage.getItem('gs-lang')||'gu'}catch(e){}const f=()=>{const en=document.documentElement.dataset.lang==='en';document.querySelectorAll('.sitebar a.n').forEach(a=>{a.href=a.getAttribute('href').replace(/(notes|parta|partb)(-en)?\.html/,(m,x)=>x+(en?'-en':'')+'.html')})};f();new MutationObserver(f).observe(document.documentElement,{attributes:true,attributeFilter:['data-lang']})})()</script></body>
 </html>

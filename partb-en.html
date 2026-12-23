@@ -1,0 +1,1382 @@
+<!DOCTYPE html><html lang="en" data-page="partb.html"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Part B: Technical Subjects (120 marks)</title><meta name="theme-color" content="#ea580c"><link rel="manifest" href="manifest.json"><link rel="icon" href="assets/icon-192.png"><link rel="apple-touch-icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Hind+Vadodara:wght@400;500;600;700&family=Sofia+Sans+Condensed:wght@700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css"><script>(()=>{try{const r=document.documentElement,t=localStorage.getItem('gs-theme'),a=localStorage.getItem('gs-accent');if(t)r.dataset.theme=t;if(a)r.dataset.accent=a}catch(e){}})()</script><script>(()=>{let l='gu';try{l=localStorage.getItem('gs-lang')||'gu'}catch(e){}document.documentElement.dataset.lang=l;const P=document.documentElement.dataset.page;if(P){const en=/-en\.html$/.test(location.pathname);const want=l==='en';if(en!==want){location.replace(want?P.replace('.html','-en.html'):P+'')}}})()</script><style>:root[data-accent]{--acc:light-dark(var(--pa),var(--pb));--acc2:light-dark(var(--pt),color-mix(in srgb,var(--pb) 20%,#141a2e));--bg:light-dark(color-mix(in srgb,var(--pt) 45%,#fff),color-mix(in srgb,var(--pb) 6%,#0b1020));--soft:light-dark(color-mix(in srgb,var(--pt) 55%,#fff),#1b2238);--line:light-dark(color-mix(in srgb,var(--pt) 70%,#dfe3ec),#262f4a)}:root[data-theme=dark][data-accent] .card .btn,:root[data-theme=dark][data-accent] .tocbtn{color:#0b1020}:root[data-accent=peach]{--pa:#ea580c;--pb:#fb923c;--pt:#ffedd5}:root[data-accent=mint]{--pa:#059669;--pb:#34d399;--pt:#d1fae5}:root[data-accent=sky]{--pa:#0284c7;--pb:#38bdf8;--pt:#e0f2fe}:root[data-accent=lavender]{--pa:#7c3aed;--pb:#a78bfa;--pt:#ede9fe}:root[data-accent=rose]{--pa:#e11d48;--pb:#fb7185;--pt:#ffe4e6}:root[data-accent=lemon]{--pa:#a16207;--pb:#facc15;--pt:#fef9c3}:root[data-accent=teal]{--pa:#0d9488;--pb:#2dd4bf;--pt:#ccfbf1}:root[data-accent=lilac]{--pa:#c026d3;--pb:#e879f9;--pt:#fae8ff}:root[data-accent=indigo]{--pa:#4f46e5;--pb:#818cf8;--pt:#e0e7ff}.palpop{position:fixed;z-index:60;background:var(--card,#fff);color:var(--ink,#111);border:1px solid var(--line,#ddd);border-radius:16px;padding:12px;box-shadow:0 16px 40px rgb(0 0 0/.25);display:grid;grid-template-columns:repeat(3,auto);gap:8px;font:600 13px "Hind Vadodara",sans-serif}.palpop button{display:flex;flex-direction:column;align-items:center;gap:3px;background:none;border:0;color:inherit;font:inherit;cursor:pointer;padding:4px;border-radius:10px}.palpop i{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px rgb(0 0 0/.15)}.palpop button.on i{box-shadow:0 0 0 3px var(--acc)}html[data-lang=en] .lg-gu{display:none}html:not([data-lang=en]) .lg-en{display:none}.langsel2{font:600 14px inherit;background:transparent;color:#fff;border:1px solid rgb(255 255 255/.25);border-radius:10px;height:40px;padding:0 6px;flex:none}.langsel2 option{color:#111}</style></head><body><nav class="top" id="top"><div class="in"><a class="brand" href="index.html"><img src="assets/icon-192.png" alt=""><span class="lg-gu">GSSSB પ્રેક્ટિસ</span><span class="lg-en">GSSSB Practice</span></a><div class="links"><a href="index.html"><span class="lg-gu">હોમ</span><span class="lg-en">Home</span></a><a href="notes.html"><span class="lg-gu">રીઝનિંગ-ગણિત</span><span class="lg-en">Reasoning-Maths</span></a><a href="parta.html"><span class="lg-gu">બંધારણ, કરન્ટ, કોમ્પ્રિ.</span><span class="lg-en">Constitution, CA, Comp.</span></a><a href="partb.html" aria-current=page><span class="lg-gu">ભાગ B ટેક્નિકલ</span><span class="lg-en">Part B Technical</span></a><a href="index.html#tests"><span class="lg-gu">બધા ટેસ્ટ</span><span class="lg-en">All tests</span></a><a href="tests/mock.html" class=mock><span class="lg-gu">મોક ટેસ્ટ</span><span class="lg-en">Mock test</span></a></div><select class="langsel2" id="langsel" aria-label="ભાષા / Language"><option value="gu">ગુ</option><option value="en">EN</option><option value="both">ગુ+EN</option></select><button class="palbtn" data-pal aria-label="રંગ બદલો" title="રંગ બદલો">🎨</button><button class="themebtn" id="themebtn" aria-label="લાઇટ / ડાર્ક મોડ" title="લાઇટ / ડાર્ક મોડ">🌓</button><button class="burger" id="burger" aria-label="મેનૂ" aria-expanded="false">☰</button></div></nav><div class="layout"><aside class="toc"><b>Contents</b><a class="l2" href="#about-this-document">About this document</a><a href="#b-1">1. Programming and Data Structures</a><a class="l2" href="#programming-concepts">1.1 Programming concepts</a><a class="l2" href="#data-structures">1.2 Data structures</a><a class="l2" href="#searching-sorting-complexity">1.3 Searching, sorting, complexity</a><a class="l2" href="#short-trick">⚡ Short trick</a><a class="l2" href="#practice">Practice</a><a class="l2" href="#online-practice-test">Online practice test</a><a href="#b-2">2. Software Engineering</a><a class="l2" href="#sdlc-and-process-models">2.1 SDLC and process models</a><a class="l2" href="#requirements-design-project-management">2.2 Requirements, design, project management</a><a class="l2" href="#testing-quality-maintenance">2.3 Testing, quality, maintenance</a><a class="l2" href="#version-control-devops-secure-sdlc">2.4 Version control, DevOps, Secure SDLC</a><a class="l2" href="#short-trick-1">⚡ Short trick</a><a class="l2" href="#practice-1">Practice</a><a class="l2" href="#online-practice-test-1">Online practice test</a><a href="#b-3">3. Application Development</a><a class="l2" href="#web-technologies">3.1 Web technologies</a><a class="l2" href="#apis">3.2 APIs</a><a class="l2" href="#cloud-and-modern-apps">3.3 Cloud and modern apps</a><a class="l2" href="#short-trick-2">⚡ Short trick</a><a class="l2" href="#practice-2">Practice</a><a class="l2" href="#online-practice-test-2">Online practice test</a><a href="#b-4">4. Databases</a><a class="l2" href="#basic-concepts">4.1 Basic concepts</a><a class="l2" href="#normalization">4.2 Normalization</a><a class="l2" href="#sql">4.3 SQL</a><a class="l2" href="#transactions-acid-cap-administration">4.4 Transactions, ACID, CAP, administration</a><a class="l2" href="#short-trick-3">⚡ Short trick</a><a class="l2" href="#practice-3">Practice</a><a class="l2" href="#online-practice-test-3">Online practice test</a><a href="#b-5">5. Hardware and Software Licenses</a><a class="l2" href="#software-licensing">5.1 Software licensing</a><a class="l2" href="#hardware-warranty-amc-lifecycle-biosuefi">5.2 Hardware: warranty, AMC, lifecycle, BIOS/UEFI</a><a class="l2" href="#short-trick-4">⚡ Short trick</a><a class="l2" href="#practice-4">Practice</a><a class="l2" href="#online-practice-test-4">Online practice test</a><a href="#b-6">6. Computer Networks</a><a class="l2" href="#types-topology-devices">6.1 Types, topology, devices</a><a class="l2" href="#transmission">6.2 Transmission</a><a class="l2" href="#osi-and-tcpip">6.3 OSI and TCP/IP</a><a class="l2" href="#ip-addressing">6.4 IP addressing</a><a class="l2" href="#internet-services-emerging">6.5 Internet, services, emerging</a><a class="l2" href="#short-trick-5">⚡ Short trick</a><a class="l2" href="#practice-5">Practice</a><a class="l2" href="#online-practice-test-5">Online practice test</a><a href="#b-7">7. Data Analytics</a><a class="l2" href="#types-of-data-and-analytics">7.1 Types of data and analytics</a><a class="l2" href="#warehouse-olap-bi">7.2 Warehouse, OLAP, BI</a><a class="l2" href="#big-data">7.3 Big Data</a><a class="l2" href="#short-trick-6">⚡ Short trick</a><a class="l2" href="#practice-6">Practice</a><a class="l2" href="#online-practice-test-6">Online practice test</a><a href="#b-8">8. Data Centre and Cloud</a><a class="l2" href="#storage">8.1 Storage</a><a class="l2" href="#high-availability-and-disaster-recovery">8.2 High availability and disaster recovery</a><a class="l2" href="#virtualization">8.3 Virtualization</a><a class="l2" href="#cloud-computing">8.4 Cloud computing</a><a class="l2" href="#short-trick-7">⚡ Short trick</a><a class="l2" href="#practice-7">Practice</a><a class="l2" href="#online-practice-test-7">Online practice test</a><a href="#b-9">9. Cyber Security and Network Security</a><a class="l2" href="#basic-concepts-1">9.1 Basic concepts</a><a class="l2" href="#attacks">9.2 Attacks</a><a class="l2" href="#security-measures">9.3 Security measures</a><a class="l2" href="#indian-institutions-and-laws">9.4 Indian institutions and laws</a><a class="l2" href="#short-trick-8">⚡ Short trick</a><a class="l2" href="#practice-8">Practice</a><a class="l2" href="#online-practice-test-8">Online practice test</a><a href="#b-10">10. e-Governance</a><a class="l2" href="#basics">10.1 Basics</a><a class="l2" href="#platforms-and-interoperability">10.2 Platforms and interoperability</a><a class="l2" href="#smart-governance-and-dpi">10.3 Smart governance and DPI</a><a class="l2" href="#short-trick-9">⚡ Short trick</a><a class="l2" href="#practice-9">Practice</a><a class="l2" href="#online-practice-test-9">Online practice test</a><a href="#b-11">11. IT/ITeS Initiatives of Gujarat and the Central Government</a><a class="l2" href="#national-e-governance-system">11.1 National e-Governance system</a><a class="l2" href="#gujarats-initiatives">11.2 Gujarat’s initiatives</a><a class="l2" href="#policies-and-institutions">11.3 Policies and institutions</a><a class="l2" href="#short-trick-10">⚡ Short trick</a><a class="l2" href="#practice-10">Practice</a><a class="l2" href="#online-practice-test-10">Online practice test</a><a href="#b-12">12. Emerging Technologies</a><a class="l2" href="#ai-ml-generative-ai">12.1 AI, ML, Generative AI</a><a class="l2" href="#blockchain-iot-hpc-quantum-spatial">12.2 Blockchain, IoT, HPC, Quantum, Spatial</a><a class="l2" href="#short-trick-11">⚡ Short trick</a><a class="l2" href="#practice-11">Practice</a><a class="l2" href="#online-practice-test-sections-12-and-13">Online practice test (sections 12 and 13)</a><a href="#b-13">13. Recent Trends in ICT</a><a class="l2" href="#short-trick-12">⚡ Short trick</a></aside><main class="doc"><h1>Part B: Technical Subjects (120 marks)</h1>
+<h2 id="about-this-document">About this document</h2>
+<p>Part B has 120 questions for 120 marks, and it also needs 40% (48 marks) separately. Questions come from 13 subjects. Technical terms are kept in English, as they appear in the paper.</p>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Group</th>
+<th>Subjects</th>
+<th>Preparation</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Core computer science</td>
+<td>1 Programming-DS, 2 Software engineering, 4 Databases, 6 Networks</td>
+<td>the most questions; learn definitions + examples</td>
+</tr>
+<tr class="even">
+<td>Applications and infrastructure</td>
+<td>3 App development, 7 Data analytics, 8 Data centre-cloud, 5 Licences-hardware</td>
+<td>comparison tables (IaaS/PaaS/SaaS, OLTP/OLAP)</td>
+</tr>
+<tr class="odd">
+<td>Security and government</td>
+<td>9 Cyber security, 10 e-Governance, 11 Gujarat and India’s IT initiatives</td>
+<td>acronyms and institutions</td>
+</tr>
+<tr class="even">
+<td>New</td>
+<td>12 Emerging tech, 13 Recent trends</td>
+<td>at the concept level; also read the latest news</td>
+</tr>
+</tbody>
+</table>
+<p>Each subject has: key concepts, ⚡ short tricks and practice questions (click the answers to open them).</p>
+<h1 id="b-1">1. Programming and Data Structures</h1>
+<h2 id="programming-concepts">1.1 Programming concepts</h2>
+<ul>
+<li><p><strong>Control structures:</strong> sequence, selection (if, switch), iteration (for, while, do-while). do-while runs at least once.</p></li>
+<li><p><strong>Functions:</strong> call by value (a copy is passed) vs call by reference (the address is passed). <strong>Recursion</strong> needs a base case, otherwise stack overflow.</p></li>
+<li><p><strong>Arrays and strings:</strong> array index from 0; contiguous memory; O(1) access to any element.</p></li>
+<li><p><strong>4 pillars of OOP:</strong> Encapsulation (data + methods in one class, private), Abstraction (show only what is needed), Inheritance (is-a, code reuse), Polymorphism (overloading = compile time, overriding = run time). Trick: <strong>A PIE</strong>.</p></li>
+<li><p><strong>Exception handling:</strong> try, catch, finally (always runs), throw. Checked vs unchecked exceptions (Java).</p></li>
+<li><p><strong>Best practices:</strong> meaningful names, small functions, comments, DRY (Don’t Repeat Yourself), KISS, code review.</p></li>
+</ul>
+<h2 id="data-structures">1.2 Data structures</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Structure</th>
+<th>Rule / use</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Stack</td>
+<td><strong>LIFO</strong>; push, pop; function calls, undo, expression evaluation</td>
+</tr>
+<tr class="even">
+<td>Queue</td>
+<td><strong>FIFO</strong>; enqueue, dequeue; printer, CPU scheduling; circular queue, deque, priority queue</td>
+</tr>
+<tr class="odd">
+<td>Linked list</td>
+<td>node = data + pointer; insert/delete O(1) (if the position is known), search O(n)</td>
+</tr>
+<tr class="even">
+<td>Tree</td>
+<td>root, leaf; n − 1 edges for n nodes; in a binary tree every node has at most 2 children</td>
+</tr>
+<tr class="odd">
+<td>BST</td>
+<td>left &lt; root &lt; right; <strong>inorder traversal = sorted order</strong>; search O(log n) average, O(n) worst</td>
+</tr>
+<tr class="even">
+<td>Heap</td>
+<td>complete binary tree; in a max-heap parent ≥ child; priority queue, heap sort</td>
+</tr>
+<tr class="odd">
+<td>Graph</td>
+<td>vertices + edges; BFS (uses a queue), DFS (uses a stack/recursion)</td>
+</tr>
+<tr class="even">
+<td>Hash table</td>
+<td>key → hash function → index; O(1) search on average; collisions: chaining, open addressing</td>
+</tr>
+</tbody>
+</table>
+<h2 id="searching-sorting-complexity">1.3 Searching, sorting, complexity</h2>
+<table>
+<colgroup>
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+<col style="width: 20%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Algorithm</th>
+<th>Best</th>
+<th>Average</th>
+<th>Worst</th>
+<th>Note</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Linear search</td>
+<td>O(1)</td>
+<td>O(n)</td>
+<td>O(n)</td>
+<td>works on unsorted data</td>
+</tr>
+<tr class="even">
+<td>Binary search</td>
+<td>O(1)</td>
+<td>O(log n)</td>
+<td>O(log n)</td>
+<td><strong>needs a sorted array</strong></td>
+</tr>
+<tr class="odd">
+<td>Bubble / Insertion</td>
+<td>O(n)</td>
+<td>O(n²)</td>
+<td>O(n²)</td>
+<td>insertion: good for nearly sorted data</td>
+</tr>
+<tr class="even">
+<td>Selection</td>
+<td>O(n²)</td>
+<td>O(n²)</td>
+<td>O(n²)</td>
+<td>few swaps</td>
+</tr>
+<tr class="odd">
+<td>Merge sort</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>stable, extra memory O(n)</td>
+</tr>
+<tr class="even">
+<td>Quick sort</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(n²)</td>
+<td>in-place, fast in practice</td>
+</tr>
+<tr class="odd">
+<td>Heap sort</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>O(n log n)</td>
+<td>in-place, not stable</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>Order (fast → slow): O(1) &lt; O(log n) &lt; O(n) &lt; O(n log n) &lt; O(n²) &lt; O(2ⁿ) &lt; O(n!).</p></li>
+<li><p><strong>Dynamic programming:</strong> overlapping subproblems + optimal substructure; remember answers (memoization / tabulation). Examples: Fibonacci, knapsack.</p></li>
+<li><p><strong>Design patterns:</strong> <strong>Singleton</strong> = only one object of a class (logger, config). <strong>Factory</strong> = handing object creation to one method/class.</p></li>
+</ul>
+<h2 id="short-trick">⚡ Short trick</h2>
+<ul>
+<li><p>“Stack = a pile of plates (the last one placed is picked up first)”, “Queue = a ticket line”.</p></li>
+<li><p>In binary search with <strong>n = 1000, at most ⌈log₂(1000 + 1)⌉ = 10</strong> comparisons.</p></li>
+<li><p>Nodes in a full binary tree of height h = 2^(h+1) − 1 (counting h from 0).</p></li>
+<li><p>BFS → shortest path (unweighted), level order. DFS → topological sort, cycle detection.</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>Stack:</strong> push 5, 8, 2 then pop, pop → first 2, then <strong>8</strong> comes out; 5 is left in the stack.</p></li>
+<li><p><strong>Queue:</strong> A, B, C joined the line → dequeue gives <strong>A</strong> first.</p></li>
+<li><p><strong>Binary search:</strong> 1000 sorted elements → at most <strong>10</strong> comparisons (2¹⁰ = 1024).</p></li>
+<li><p><strong>Full binary tree:</strong> height 3 → 2⁴ − 1 = <strong>15 nodes</strong>.</p></li>
+<li><p><strong>BFS/DFS:</strong> shortest route on a map with equal-weight roads → <strong>BFS</strong>; order of course prerequisites → <strong>DFS (topological sort)</strong>.</p></li>
+</ul>
+<h2 id="practice">Practice</h2>
+<ol type="1">
+<li><p>Which data structure is used to handle function calls?</p></li>
+<li><p>At most how many comparisons does binary search make in a sorted array of 1 to 1000?</p></li>
+<li><p>What does the inorder traversal of a BST give?</p></li>
+<li><p>What is the worst-case complexity of quick sort?</p></li>
+<li><p>Which design pattern makes only one object?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Programming and DS</summary>
+<ol type="1">
+<li><p>Stack (call stack).</p></li>
+<li><p>10 (2¹⁰ = 1024 ≥ 1000).</p></li>
+<li><p>Sorted (ascending) order.</p></li>
+<li><p>O(n²).</p></li>
+<li><p>Singleton.</p></li>
+</ol></details>
+<h2 id="online-practice-test">Online practice test</h2>
+<p><a class="testbtn" href="tests/b01.html">Programming and Data Structures practice test</a></p>
+<h1 id="b-2">2. Software Engineering</h1>
+<h2 id="sdlc-and-process-models">2.1 SDLC and process models</h2>
+<ul>
+<li><p><strong>SDLC phases:</strong> Requirement → Analysis → Design → Coding → Testing → Deployment → Maintenance.</p></li>
+<li><p><strong>Waterfall:</strong> sequential, for stable requirements. <strong>V-model:</strong> testing against each phase. <strong>Spiral (Boehm):</strong> emphasis on risk analysis, large risky projects. <strong>Prototype:</strong> when requirements are unclear. <strong>Incremental / Iterative</strong>, <strong>RAD</strong>.</p></li>
+<li><p><strong>Agile:</strong> small iterations, constant contact with the customer, change is welcome. Agile Manifesto (2001): individuals, working software, customer collaboration, responding to change.</p></li>
+<li><p><strong>Scrum:</strong> Roles: Product Owner, Scrum Master, Development Team. Artifacts: Product Backlog, Sprint Backlog, Increment. Events: Sprint (1-4 weeks), Sprint Planning, Daily Scrum (15 minutes), Sprint Review, Retrospective.</p></li>
+</ul>
+<h2 id="requirements-design-project-management">2.2 Requirements, design, project management</h2>
+<ul>
+<li><p><strong>Functional</strong> (what the system does) vs <strong>non-functional</strong> (how fast, secure, available). <strong>SRS</strong> = Software Requirements Specification (IEEE 830). Techniques: interviews, questionnaires, use cases, prototyping, brainstorming.</p></li>
+<li><p><strong>Design:</strong> high cohesion, low coupling is good. Architecture: layered (3-tier), client-server, MVC, microservices.</p></li>
+<li><p><strong>UML:</strong> Use case (actors + what the system does), Class (classes, attributes, relationships), Sequence (messages over time). Structural vs behavioural diagrams.</p></li>
+<li><p><strong>Project management:</strong> estimation (COCOMO, function points), scheduling (Gantt chart, <strong>PERT, CPM</strong>: critical path = the longest path = the minimum project time), risk management.</p></li>
+</ul>
+<h2 id="testing-quality-maintenance">2.3 Testing, quality, maintenance</h2>
+<ul>
+<li><p><strong>Levels:</strong> Unit → Integration → System → Acceptance (UAT). <strong>Alpha</strong> (at the developer’s site), <strong>Beta</strong> (real users).</p></li>
+<li><p><strong>Black box</strong> (without looking at the code: equivalence partitioning, boundary values) vs <strong>White box</strong> (code coverage, path testing). <strong>Regression testing:</strong> checking that old features still work after a change.</p></li>
+<li><p><strong>Verification</strong> = “are we building the product right?”; <strong>Validation</strong> = “are we building the right product?”</p></li>
+<li><p><strong>QA</strong> (improves the process, prevents) vs <strong>QC</strong> (checks the product, finds). ISO 9001, CMMI (5 levels).</p></li>
+<li><p><strong>Types of maintenance:</strong> Corrective (bug fix), Adaptive (for a new environment), Perfective (new features/performance), Preventive.</p></li>
+</ul>
+<h2 id="version-control-devops-secure-sdlc">2.4 Version control, DevOps, Secure SDLC</h2>
+<ul>
+<li><p><strong>Git:</strong> distributed version control. clone, add (staging), commit, push, pull (= fetch + merge), branch, merge, rebase. <strong>Pull Request</strong> on GitHub for code review. <strong>.gitignore</strong> for files not to track.</p></li>
+<li><p><strong>Configuration management:</strong> baselines, change control.</p></li>
+<li><p><strong>DevOps:</strong> development + operations together. <strong>CI</strong> (build + test on every commit), <strong>CD</strong> (continuous delivery / deployment). Tools: Jenkins, GitHub Actions, Docker, Kubernetes.</p></li>
+<li><p><strong>SSDLC:</strong> security at every phase: threat modelling (STRIDE), secure coding, SAST (code scan), DAST (running app scan), penetration testing. “Shift left” = security early.</p></li>
+</ul>
+<h2 id="short-trick-1">⚡ Short trick</h2>
+<ul>
+<li><p>Spiral = <strong>risk</strong>; Prototype = <strong>unclear requirements</strong>; Waterfall = <strong>stable requirements</strong>.</p></li>
+<li><p>Git order: <strong>working directory → add → staging → commit → local repo → push → remote</strong>.</p></li>
+<li><p><strong>Low</strong> coupling, <strong>high</strong> cohesion = good design (“LC-HC”).</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>Spot the model:</strong> “the customer’s requirements are unclear and they want to see a sample first” → <strong>Prototype</strong>; “a large, risky defence project” → <strong>Spiral</strong>.</p></li>
+<li><p><strong>Git order:</strong> file changed → git add (staging) → git commit (local repo) → git push (remote).</p></li>
+<li><p><strong>LC-HC:</strong> a billing module directly changes a variable inside another module → <strong>high coupling</strong> → bad design.</p></li>
+</ul>
+<h2 id="practice-1">Practice</h2>
+<ol type="1">
+<li><p>Which model puts the most emphasis on risk analysis?</p></li>
+<li><p>How many minutes does a Daily Scrum usually last?</p></li>
+<li><p>Which testing checks that an old function is not broken after a change?</p></li>
+<li><p>git pull combines which two actions?</p></li>
+<li><p>What does the critical path show?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Software engineering</summary>
+<ol type="1">
+<li><p>Spiral model.</p></li>
+<li><p>15 minutes.</p></li>
+<li><p>Regression testing.</p></li>
+<li><p>git fetch + git merge.</p></li>
+<li><p>The minimum time needed to finish the project (the longest dependent path).</p></li>
+</ol></details>
+<h2 id="online-practice-test-1">Online practice test</h2>
+<p><a class="testbtn" href="tests/b02.html">Software Engineering practice test</a></p>
+<h1 id="b-3">3. Application Development</h1>
+<h2 id="web-technologies">3.1 Web technologies</h2>
+<ul>
+<li><p><strong>Front-end:</strong> HTML (structure), CSS (look), JavaScript (behaviour). Frameworks: React, Angular, Vue. Responsive design: media queries, mobile-first.</p></li>
+<li><p><strong>Back-end:</strong> server, application logic, database. Languages: Node.js, Python (Django, Flask), Java (Spring), PHP, .NET.</p></li>
+<li><p><strong>HTTP methods:</strong> GET (read), POST (create), PUT (replace all), PATCH (change part), DELETE. <strong>Status codes:</strong> 2xx success (200 OK, 201 Created), 3xx redirect (301), 4xx client error (400, 401 Unauthorized, 403 Forbidden, 404 Not Found), 5xx server error (500, 503).</p></li>
+<li><p><strong>UI/UX:</strong> UI = look and controls; UX = the whole experience. Usability, accessibility (WCAG), consistency, wireframe → mockup → prototype.</p></li>
+</ul>
+<h2 id="apis">3.2 APIs</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>REST</th>
+<th>GraphQL</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>many endpoints (/users, /orders)</td>
+<td>one endpoint (/graphql)</td>
+</tr>
+<tr class="even">
+<td>the server decides how much data</td>
+<td>only as much data as the client asks for</td>
+</tr>
+<tr class="odd">
+<td>over-fetching / under-fetching possible</td>
+<td>less</td>
+</tr>
+<tr class="even">
+<td>HTTP caching is easy</td>
+<td>caching is a little harder</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>REST: stateless, resources, JSON is common. <strong>API Gateway:</strong> authentication, rate limiting, routing in one place.</p></li>
+<li><p><strong>JWT:</strong> header.payload.signature (Base64URL), a stateless token; the payload is not encrypted, only signed. <strong>OAuth 2.0:</strong> authorization (limited permission to another app, e.g. “Login with Google”); <strong>OpenID Connect</strong> = authentication on top of OAuth.</p></li>
+</ul>
+<h2 id="cloud-and-modern-apps">3.3 Cloud and modern apps</h2>
+<ul>
+<li><p><strong>Microservices:</strong> small, independently deployed services; the opposite of a monolith. Benefit: separate scaling; challenge: networking, monitoring.</p></li>
+<li><p><strong>Docker:</strong> container = app + dependencies, sharing the OS kernel (lighter than a VM). Image → container. <strong>Kubernetes</strong> = orchestration of containers.</p></li>
+<li><p><strong>Serverless (FaaS):</strong> no worrying about servers, functions run on events, charged by use (AWS Lambda, Azure Functions).</p></li>
+<li><p><strong>Mobile:</strong> native (Kotlin/Swift) vs cross-platform: <strong>Flutter</strong> (Google, language Dart) and <strong>React Native</strong> (Meta, JavaScript).</p></li>
+<li><p><strong>PWA:</strong> a web app that can be installed and works offline. Needs: <strong>HTTPS, Service Worker, Web App Manifest</strong>.</p></li>
+</ul>
+<h2 id="short-trick-2">⚡ Short trick</h2>
+<ul>
+<li><p>Status codes: “<strong>2 happy, 3 go elsewhere, 4 your mistake, 5 our mistake</strong>”.</p></li>
+<li><p>401 = no identity (log in); 403 = identity known but no permission.</p></li>
+<li><p>Flutter → <strong>Dart</strong>; React Native → <strong>JavaScript</strong>.</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>Status code:</strong> 503 → “5 = our mistake” → <strong>server error</strong> (service unavailable); 301 → go elsewhere (redirect).</p></li>
+<li><p><strong>401 vs 403:</strong> opened a page without logging in → <strong>401</strong>; logged in but no permission for the admin page → <strong>403</strong>.</p></li>
+<li><p><strong>Framework → language:</strong> Flutter app → <strong>Dart</strong>; React Native app → <strong>JavaScript</strong>.</p></li>
+</ul>
+<h2 id="practice-2">Practice</h2>
+<ol type="1">
+<li><p>Which HTTP status code is returned when a resource is not found?</p></li>
+<li><p>Which API style gives the client only the data it needs?</p></li>
+<li><p>Which component runs a PWA offline?</p></li>
+<li><p>Which language does Flutter use?</p></li>
+<li><p>What are the three parts of a JWT?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Application development</summary>
+<ol type="1">
+<li><p>404 Not Found.</p></li>
+<li><p>GraphQL.</p></li>
+<li><p>Service Worker.</p></li>
+<li><p>Dart.</p></li>
+<li><p>Header, Payload, Signature.</p></li>
+</ol></details>
+<h2 id="online-practice-test-2">Online practice test</h2>
+<p><a class="testbtn" href="tests/b03.html">Application Development practice test</a></p>
+<h1 id="b-4">4. Databases</h1>
+<h2 id="basic-concepts">4.1 Basic concepts</h2>
+<ul>
+<li><p><strong>DBMS</strong> = software for storing and managing data. <strong>RDBMS</strong> = tables (relations), rows (tuples), columns (attributes); Codd’s rules. E.g. MySQL, PostgreSQL, Oracle, SQL Server.</p></li>
+<li><p><strong>NoSQL types:</strong> Document (MongoDB), Key-value (Redis), Column-family (Cassandra), Graph (Neo4j). SQL = fixed schema, ACID, vertical scaling; NoSQL = flexible schema, horizontal scaling, often BASE.</p></li>
+<li><p><strong>Keys:</strong> Super key ⊇ Candidate key (minimal) → Primary key (one, not NULL, unique); the rest = Alternate keys. A <strong>foreign key</strong> refers to the primary key of another table (referential integrity). Composite key = more than one column.</p></li>
+<li><p><strong>Constraints:</strong> NOT NULL, UNIQUE, PRIMARY KEY, FOREIGN KEY, CHECK, DEFAULT.</p></li>
+<li><p><strong>Relationships:</strong> 1:1, 1:N, M:N (a junction table for M:N). ER diagram: entity = rectangle, attribute = ellipse, relationship = diamond.</p></li>
+</ul>
+<h2 id="normalization">4.2 Normalization</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Form</th>
+<th>Condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>1NF</td>
+<td>an atomic (single) value in every cell, no repeating groups</td>
+</tr>
+<tr class="even">
+<td>2NF</td>
+<td>1NF + no partial dependency (depends on the whole key)</td>
+</tr>
+<tr class="odd">
+<td>3NF</td>
+<td>2NF + no transitive dependency (no non-key → non-key)</td>
+</tr>
+<tr class="even">
+<td>BCNF</td>
+<td>every determinant is a candidate key</td>
+</tr>
+</tbody>
+</table>
+<p>Aim: reduce redundancy and insert/update/delete anomalies. Denormalization = deliberate redundancy to make reads faster.</p>
+<h2 id="sql">4.3 SQL</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Commands</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DDL</td>
+<td>CREATE, ALTER, DROP, TRUNCATE, RENAME</td>
+</tr>
+<tr class="even">
+<td>DML</td>
+<td>SELECT, INSERT, UPDATE, DELETE</td>
+</tr>
+<tr class="odd">
+<td>DCL</td>
+<td>GRANT, REVOKE</td>
+</tr>
+<tr class="even">
+<td>TCL</td>
+<td>COMMIT, ROLLBACK, SAVEPOINT</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>DELETE</strong> (DML, with WHERE, can be rolled back) vs <strong>TRUNCATE</strong> (DDL, all rows, fast) vs <strong>DROP</strong> (the whole table).</p></li>
+<li><p><strong>WHERE</strong> filters rows before grouping; <strong>HAVING</strong> after grouping (with aggregates). Order: SELECT … FROM … WHERE … GROUP BY … HAVING … ORDER BY.</p></li>
+<li><p><strong>Joins:</strong> INNER (matching in both), LEFT (all of the left), RIGHT, FULL OUTER, CROSS (Cartesian m × n), SELF.</p></li>
+<li><p>Aggregates: COUNT, SUM, AVG, MIN, MAX. <strong>View</strong> = saved query (virtual table). <strong>Index</strong> = faster search, slightly slower insert/update (B-tree is common).</p></li>
+<li><p><strong>Stored procedure</strong> (CALL, many statements), <strong>Function</strong> (returns a value), <strong>Trigger</strong> (runs automatically on INSERT/UPDATE/DELETE), <strong>Cursor</strong> (row-by-row processing).</p></li>
+</ul>
+<h2 id="transactions-acid-cap-administration">4.4 Transactions, ACID, CAP, administration</h2>
+<ul>
+<li><p><strong>ACID:</strong> Atomicity (all or nothing), Consistency (rules are kept), Isolation (concurrent transactions don’t interfere), Durability (permanent after commit).</p></li>
+<li><p><strong>CAP theorem:</strong> a distributed system can have only 2 of Consistency, Availability and Partition tolerance at the same time.</p></li>
+<li><p>Backup: full, incremental (since the last backup), differential (since the last full one). Security: least privilege, roles, encryption, audit. Query optimization: indexes, EXPLAIN plan, avoid SELECT *.</p></li>
+</ul>
+<h2 id="short-trick-3">⚡ Short trick</h2>
+<ul>
+<li><p>“<strong>DDL = structure, DML = data, DCL = permission, TCL = transaction</strong>”.</p></li>
+<li><p>Normal forms: “<strong>The key (1NF), the whole key (2NF), and nothing but the key (3NF)</strong>”.</p></li>
+<li><p>Rows in a CROSS JOIN = m × n; 5 and 4 rows → 20.</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>SQL type:</strong> TRUNCATE → structure → <strong>DDL</strong>; GRANT → permission → <strong>DCL</strong>; ROLLBACK → <strong>TCL</strong>.</p></li>
+<li><p><strong>Normal form:</strong> in Student(ID, Course, StudentName) the key is (ID, Course) but StudentName depends only on ID → not “the whole key” → <strong>breaks 2NF</strong>.</p></li>
+<li><p><strong>CROSS JOIN:</strong> 6 rows × 3 rows = <strong>18 rows</strong>.</p></li>
+</ul>
+<h2 id="practice-3">Practice</h2>
+<ol type="1">
+<li><p>GRANT and REVOKE are which type of commands?</p></li>
+<li><p>To put a condition on an aggregate, WHERE or HAVING?</p></li>
+<li><p>Removing transitive dependency gives which normal form?</p></li>
+<li><p>Which ACID property is “all or nothing”?</p></li>
+<li><p>Table A has 6 rows and B has 3. How many rows in the CROSS JOIN?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Databases</summary>
+<ol type="1">
+<li><p>DCL.</p></li>
+<li><p>HAVING.</p></li>
+<li><p>3NF.</p></li>
+<li><p>Atomicity.</p></li>
+<li><p>18.</p></li>
+</ol></details>
+<h2 id="online-practice-test-3">Online practice test</h2>
+<p><a class="testbtn" href="tests/b04.html">Databases practice test</a></p>
+<h1 id="b-5">5. Hardware and Software Licenses</h1>
+<h2 id="software-licensing">5.1 Software licensing</h2>
+<ul>
+<li><p><strong>Proprietary:</strong> closed source code, a licence to use it (Windows, MS Office). <strong>EULA</strong> = End User License Agreement: the agreement between the user and the vendor (how many installs, no copying, limit of liability).</p></li>
+<li><p>Types: perpetual, subscription (monthly/yearly, SaaS), per-user / per-device, concurrent, site / volume licence, OEM (with new hardware), freeware (free, no source), shareware / trial.</p></li>
+<li><p><strong>Open source:</strong> source code available, can be changed and shared (OSI definition). Free software (FSF): 4 freedoms: to run, to study/change, to share, to share changed versions.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Licence</th>
+<th>Type</th>
+<th>Main condition</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>GNU GPL</td>
+<td>Copyleft (strong)</td>
+<td>if you distribute changed software, the source must also be given under the GPL</td>
+</tr>
+<tr class="even">
+<td>LGPL</td>
+<td>Weak copyleft</td>
+<td>the library can be linked with other (closed) software</td>
+</tr>
+<tr class="odd">
+<td>MIT</td>
+<td>Permissive</td>
+<td>keep the copyright notice; almost everything else is allowed</td>
+</tr>
+<tr class="even">
+<td>Apache 2.0</td>
+<td>Permissive</td>
+<td>notice + note of changes; gives a <strong>patent grant</strong></td>
+</tr>
+<tr class="odd">
+<td>BSD</td>
+<td>Permissive</td>
+<td>like MIT</td>
+</tr>
+</tbody>
+</table>
+<h2 id="hardware-warranty-amc-lifecycle-biosuefi">5.2 Hardware: warranty, AMC, lifecycle, BIOS/UEFI</h2>
+<ul>
+<li><p><strong>Warranty:</strong> given free by the manufacturer with the purchase (repair/replace defects). <strong>AMC</strong> = Annual Maintenance Contract: a yearly fee after the warranty. <strong>Comprehensive AMC</strong> = service + spare parts; <strong>Non-comprehensive</strong> = service only (parts cost extra).</p></li>
+<li><p><strong>Hardware lifecycle:</strong> Plan → Procure → Deploy → Operate/Maintain → Upgrade → Retire/Dispose (destroying data, e-waste rules). <strong>TCO</strong> = Total Cost of Ownership.</p></li>
+<li><p><strong>BIOS:</strong> older firmware, runs POST (Power-On Self-Test), MBR (disks up to 2 TB, 4 primary partitions). <strong>UEFI:</strong> modern, GPT (very large disks, 128 partitions), <strong>Secure Boot</strong>, graphical setup, faster boot.</p></li>
+</ul>
+<h2 id="short-trick-4">⚡ Short trick</h2>
+<ul>
+<li><p>“<strong>GPL = viral</strong>: if you take it, you must keep it open”; MIT/Apache/BSD = permissive.</p></li>
+<li><p>If a patent grant is mentioned, the answer is often <strong>Apache 2.0</strong>.</p></li>
+<li><p>BIOS ↔︎ MBR, UEFI ↔︎ GPT + Secure Boot.</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>GPL:</strong> you distribute an app built with a GPL library → your source code must also be <strong>open under the GPL</strong>.</p></li>
+<li><p><strong>Patent grant:</strong> “Which permissive licence gives an explicit patent grant?” → <strong>Apache 2.0</strong>.</p></li>
+<li><p><strong>BIOS/UEFI:</strong> you want to boot from a 3 TB disk → MBR only up to 2 TB → <strong>GPT + UEFI</strong>.</p></li>
+</ul>
+<h2 id="practice-4">Practice</h2>
+<ol type="1">
+<li><p>Which licence makes it compulsory to give the source when distributing changed software?</p></li>
+<li><p>Which AMC includes spare parts?</p></li>
+<li><p>Secure Boot is a feature of which firmware?</p></li>
+<li><p>Full form of EULA?</p></li>
+<li><p>Which licence gives an explicit patent grant?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Licences and hardware</summary>
+<ol type="1">
+<li><p>GNU GPL.</p></li>
+<li><p>Comprehensive AMC.</p></li>
+<li><p>UEFI.</p></li>
+<li><p>End User License Agreement.</p></li>
+<li><p>Apache 2.0.</p></li>
+</ol></details>
+<h2 id="online-practice-test-4">Online practice test</h2>
+<p><a class="testbtn" href="tests/b05.html">Hardware and Software Licenses practice test</a></p>
+<h1 id="b-6">6. Computer Networks</h1>
+<h2 id="types-topology-devices">6.1 Types, topology, devices</h2>
+<ul>
+<li><p><strong>Types (by area):</strong> PAN (Bluetooth) &lt; LAN (office) &lt; MAN (city) &lt; WAN (country/world, the internet).</p></li>
+<li><p><strong>Topology:</strong> Bus (one cable), Star (a switch in the middle, the most common), Ring, Mesh (n(n−1)/2 links, the most reliable), Tree, Hybrid.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Device</th>
+<th>OSI layer</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Hub, Repeater</td>
+<td>1 Physical</td>
+<td>signal to all ports / strengthens the signal</td>
+</tr>
+<tr class="even">
+<td>Switch, Bridge, NIC</td>
+<td>2 Data Link</td>
+<td>sends frames by MAC address</td>
+</tr>
+<tr class="odd">
+<td>Router</td>
+<td>3 Network</td>
+<td>sends packets between networks by IP</td>
+</tr>
+<tr class="even">
+<td>Gateway</td>
+<td>all layers</td>
+<td>translates between different protocols</td>
+</tr>
+<tr class="odd">
+<td>Modem</td>
+<td>1</td>
+<td>digital ↔︎ analog (modulation)</td>
+</tr>
+<tr class="even">
+<td>Firewall</td>
+<td>3-7</td>
+<td>blocks/allows traffic by rules</td>
+</tr>
+</tbody>
+</table>
+<h2 id="transmission">6.2 Transmission</h2>
+<ul>
+<li><p><strong>Twisted pair</strong> (UTP/STP, Cat5e/Cat6, RJ-45), <strong>Coaxial</strong> (cable TV), <strong>Optical fibre</strong> (light, the highest bandwidth, no effect of EMI; single-mode for long distances, multi-mode for short). Wireless: radio, microwave, infrared, satellite.</p></li>
+<li><p><strong>Bandwidth</strong> = maximum capacity (bps), <strong>throughput</strong> = actual speed, <strong>latency</strong> = delay. Simplex (TV), Half-duplex (walkie-talkie), Full-duplex (phone).</p></li>
+</ul>
+<h2 id="osi-and-tcpip">6.3 OSI and TCP/IP</h2>
+<table>
+<thead>
+<tr class="header">
+<th>#</th>
+<th>OSI layer</th>
+<th>Example protocols / data unit</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>7</td>
+<td>Application</td>
+<td>HTTP, FTP, SMTP, DNS, DHCP</td>
+</tr>
+<tr class="even">
+<td>6</td>
+<td>Presentation</td>
+<td>encryption, compression, JPEG</td>
+</tr>
+<tr class="odd">
+<td>5</td>
+<td>Session</td>
+<td>setting up sessions</td>
+</tr>
+<tr class="even">
+<td>4</td>
+<td>Transport</td>
+<td>TCP (reliable), UDP (fast) – segment</td>
+</tr>
+<tr class="odd">
+<td>3</td>
+<td>Network</td>
+<td>IP, ICMP, routing – packet</td>
+</tr>
+<tr class="even">
+<td>2</td>
+<td>Data Link</td>
+<td>Ethernet, MAC – frame</td>
+</tr>
+<tr class="odd">
+<td>1</td>
+<td>Physical</td>
+<td>cables, bits</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>TCP/IP model: 4 layers (Application, Transport, Internet, Network Access). TCP: 3-way handshake (SYN, SYN-ACK, ACK).</p></li>
+<li><p><strong>Ports:</strong> FTP 20/21, SSH 22, Telnet 23, SMTP 25, DNS 53, DHCP 67/68, HTTP 80, POP3 110, IMAP 143, HTTPS 443, RDP 3389.</p></li>
+<li><p><strong>DNS:</strong> name → IP. <strong>DHCP:</strong> gives IPs automatically (DORA: Discover, Offer, Request, Acknowledge). <strong>NAT:</strong> private IP ↔︎ public IP. <strong>VLAN:</strong> separate logical networks on one switch (802.1Q). <strong>QoS:</strong> priority for voice/video.</p></li>
+</ul>
+<h2 id="ip-addressing">6.4 IP addressing</h2>
+<ul>
+<li><p><strong>IPv4:</strong> 32 bits, 4 octets. Class A 1-126, B 128-191, C 192-223, D 224-239 (multicast), E 240-255. 127.x.x.x = loopback.</p></li>
+<li><p><strong>Private ranges:</strong> 10.0.0.0/8, 172.16.0.0/12, 192.168.0.0/16.</p></li>
+<li><p><strong>Subnet:</strong> /24 → 256 addresses, 254 usable hosts. Hosts = 2^(32 − prefix) − 2.</p></li>
+<li><p><strong>IPv6:</strong> 128 bits, hexadecimal, 8 groups; ::1 = loopback; NAT is hardly needed.</p></li>
+</ul>
+<h2 id="internet-services-emerging">6.5 Internet, services, emerging</h2>
+<ul>
+<li><p>Internet (for everyone), Intranet (inside an organisation), Extranet (selected outside partners). Web browser (client), web server (Apache, Nginx, IIS). Email: SMTP (to send), POP3/IMAP (to receive). <strong>VPN:</strong> an encrypted tunnel over a public network.</p></li>
+<li><p><strong>Cellular:</strong> 1G analog, 2G GSM (digital voice, SMS), CDMA (code division), 3G (data, UMTS), 4G LTE (all-IP), 5G (eMBB, URLLC, mMTC; very low latency).</p></li>
+<li><p><strong>Wi-Fi standards (IEEE 802.11):</strong> b/g (2.4 GHz), n (Wi-Fi 4), ac (Wi-Fi 5, 5 GHz), ax (Wi-Fi 6). Ethernet = 802.3, Bluetooth = 802.15.1. Security: WPA2, <strong>WPA3</strong> (the most secure).</p></li>
+<li><p><strong>SDN:</strong> control plane and data plane separated, central controller. <strong>Network virtualization:</strong> many virtual networks on one physical network. <strong>IoT:</strong> sensors + internet.</p></li>
+</ul>
+<h2 id="short-trick-5">⚡ Short trick</h2>
+<ul>
+<li><p>OSI from the bottom: “<strong>Please Do Not Throw Sausage Pizza Away</strong>” (Physical, Data link, Network, Transport, Session, Presentation, Application).</p></li>
+<li><p>“Hub-1, Switch-2, Router-3”.</p></li>
+<li><p>Usable hosts = 2^(host bits) − 2: /26 → 2⁶ − 2 = <strong>62</strong>.</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>OSI layer:</strong> TCP/UDP → “Throw” → 4th, <strong>Transport</strong>; IP address → “Not” → 3rd, <strong>Network</strong>.</p></li>
+<li><p><strong>Device:</strong> sends frames using MAC addresses → <strong>Switch (layer 2)</strong>; connects two networks → <strong>Router (layer 3)</strong>.</p></li>
+<li><p><strong>Usable hosts:</strong> /27 → 5 host bits → 2⁵ − 2 = <strong>30</strong>.</p></li>
+</ul>
+<h2 id="practice-5">Practice</h2>
+<ol type="1">
+<li><p>Default port of HTTPS?</p></li>
+<li><p>On which OSI layer does a router work?</p></li>
+<li><p>How many usable hosts in a /27 subnet?</p></li>
+<li><p>Protocol that gives IP addresses automatically?</p></li>
+<li><p>How many links for 6 devices in a mesh topology?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Networks</summary>
+<ol type="1">
+<li><p>443.</p></li>
+<li><p>Layer 3 (Network).</p></li>
+<li><p>2⁵ − 2 = 30.</p></li>
+<li><p>DHCP.</p></li>
+<li><p>6 × 5 / 2 = 15.</p></li>
+</ol></details>
+<h2 id="online-practice-test-5">Online practice test</h2>
+<p><a class="testbtn" href="tests/b06.html">Computer Networks practice test</a></p>
+<h1 id="b-7">7. Data Analytics</h1>
+<h2 id="types-of-data-and-analytics">7.1 Types of data and analytics</h2>
+<ul>
+<li><p><strong>Structured</strong> (tables, SQL), <strong>Semi-structured</strong> (JSON, XML, logs), <strong>Unstructured</strong> (images, video, email, text).</p></li>
+<li><p><strong>Lifecycle:</strong> Discovery → Data preparation → Model planning → Model building → Communicate results → Operationalize.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>Question</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Descriptive</td>
+<td>What happened?</td>
+<td>how many applications came last month</td>
+</tr>
+<tr class="even">
+<td>Diagnostic</td>
+<td>Why did it happen?</td>
+<td>in which district applications fell, and why</td>
+</tr>
+<tr class="odd">
+<td>Predictive</td>
+<td>What will happen?</td>
+<td>how many applications will come next month</td>
+</tr>
+<tr class="even">
+<td>Prescriptive</td>
+<td>What should be done?</td>
+<td>how many staff to place where</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>In e-Governance:</strong> grievance trends, identifying beneficiaries, detecting tax evasion, dashboards.</p></li>
+<li><p><strong>Statistical measures:</strong> mean, median, mode, range, variance, standard deviation, correlation (−1 to +1).</p></li>
+</ul>
+<h2 id="warehouse-olap-bi">7.2 Warehouse, OLAP, BI</h2>
+<table>
+<thead>
+<tr class="header">
+<th>OLTP</th>
+<th>OLAP</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>day-to-day transactions</td>
+<td>analysis, reports</td>
+</tr>
+<tr class="even">
+<td>normalized, current data</td>
+<td>denormalized, historical data</td>
+</tr>
+<tr class="odd">
+<td>many small queries</td>
+<td>few, complex queries</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>Data warehouse:</strong> subject-oriented, integrated, time-variant, non-volatile (Inmon). <strong>Data mart</strong> = a small warehouse for one department.</p></li>
+<li><p><strong>Schemas:</strong> <strong>Star</strong> (a fact table in the middle, denormalized dimensions around it), <strong>Snowflake</strong> (dimensions normalized), <strong>Fact constellation / Galaxy</strong> (many fact tables).</p></li>
+<li><p><strong>OLAP:</strong> roll-up (summary), drill-down (detail), slice (one dimension fixed), dice (several), pivot (rotate). <strong>Data cube</strong> = multi-dimensional view.</p></li>
+<li><p><strong>ETL</strong> (Extract → Transform → Load) vs <strong>ELT</strong> (load first, then transform inside; in the cloud/data lakes).</p></li>
+<li><p><strong>Data mining:</strong> classification, clustering, association rules (market basket, Apriori), regression, anomaly detection. <strong>KDD</strong> = Knowledge Discovery in Databases.</p></li>
+<li><p><strong>BI:</strong> dashboards, reports (Power BI, Tableau). <strong>DSS</strong> = Decision Support System; <strong>MIS</strong> = Management Information System (regular reports).</p></li>
+</ul>
+<h2 id="big-data">7.3 Big Data</h2>
+<ul>
+<li><p><strong>5 Vs:</strong> Volume, Velocity, Variety, Veracity (reliability), Value.</p></li>
+<li><p><strong>Data lake:</strong> raw data in any form (schema-on-read); warehouse = clean, structured (schema-on-write).</p></li>
+<li><p>Tools: Hadoop (HDFS + MapReduce), Spark (in-memory, fast), Kafka (streaming).</p></li>
+<li><p><strong>Visualization:</strong> bar (comparison), line (over time), pie (parts), scatter (relationship), histogram (distribution), heat map.</p></li>
+<li><p><strong>Data governance:</strong> data quality, ownership, metadata, privacy, access rules.</p></li>
+</ul>
+<h2 id="short-trick-6">⚡ Short trick</h2>
+<ul>
+<li><p>Order of analytics: “<strong>what → why → what will → what to do</strong>”.</p></li>
+<li><p>Star = <strong>one level</strong>, Snowflake = <strong>many levels</strong>.</p></li>
+<li><p>OLTP = <strong>T</strong>ransaction (counter), OLAP = <strong>A</strong>nalysis (report).</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>Analytics type:</strong> “Why did customers fall last month?” → why → <strong>Diagnostic</strong>; “How much will sales be next month?” → <strong>Predictive</strong>.</p></li>
+<li><p><strong>Schema:</strong> the Product dimension is further split into Category and Brand tables → many levels → <strong>Snowflake</strong>.</p></li>
+<li><p><strong>OLTP/OLAP:</strong> withdrawing money from an ATM → <strong>OLTP</strong>; a 5-year sales trend report → <strong>OLAP</strong>.</p></li>
+</ul>
+<h2 id="practice-6">Practice</h2>
+<ol type="1">
+<li><p>“How much demand will there be next year?” is which analytics?</p></li>
+<li><p>JSON is which type of data?</p></li>
+<li><p>Which schema has normalized dimension tables?</p></li>
+<li><p>Which V of Big Data shows the reliability of data?</p></li>
+<li><p>What keeps raw data in its original form?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Data analytics</summary>
+<ol type="1">
+<li><p>Predictive.</p></li>
+<li><p>Semi-structured.</p></li>
+<li><p>Snowflake.</p></li>
+<li><p>Veracity.</p></li>
+<li><p>Data lake.</p></li>
+</ol></details>
+<h2 id="online-practice-test-6">Online practice test</h2>
+<p><a class="testbtn" href="tests/b07.html">Data Analytics practice test</a></p>
+<h1 id="b-8">8. Data Centre and Cloud</h1>
+<h2 id="storage">8.1 Storage</h2>
+<table>
+<colgroup>
+<col style="width: 33%" />
+<col style="width: 33%" />
+<col style="width: 33%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Type</th>
+<th>What it is</th>
+<th>Access</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>DAS (Direct Attached)</td>
+<td>connected directly to the server</td>
+<td>block, not shared</td>
+</tr>
+<tr class="even">
+<td>NAS (Network Attached)</td>
+<td>a file server on the LAN</td>
+<td><strong>file level</strong> (NFS, SMB/CIFS)</td>
+</tr>
+<tr class="odd">
+<td>SAN (Storage Area Network)</td>
+<td>a separate fast storage network</td>
+<td><strong>block level</strong> (Fibre Channel, iSCSI)</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p>Object storage (like S3): for large unstructured data. <strong>RAID:</strong> 0 striping (speed, no safety), 1 mirroring, 5 striping + parity (at least 3 disks), 10 = 1 + 0.</p></li>
+<li><p><strong>Backup:</strong> the 3-2-1 rule (3 copies, 2 different media, 1 offsite). Data lifecycle: create → store → use → share → archive → destroy.</p></li>
+</ul>
+<h2 id="high-availability-and-disaster-recovery">8.2 High availability and disaster recovery</h2>
+<ul>
+<li><p><strong>HA:</strong> redundancy, clustering, failover, load balancing. Uptime: 99.9% = about 8.76 hours of downtime a year; 99.99% = about 52.6 minutes.</p></li>
+<li><p><strong>Fault tolerance:</strong> keeps running without interruption even if one part fails.</p></li>
+<li><p><strong>RPO</strong> (Recovery Point Objective) = how much <strong>data</strong> loss is acceptable (in time). <strong>RTO</strong> (Recovery Time Objective) = within how much <strong>time</strong> the service must be restored.</p></li>
+<li><p><strong>BCP</strong> = the overall plan to keep the organisation running; <strong>DR</strong> = the part that restores IT. DR sites: <strong>Hot</strong> (ready at once, expensive), <strong>Warm</strong>, <strong>Cold</strong> (space only, cheap).</p></li>
+</ul>
+<h2 id="virtualization">8.3 Virtualization</h2>
+<ul>
+<li><p><strong>Hypervisor Type 1 (bare-metal):</strong> directly on the hardware (VMware ESXi, Hyper-V, KVM, Xen). <strong>Type 2 (hosted):</strong> on an OS (VirtualBox, VMware Workstation).</p></li>
+<li><p>Server, storage, network virtualization; benefits: fewer servers, better utilization, fast provisioning, snapshots, live migration.</p></li>
+<li><p>A VM has its own guest OS; a container shares the OS kernel (lighter).</p></li>
+</ul>
+<h2 id="cloud-computing">8.4 Cloud computing</h2>
+<table>
+<thead>
+<tr class="header">
+<th>Model</th>
+<th>You manage</th>
+<th>Example</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>IaaS</td>
+<td>OS, app, data</td>
+<td>AWS EC2, Azure VM</td>
+</tr>
+<tr class="even">
+<td>PaaS</td>
+<td>only the app and data</td>
+<td>Google App Engine, Heroku</td>
+</tr>
+<tr class="odd">
+<td>SaaS</td>
+<td>nothing, just use it</td>
+<td>Gmail, Microsoft 365</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>NIST’s 5 characteristics:</strong> on-demand self-service, broad network access, resource pooling, rapid elasticity, measured service.</p></li>
+<li><p><strong>Deployment:</strong> Public, Private, Hybrid, Community, Multi-cloud (many providers).</p></li>
+<li><p>Benefits: lower CapEx, scaling, availability. Challenges: security, vendor lock-in, data sovereignty (rules to keep data inside the country), dependence on the internet.</p></li>
+<li><p><strong>MeghRaj (GI Cloud):</strong> the Government of India’s cloud initiative (MeitY), for government apps. <strong>Government Community Cloud (GCC):</strong> a separate secure cloud for government departments from cloud providers empanelled by MeitY.</p></li>
+<li><p><strong>Platforms:</strong> AWS (Amazon), Azure (Microsoft), GCP (Google), OpenStack (open-source private cloud), VMware (virtualization).</p></li>
+<li><p><strong>Emerging:</strong> Edge computing (processing near the data), green data centres (<strong>PUE</strong> = total power ÷ IT power; close to 1 = good), AIOps, <strong>SDDC</strong> (compute, storage, network all controlled by software).</p></li>
+<li><p>Data centre tiers (Uptime Institute): Tier I (basic) to Tier IV (fully fault-tolerant).</p></li>
+</ul>
+<h2 id="short-trick-7">⚡ Short trick</h2>
+<ul>
+<li><p>“<strong>NAS = File, SAN = Block</strong>”.</p></li>
+<li><p>“<strong>RPO = Point = how much data, RTO = Time = how much time</strong>”.</p></li>
+<li><p>Pizza example: IaaS = you get the ingredients and make it at home; PaaS = a ready pizza is delivered home; SaaS = you eat at the restaurant.</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>NAS/SAN:</strong> everyone in the office opens a shared folder → <strong>NAS (File)</strong>; a database server needs a raw disk volume → <strong>SAN (Block)</strong>.</p></li>
+<li><p><strong>RPO/RTO:</strong> “no more than the last 1 hour of data may be lost” → <strong>RPO = 1 hour</strong>; “service back within 4 hours” → <strong>RTO = 4 hours</strong>.</p></li>
+<li><p><strong>Pizza:</strong> renting an empty virtual machine → <strong>IaaS</strong>; just upload your code, the platform is ready → <strong>PaaS</strong>; an email service in the browser → <strong>SaaS</strong>.</p></li>
+</ul>
+<h2 id="practice-7">Practice</h2>
+<ol type="1">
+<li><p>Which separate network gives block-level storage?</p></li>
+<li><p>Which measure shows the maximum data that can be lost?</p></li>
+<li><p>A hypervisor that runs directly on hardware is which type?</p></li>
+<li><p>Gmail is an example of which cloud service model?</p></li>
+<li><p>Name of the Government of India’s cloud initiative?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Data centre</summary>
+<ol type="1">
+<li><p>SAN.</p></li>
+<li><p>RPO.</p></li>
+<li><p>Type 1 (bare-metal).</p></li>
+<li><p>SaaS.</p></li>
+<li><p>MeghRaj (GI Cloud).</p></li>
+</ol></details>
+<h2 id="online-practice-test-7">Online practice test</h2>
+<p><a class="testbtn" href="tests/b08.html">Data Centre and Cloud practice test</a></p>
+<h1 id="b-9">9. Cyber Security and Network Security</h1>
+<h2 id="basic-concepts-1">9.1 Basic concepts</h2>
+<ul>
+<li><p><strong>CIA triad:</strong> Confidentiality (only authorised people see it; encryption), Integrity (not changed; hashing), Availability (there when needed; DDoS weakens it). Extra: Authentication, Non-repudiation (cannot be denied; digital signature).</p></li>
+<li><p><strong>Threat</strong> (a possible danger), <strong>Vulnerability</strong> (a weakness), <strong>Risk</strong> = Threat × Vulnerability × Impact. <strong>Exploit</strong> = using a weakness. Zero-day = a weakness with no patch.</p></li>
+</ul>
+<h2 id="attacks">9.2 Attacks</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Attack</th>
+<th>Meaning</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Virus</td>
+<td>spreads by attaching to another program; must be run</td>
+</tr>
+<tr class="even">
+<td>Worm</td>
+<td>spreads over the network by itself (no host needed)</td>
+</tr>
+<tr class="odd">
+<td>Trojan</td>
+<td>a program that looks good but is harmful inside</td>
+</tr>
+<tr class="even">
+<td>Ransomware</td>
+<td>encrypts files and demands money (WannaCry 2017)</td>
+</tr>
+<tr class="odd">
+<td>Spyware / Keylogger</td>
+<td>secretly steals information/keystrokes</td>
+</tr>
+<tr class="even">
+<td>Phishing</td>
+<td>getting information through fake emails/sites; Spear (a particular person), Whaling (senior officials), Vishing (phone), Smishing (SMS)</td>
+</tr>
+<tr class="odd">
+<td>Social engineering</td>
+<td>psychological deception (pretexting, baiting, tailgating)</td>
+</tr>
+<tr class="even">
+<td>Botnet</td>
+<td>a group of infected machines controlled from a C&amp;C server</td>
+</tr>
+<tr class="odd">
+<td>DoS / DDoS</td>
+<td>shutting a service down with a flood of traffic (attack on Availability)</td>
+</tr>
+<tr class="even">
+<td>Password attacks</td>
+<td>brute force, dictionary, credential stuffing, rainbow table</td>
+</tr>
+<tr class="odd">
+<td>SQL injection, XSS</td>
+<td>malicious input in a web app</td>
+</tr>
+<tr class="even">
+<td>MITM</td>
+<td>sits in the middle and listens to/changes a conversation</td>
+</tr>
+</tbody>
+</table>
+<h2 id="security-measures">9.3 Security measures</h2>
+<ul>
+<li><p><strong>Encryption:</strong> symmetric (one key: AES, DES) vs asymmetric (public + private key: RSA, ECC). <strong>Hashing:</strong> one-way, for integrity (SHA-256; MD5 is insecure). Store passwords as salt + hash.</p></li>
+<li><p><strong>Authentication</strong> (who are you?) vs <strong>Authorization</strong> (what can you do?). <strong>MFA factors:</strong> what you know (password), what you have (OTP/token), what you are (biometric).</p></li>
+<li><p><strong>IAM / IDAM</strong>, access control: DAC, MAC, <strong>RBAC</strong> (by role). Least privilege.</p></li>
+<li><p><strong>Firewall</strong> (packet filter, stateful, NGFW, WAF), <strong>IDS</strong> (detects and alerts) vs <strong>IPS</strong> (detects and blocks). VPN, endpoint security (antivirus, EDR), Wi-Fi (WPA3).</p></li>
+<li><p><strong>Zero Trust:</strong> “never trust, always verify”; check every request even inside the network.</p></li>
+<li><p><strong>PKI:</strong> a CA issues digital certificates (X.509) linking a public key to an identity. In India, the <strong>CCA</strong> (Controller of Certifying Authorities). HTTPS = TLS certificate.</p></li>
+<li><p><strong>SOC</strong> (24×7 monitoring), <strong>SIEM</strong> (collects and analyses logs), incident response: Prepare → Identify → Contain → Eradicate → Recover → Lessons. Digital forensics: chain of custody. <strong>VAPT</strong>, ethical hacking (with permission).</p></li>
+<li><p>First in the <strong>OWASP Top 10 (2021)</strong>: Broken Access Control; then Cryptographic Failures, Injection. Secure coding: input validation, parameterized queries, output encoding.</p></li>
+</ul>
+<h2 id="indian-institutions-and-laws">9.4 Indian institutions and laws</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Institution</th>
+<th>Job</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>CERT-In</td>
+<td>national incident response agency, under MeitY, IT Act section 70B</td>
+</tr>
+<tr class="even">
+<td>NCIIPC</td>
+<td>protection of Critical Information Infrastructure, section 70A (under NTRO)</td>
+</tr>
+<tr class="odd">
+<td>NIC-CERT</td>
+<td>for NIC’s government networks</td>
+</tr>
+<tr class="even">
+<td>NCCC</td>
+<td>National Cyber Coordination Centre: overall view of cyber threats</td>
+</tr>
+<tr class="odd">
+<td>Cyber Swachhta Kendra</td>
+<td>botnet cleaning and malware analysis centre (CERT-In)</td>
+</tr>
+<tr class="even">
+<td>I4C</td>
+<td>Indian Cyber Crime Coordination Centre, Home Ministry; helpline <strong>1930</strong>, cybercrime.gov.in</td>
+</tr>
+<tr class="odd">
+<td>Cyber Surakshit Bharat</td>
+<td>MeitY’s awareness and CISO training initiative</td>
+</tr>
+</tbody>
+</table>
+<ul>
+<li><p><strong>IT Act 2000</strong> (amended 2008): section 43 (compensation for damage), 66 (computer offences), 66C (identity theft), 66D (cheating by impersonation), 66E (violation of privacy), 66F (cyber terrorism). Legal recognition of digital signatures.</p></li>
+<li><p><strong>DPDP Act 2023:</strong> Data Principal (citizen), Data Fiduciary (holder of data), consent, Data Protection Board of India; penalty up to ₹250 crore.</p></li>
+<li><p>National Cyber Security Policy <strong>2013</strong>. International: <strong>ISO/IEC 27001</strong> (ISMS), NIST Cybersecurity Framework (Identify, Protect, Detect, Respond, Recover; Govern in 2.0), GDPR (EU), Budapest Convention.</p></li>
+<li><p><strong>Cyber hygiene:</strong> strong and different passwords + a password manager, MFA, updates, backups, don’t open unknown links/attachments. Example KPIs: patch time, phishing click rate, MTTD/MTTR.</p></li>
+</ul>
+<h2 id="short-trick-8">⚡ Short trick</h2>
+<ul>
+<li><p>Encryption → Confidentiality; Hashing → Integrity; DDoS → Availability.</p></li>
+<li><p>“<strong>IDS watches, IPS stops</strong>”.</p></li>
+<li><p>A virus needs a host, a worm does not. Phone = Vishing, SMS = Smishing.</p></li>
+<li><p>70A = NCIIPC, 70B = CERT-In.</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>CIA:</strong> checked that a file has not changed by its SHA-256 hash → <strong>Integrity</strong>; a website down from traffic → attack on <strong>Availability</strong>.</p></li>
+<li><p><strong>IDS/IPS:</strong> only alerts on a suspicious packet → <strong>IDS</strong>; blocks the packet → <strong>IPS</strong>.</p></li>
+<li><p><strong>Phishing type:</strong> a call in the bank’s name asking for the OTP → <strong>Vishing</strong>; a link in an SMS → <strong>Smishing</strong>.</p></li>
+<li><p><strong>IT Act:</strong> national agency for cyber incidents → <strong>70B = CERT-In</strong>.</p></li>
+</ul>
+<h2 id="practice-8">Practice</h2>
+<ol type="1">
+<li><p>Hashing supports which part of CIA?</p></li>
+<li><p>National cyber crime helpline number?</p></li>
+<li><p>And phishing done by phone?</p></li>
+<li><p>In which year is the DPDP Act?</p></li>
+<li><p>The system that detects and stops an attack?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Cyber security</summary>
+<ol type="1">
+<li><p>Integrity.</p></li>
+<li><p>1930.</p></li>
+<li><p>Vishing.</p></li>
+<li><p>2023.</p></li>
+<li><p>IPS.</p></li>
+</ol></details>
+<h2 id="online-practice-test-8">Online practice test</h2>
+<p><a class="testbtn" href="tests/b09.html">Cyber Security practice test</a></p>
+<h1 id="b-10">10. e-Governance</h1>
+<h2 id="basics">10.1 Basics</h2>
+<ul>
+<li><p><strong>e-Governance</strong> = delivering government services and information through ICT. Aims: transparency, speed, lower cost, less corruption, citizen-centric.</p></li>
+<li><p><strong>Principles of good governance (UN):</strong> participation, rule of law, transparency, accountability, responsiveness, inclusiveness, effectiveness, consensus. <strong>SMART</strong> governance: Simple, Moral, Accountable, Responsive, Transparent.</p></li>
+<li><p><strong>Models:</strong> G2C (citizens: passports, certificates), G2B (business: GST, GeM, licences), G2G (between governments: e-Office, PFMS), G2E (employees: HRMS, salary), B2C (business → customer).</p></li>
+<li><p><strong>Digital India:</strong> launched on <strong>1 July 2015</strong>; 3 vision areas: digital infrastructure as a utility to every citizen, governance and services on demand, digital empowerment of citizens; <strong>9 pillars</strong>.</p></li>
+<li><p><strong>Service delivery:</strong> CSCs (Common Service Centres) are service centres in villages; SDC (State Data Centre), SWAN (State Wide Area Network) and CSC = the 3 core infrastructures of NeGP.</p></li>
+</ul>
+<h2 id="platforms-and-interoperability">10.2 Platforms and interoperability</h2>
+<ul>
+<li><p><strong>API Gateway:</strong> one entry point, auth, rate limit. <strong>API Setu:</strong> the Government of India’s national API platform. <strong>Open API Policy</strong> (2015). <strong>EDI</strong> = standard document exchange between organisations.</p></li>
+<li><p><strong>IndEA</strong> (India Enterprise Architecture): a common framework for government IT (“One Government”). <strong>MDDS</strong> = Metadata and Data Standards. <strong>ServicePlus</strong> = a metadata-based framework for delivering online services (new services without code).</p></li>
+<li><p><strong>Grievances:</strong> CPGRAMS (the central grievance portal), SWAGAT in Gujarat.</p></li>
+<li><p><strong>IT governance:</strong> aligning IT with the organisation’s goals. <strong>COBIT 2019</strong> (ISACA): governance (EDM) and management objectives, 40 objectives. ITIL = IT service management.</p></li>
+</ul>
+<h2 id="smart-governance-and-dpi">10.3 Smart governance and DPI</h2>
+<ul>
+<li><p>Smart Cities Mission (2015), smart villages, e-Health (eSanjeevani telemedicine, ABHA health ID), e-Education (DIKSHA, SWAYAM), e-Employment (National Career Service), e-Agriculture (e-NAM market, Soil Health Card). GIS: Bhuvan (ISRO), PM Gati Shakti.</p></li>
+<li><p><strong>DPI (Digital Public Infrastructure) / India Stack:</strong> identity (Aadhaar), payments (UPI), data (DigiLocker, consent framework).</p></li>
+<li><p><strong>Payments:</strong> UPI (NPCI, 2016), AePS (Aadhaar-based cash withdrawal, biometric), NETC (FASTag toll), BHIM, RuPay, BBPS.</p></li>
+<li><p><strong>Aadhaar:</strong> 12 digits, UIDAI, biometric (finger, iris) + demographic data; e-KYC. <strong>DigiLocker:</strong> a digital document wallet (legally valid). <strong>Entity Locker:</strong> DigiLocker for organisations/businesses. <strong>eSign:</strong> online signature with Aadhaar OTP.</p></li>
+<li><p><strong>OGD platform:</strong> data.gov.in (NDSAP 2012 policy). Accessibility: GIGW guidelines, multilingual (Bhashini).</p></li>
+</ul>
+<h2 id="short-trick-9">⚡ Short trick</h2>
+<ul>
+<li><p>To identify the model, look at the second letter: C = citizen, B = business, G = government, E = employee.</p></li>
+<li><p>“SDC + SWAN + CSC” = the core infrastructure of NeGP.</p></li>
+<li><p>NPCI → UPI, RuPay, BHIM, NETC, AePS.</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>Second letter:</strong> a company files its GST return online → government → business → <strong>G2B</strong>; a citizen gets a birth certificate → <strong>G2C</strong>.</p></li>
+<li><p><strong>NeGP infrastructure:</strong> “a network linking all offices of the state” → <strong>SWAN</strong>; “a service centre in the village” → <strong>CSC</strong>.</p></li>
+<li><p><strong>NPCI:</strong> highway toll FASTag → <strong>NETC</strong> (NPCI).</p></li>
+</ul>
+<h2 id="practice-9">Practice</h2>
+<ol type="1">
+<li><p>The GST portal is an example of which model?</p></li>
+<li><p>When did Digital India start?</p></li>
+<li><p>Under which system does FASTag run?</p></li>
+<li><p>Which is the government’s Open Government Data portal?</p></li>
+<li><p>COBIT 2019 is the framework of which organisation?</p></li>
+</ol>
+<details class="ans"><summary>Answers: e-Governance</summary>
+<ol type="1">
+<li><p>G2B.</p></li>
+<li><p>1 July 2015.</p></li>
+<li><p>NETC (National Electronic Toll Collection).</p></li>
+<li><p>data.gov.in.</p></li>
+<li><p>ISACA.</p></li>
+</ol></details>
+<h2 id="online-practice-test-9">Online practice test</h2>
+<p><a class="testbtn" href="tests/b10.html">e-Governance practice test</a></p>
+<h1 id="b-11">11. IT/ITeS Initiatives of Gujarat and the Central Government</h1>
+<h2 id="national-e-governance-system">11.1 National e-Governance system</h2>
+<ul>
+<li><p><strong>NeGP</strong> (National e-Governance Plan): approved in <strong>2006</strong>, with Mission Mode Projects (MMPs) (central, state and integrated MMPs; e.g. Passport, Income Tax, e-District, Land Records).</p></li>
+<li><p><strong>e-Kranti</strong> (NeGP 2.0, 2015): a pillar of Digital India, “transformation, not translation”.</p></li>
+<li><p><strong>MeitY</strong> = Ministry of Electronics and IT (a separate ministry since 2016). <strong>NeGD</strong> = National e-Governance Division (under MeitY, Digital India Corporation): platforms like DigiLocker, UMANG, API Setu.</p></li>
+<li><p><strong>UMANG:</strong> many central and state services in one mobile app (2017). <strong>BharatNet:</strong> broadband to every gram panchayat (optical fibre; earlier NOFN). <strong>ONDC:</strong> Open Network for Digital Commerce, an open e-commerce network for small traders (DPIIT). <strong>API Setu</strong>, <strong>MeghRaj</strong>, <strong>Aadhaar</strong>, <strong>e-Sign</strong>, <strong>DigiLocker</strong>: see section 10.</p></li>
+</ul>
+<h2 id="gujarats-initiatives">11.2 Gujarat’s initiatives</h2>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Initiative</th>
+<th>What it is</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>Digital Gujarat Portal</td>
+<td>one portal for online applications for citizen services and scholarships</td>
+</tr>
+<tr class="even">
+<td>e-Gram Vishwagram</td>
+<td>computers + internet for gram panchayats; certificates and services in the village itself</td>
+</tr>
+<tr class="odd">
+<td>IFMS</td>
+<td>Integrated Financial Management System: treasury, budget, payments, pensions</td>
+</tr>
+<tr class="even">
+<td>SWAGAT</td>
+<td>State Wide Attention on Grievances by Application of Technology (2003): grievance redressal by video conference with the Chief Minister; UN Public Service Award (2010)</td>
+</tr>
+<tr class="odd">
+<td>AnyROR</td>
+<td>land records (7/12, 8-A) online: “Any Record of Rights Anywhere”</td>
+</tr>
+<tr class="even">
+<td>e-Olakh</td>
+<td>birth and death registration and certificates online</td>
+</tr>
+<tr class="odd">
+<td>eSarkar</td>
+<td>digital management of files and correspondence in government offices (e-office)</td>
+</tr>
+<tr class="even">
+<td>GSWAN</td>
+<td>Gujarat State Wide Area Network: the government network from the Secretariat to the talukas</td>
+</tr>
+<tr class="odd">
+<td>Gujarat State Data Centre (GSDC)</td>
+<td>in Gandhinagar, for the state’s government apps and data</td>
+</tr>
+<tr class="even">
+<td>RoW Gujarat Portal</td>
+<td>Right of Way: online permission for digging for telecom/fibre</td>
+</tr>
+<tr class="odd">
+<td>Jan Seva Kendra</td>
+<td>single-window citizen service centre at taluka/district offices</td>
+</tr>
+<tr class="even">
+<td>iKhedut</td>
+<td>online application portal for farmers’ schemes (assistance, equipment)</td>
+</tr>
+</tbody>
+</table>
+<h2 id="policies-and-institutions">11.3 Policies and institutions</h2>
+<ul>
+<li><p><strong>Gujarat IT/ITeS Policy (2022-27):</strong> incentives for IT investment, employment, data centres and skills. Remember the policy years <strong>2022-27</strong>.</p></li>
+<li><p><strong>Gujarat Science, Technology and Innovation Policy</strong>: research, start-ups, innovation.</p></li>
+<li><p><strong>IndiaAI Mission</strong> (approved in March 2024): AI compute, datasets, indigenous models, skills. National Quantum Mission, Semiconductor Mission (ISM): see section 12.</p></li>
+</ul>
+<table>
+<colgroup>
+<col style="width: 50%" />
+<col style="width: 50%" />
+</colgroup>
+<thead>
+<tr class="header">
+<th>Institution</th>
+<th>Role</th>
+</tr>
+</thead>
+<tbody>
+<tr class="odd">
+<td>MeitY</td>
+<td>the central IT ministry</td>
+</tr>
+<tr class="even">
+<td>NIC (1976)</td>
+<td>government IT services, NICNET, gov.in email/websites</td>
+</tr>
+<tr class="odd">
+<td>NeGD</td>
+<td>programme management of Digital India platforms</td>
+</tr>
+<tr class="even">
+<td>CERT-In</td>
+<td>cyber incident response</td>
+</tr>
+<tr class="odd">
+<td>C-DAC (1988, Pune)</td>
+<td>PARAM supercomputers, Indian language technology, R&amp;D</td>
+</tr>
+<tr class="even">
+<td>STPI (1991)</td>
+<td>Software Technology Parks: IT exports and start-up promotion</td>
+</tr>
+<tr class="odd">
+<td>DST (Gujarat)</td>
+<td>Gujarat’s Department of Science and Technology: IT policy and e-Governance</td>
+</tr>
+<tr class="even">
+<td>GIL</td>
+<td>Gujarat Informatics Ltd: the state’s IT nodal agency, procurement and project implementation</td>
+</tr>
+</tbody>
+</table>
+<h2 id="short-trick-10">⚡ Short trick</h2>
+<ul>
+<li><p>The job is in the name: AnyROR = <strong>R</strong>ecord of <strong>R</strong>ights (land), e-Olakh = identity (birth-death), iKhedut = farmer, SWAGAT = welcome (hearing grievances).</p></li>
+<li><p>Years: NIC 1976, C-DAC 1988, STPI 1991, NeGP 2006, Digital India 2015.</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>Job from the name:</strong> land 7/12 extract online → Record of Rights → <strong>AnyROR</strong>; application for a farmer assistance scheme → <strong>iKhedut</strong>.</p></li>
+<li><p><strong>Years:</strong> “When was NIC founded?” → <strong>1976</strong>; “When did Digital India start?” → <strong>2015</strong>.</p></li>
+</ul>
+<h2 id="practice-10">Practice</h2>
+<ol type="1">
+<li><p>On which portal are land 7/12 extracts available?</p></li>
+<li><p>In which year did SWAGAT start?</p></li>
+<li><p>Which institution built the PARAM supercomputers?</p></li>
+<li><p>The project that takes broadband to gram panchayats?</p></li>
+<li><p>For which years is Gujarat’s IT/ITeS policy?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Gujarat and central IT initiatives</summary>
+<ol type="1">
+<li><p>AnyROR.</p></li>
+<li><p>2003.</p></li>
+<li><p>C-DAC.</p></li>
+<li><p>BharatNet.</p></li>
+<li><p>2022-27.</p></li>
+</ol></details>
+<h2 id="online-practice-test-10">Online practice test</h2>
+<p><a class="testbtn" href="tests/b11.html">Gujarat and Central IT Initiatives practice test</a></p>
+<h1 id="b-12">12. Emerging Technologies</h1>
+<h2 id="ai-ml-generative-ai">12.1 AI, ML, Generative AI</h2>
+<ul>
+<li><p><strong>Types of AI (by capability):</strong> Narrow AI (one task, all of today’s AI), General AI (AGI, human-like, not yet), Super AI (hypothetical). Uses: language translation, medical diagnosis, farming, fraud detection.</p></li>
+<li><p><strong>Ways ML learns:</strong> Supervised (labelled data; classification, regression), Unsupervised (no labels; clustering, k-means), Reinforcement (reward/penalty; games, robots). Algorithms: linear/logistic regression, decision tree, random forest, SVM, KNN, neural networks. <strong>Deep learning</strong> = neural networks with many layers (CNN for images, RNN/Transformer for sequences). Overfitting = memorising the training data.</p></li>
+<li><p><strong>Generative AI / LLMs:</strong> Transformer architecture, billions of parameters, works on tokens. <strong>Prompt engineering:</strong> clear instructions, zero-shot / few-shot (give examples), chain-of-thought, roles. <strong>RAG</strong> = answering by searching your own documents. <strong>Limits:</strong> hallucination (wrong but confident), bias, knowledge cutoff, privacy.</p></li>
+<li><p><strong>AI agents / agentic AI:</strong> AI systems that plan for a goal by themselves and use tools to do the work. <strong>Explainable AI (XAI):</strong> explains why a decision was taken. <strong>Responsible AI:</strong> fairness, transparency, accountability, privacy, safety, human oversight.</p></li>
+<li><p><strong>Federated learning:</strong> the model learns on each device and only the updates go to the server; <strong>the raw data stays on the device</strong>. <strong>PETs:</strong> differential privacy (adding noise), homomorphic encryption (computing on encrypted data), secure multi-party computation, zero-knowledge proofs.</p></li>
+</ul>
+<h2 id="blockchain-iot-hpc-quantum-spatial">12.2 Blockchain, IoT, HPC, Quantum, Spatial</h2>
+<ul>
+<li><p><strong>Blockchain:</strong> a distributed ledger, blocks linked by hashes (immutable). Consensus: <strong>PoW</strong> (mining, Bitcoin), <strong>PoS</strong> (stake), PBFT. <strong>Smart contract</strong> = code that runs automatically when a condition is met (Ethereum). Public / private / consortium blockchains. Uses: land records, supply chains, verifying certificates.</p></li>
+<li><p><strong>IoT architecture:</strong> Perception (sensors) → Network → Processing (edge/cloud) → Application. Protocols: <strong>MQTT</strong> (publish/subscribe, lightweight), CoAP, Zigbee, BLE, LoRaWAN (long range, low power), NB-IoT. Smart farming, smart meters, traffic.</p></li>
+<li><p><strong>Edge computing:</strong> processing near the data → lower latency, less bandwidth.</p></li>
+<li><p><strong>HPC:</strong> parallel processing, measured in FLOPS (petaflops/exaflops). <strong>National Supercomputing Mission</strong> (2015, MeitY + DST; C-DAC and IISc), the PARAM series. Uses: weather forecasting, drug discovery.</p></li>
+<li><p><strong>Quantum computing:</strong> <strong>qubit</strong> = superposition of 0 and 1; entanglement. Quantum communication / <strong>QKD</strong> (Quantum Key Distribution): eavesdropping is caught at once. Post-quantum cryptography = new methods that resist quantum attacks. <strong>National Quantum Mission</strong> (approved in 2023, DST).</p></li>
+<li><p><strong>Spatial computing:</strong> <strong>AR</strong> (a digital layer on the real view), <strong>VR</strong> (a fully artificial world), <strong>MR</strong> (the two interact), <strong>Digital twin</strong> (a live digital model of a real object), GIS. Robotics, 5G/6G, digital identity.</p></li>
+</ul>
+<h2 id="short-trick-11">⚡ Short trick</h2>
+<ul>
+<li><p>“Labels → supervised, no labels → unsupervised, rewards → reinforcement”.</p></li>
+<li><p>Federated = “<strong>data stays home, the model travels</strong>”.</p></li>
+<li><p>AR = adds, VR = replaces, MR = mixes.</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>ML type:</strong> learning spam/not spam from labelled emails → <strong>Supervised</strong>; dividing customers into groups (no labels) → <strong>Unsupervised</strong>; a robot learns to walk from rewards → <strong>Reinforcement</strong>.</p></li>
+<li><p><strong>Federated:</strong> a phone keyboard learns on your phone itself and only the model update goes to the server → <strong>Federated learning</strong>.</p></li>
+<li><p><strong>AR/VR/MR:</strong> placing new furniture on your room in the camera view → <strong>AR</strong>; a whole new scene in a headset → <strong>VR</strong>.</p></li>
+</ul>
+<h2 id="practice-11">Practice</h2>
+<ol type="1">
+<li><p>Which method finds groups in data without labels?</p></li>
+<li><p>What is it called when an LLM confidently gives false information?</p></li>
+<li><p>Which consensus does Bitcoin use?</p></li>
+<li><p>The lightweight publish/subscribe protocol in IoT?</p></li>
+<li><p>The property of a qubit being 0 and 1 at the same time?</p></li>
+</ol>
+<details class="ans"><summary>Answers: Emerging technologies</summary>
+<ol type="1">
+<li><p>Clustering (unsupervised).</p></li>
+<li><p>Hallucination.</p></li>
+<li><p>Proof of Work.</p></li>
+<li><p>MQTT.</p></li>
+<li><p>Superposition.</p></li>
+</ol></details>
+<h2 id="online-practice-test-sections-12-and-13">Online practice test (sections 12 and 13)</h2>
+<p><a class="testbtn" href="tests/b12.html">Emerging Technologies and ICT Trends practice test</a></p>
+<h1 id="b-13">13. Recent Trends in ICT</h1>
+<blockquote>
+<p>This section changes every month. Here are the long-term trends; read the tech news of the 6 months before the exam yourself (MeitY, PIB, newspapers).</p>
+</blockquote>
+<ul>
+<li><p><strong>AI everywhere:</strong> generative AI, AI agents, indigenous language models (IndiaAI Mission, Bhashini), AI regulation (EU AI Act).</p></li>
+<li><p><strong>Privacy and data protection:</strong> implementation of the DPDP Act 2023, zero trust, passkeys (login without passwords).</p></li>
+<li><p><strong>Networks:</strong> 5G launched in India in October 2022; <strong>Bharat 6G Vision</strong> (2023); satellite internet; Wi-Fi 6/7.</p></li>
+<li><p><strong>Semiconductors:</strong> India Semiconductor Mission (2021). Gujarat connection: Micron’s assembly-testing unit in Sanand and Tata’s fab in Dholera.</p></li>
+<li><p><strong>Expansion of DPI:</strong> use of UPI abroad, ONDC, Account Aggregator, ABDM (digital health).</p></li>
+<li><p><strong>Cloud-native and DevSecOps</strong>, low-code/no-code, edge AI, green computing, quantum-safe cryptography.</p></li>
+</ul>
+<h2 id="short-trick-12">⚡ Short trick</h2>
+<ul>
+<li><p>Questions on recent topics are mostly built on old concepts (e.g. “which consensus does the new app use?”). Master sections 1-12 first.</p></li>
+<li><p>Write the mission name + year + ministry in a table (e.g. NSM 2015, ISM 2021, NQM 2023, IndiaAI 2024).</p></li>
+</ul>
+<p><strong>⚡ Examples of the tricks</strong></p>
+<ul>
+<li><p><strong>Old concept, new question:</strong> “A new digital records platform uses blockchain; what is its main benefit?” → the basic property of blockchain → <strong>records cannot be changed (immutable)</strong>.</p></li>
+<li><p><strong>Mission table:</strong> “In which year was the National Quantum Mission approved?” → <strong>2023</strong>; “The IndiaAI Mission?” → <strong>2024</strong>.</p></li>
+</ul>
+</main></div><button class="tocbtn" id="tocbtn">☰ Contents</button><footer>Free study material for the GSSSB Technical Assistant exam.</footer><script>
+(()=>{const T=document.getElementById('top'),b=document.getElementById('burger');
+b&&b.addEventListener('click',()=>{const o=T.classList.toggle('open');b.setAttribute('aria-expanded',o);b.textContent=o?'✕':'☰'});
+document.querySelectorAll('.links a').forEach(a=>a.addEventListener('click',()=>{T.classList.remove('open');b.textContent='☰'}));
+const LG=document.documentElement.dataset.lang||'gu',ENP=LG==='en';const ls2=document.getElementById('langsel');if(ls2){ls2.value=LG;ls2.addEventListener('change',()=>{try{localStorage.setItem('gs-lang',ls2.value)}catch(e){}const P=document.documentElement.dataset.page;if(P){location.replace((ls2.value==='en'?P.replace('.html','-en.html'):P)+location.hash)}else{document.documentElement.dataset.lang=ls2.value;fixLinks(ls2.value==='en')}})}
+const fixLinks=en=>document.querySelectorAll('a[href]').forEach(a=>{const h=a.getAttribute('href');const m=h.match(/^(notes|parta|partb)(-en)?\.html(#.*)?$/);if(m)a.setAttribute('href',m[1]+(en?'-en':'')+'.html'+(m[3]||''))});fixLinks(ENP);
+const tb2=document.getElementById('themebtn');document.documentElement.style.setProperty('--navh',(document.getElementById('top')||{offsetHeight:56}).offsetHeight+'px');const cur=()=>document.documentElement.dataset.theme||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');const icon=()=>{if(tb2)tb2.textContent=cur()==='dark'?'☀️':'🌙'};icon();
+tb2&&tb2.addEventListener('click',()=>{const n=cur()==='dark'?'light':'dark';document.documentElement.dataset.theme=n;try{localStorage.setItem('gs-theme',n)}catch(e){}icon()});
+const pg=location.pathname.split('/').pop()||'index.html';const K='gs-pos-'+pg;
+const st={get:k=>{try{return JSON.parse(localStorage.getItem(k))}catch(e){return null}},set:(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v))}catch(e){}}};
+const toc=document.querySelector('.toc'),tb=document.getElementById('tocbtn');
+if(tb){let sy=0;const setT=o=>{const bd=document.body;if(o===bd.classList.contains('tocopen'))return;if(o){sy=scrollY;bd.style.top=-sy+'px'}bd.classList.toggle('tocopen',o);if(!o){bd.style.top='';scrollTo(0,sy)}tb.textContent=o?(ENP?'✕ Close':'✕ બંધ કરો'):(ENP?'☰ Contents':'☰ વિષયસૂચિ');if(o){document.documentElement.style.setProperty('--navh',document.getElementById('top').offsetHeight+'px');const on=toc.querySelector('a.on');if(on)on.scrollIntoView({block:'center'})}};tb.addEventListener('click',()=>setT(!document.body.classList.contains('tocopen')));toc.addEventListener('click',e=>{if(e.target.closest('a'))setT(false)})}
+if(toc){
+ const links=[...toc.querySelectorAll('a')],hs=links.map(a=>document.getElementById(a.getAttribute('href').slice(1))).filter(Boolean);
+ let cur=null;const mark=h=>{if(cur===h)return;cur=h;links.forEach(a=>a.classList.toggle('on',a.getAttribute('href')==='#'+h.id));const on=toc.querySelector('a.on');if(on&&!document.body.classList.contains('tocopen'))on.scrollIntoView({block:'nearest'})};
+ const pick=()=>{let h=hs[0];for(const x of hs){if(x.getBoundingClientRect().top<120)h=x;else break}if(h)mark(h);return h};
+ let t=0;addEventListener('scroll',()=>{clearTimeout(t);t=setTimeout(()=>{const h=pick();st.set(K,{y:scrollY,id:h&&h.id});st.set('gs-last',{page:pg,title:document.title,sec:h?h.textContent.trim().slice(0,80):'',id:h&&h.id})},150)},{passive:true});
+ const s=st.get(K);if(!location.hash&&s&&s.y){requestAnimationFrame(()=>setTimeout(()=>{scrollTo(0,s.y);pick()},60))}else pick();
+}
+if('serviceWorker' in navigator&&location.protocol.startsWith('http')){let rl=!!navigator.serviceWorker.controller;navigator.serviceWorker.addEventListener('controllerchange',()=>{if(rl){rl=false;location.reload()}});navigator.serviceWorker.register('sw.js').then(r=>r.update()).catch(()=>{})}
+})();
+</script><script>(()=>{const P=[["peach", "#ffedd5", "#ea580c", "પીચ"], ["mint", "#d1fae5", "#059669", "મિન્ટ"], ["sky", "#e0f2fe", "#0284c7", "આકાશી"], ["lavender", "#ede9fe", "#7c3aed", "લવંડર"], ["rose", "#ffe4e6", "#e11d48", "ગુલાબી"], ["lemon", "#fef9c3", "#a16207", "લીંબુ"], ["teal", "#ccfbf1", "#0d9488", "ટીલ"], ["lilac", "#fae8ff", "#c026d3", "લીલાક"], ["indigo", "#e0e7ff", "#4f46e5", "નીલ"]];document.addEventListener('click',e=>{const b=e.target.closest('[data-pal]');const old=document.querySelector('.palpop');if(old&&!e.target.closest('.palpop')){old.remove();if(!b)return}if(!b)return;e.preventDefault();if(old)return;const cur=document.documentElement.dataset.accent||'peach';const p=document.createElement('div');p.className='palpop';p.innerHTML=P.map(x=>`<button data-k="${x[0]}" class="${x[0]===cur?'on':''}"><i style="background:linear-gradient(135deg,${x[2]},${x[1]})"></i>${x[3]}</button>`).join('');document.body.appendChild(p);const rc=b.getBoundingClientRect();p.style.top=Math.min(rc.bottom+8,innerHeight-p.offsetHeight-8)+'px';p.style.left=Math.max(8,Math.min(rc.right-p.offsetWidth,innerWidth-p.offsetWidth-8))+'px';p.addEventListener('click',ev=>{const k=ev.target.closest('button');if(!k)return;document.documentElement.dataset.accent=k.dataset.k;try{localStorage.setItem('gs-accent',k.dataset.k)}catch(e){}p.querySelectorAll('button').forEach(x=>x.classList.toggle('on',x===k))})})})()</script></body></html>
