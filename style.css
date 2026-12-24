@@ -93,3 +93,5 @@ button.pill{font:700 15px 'Hind Vadodara',sans-serif;background:var(--acc);color
 
 .palbtn,.themebtn{background:transparent;border:1px solid rgb(255 255 255/.25);color:#fff;width:40px;height:40px;border-radius:10px;font-size:18px;cursor:pointer;flex:none}
 .themebtn:hover{background:rgb(255 255 255/.1)}
+
+figure.dg{margin:10px 0 16px;padding:6px;background:var(--card);border:1px solid var(--line);border-radius:14px;max-width:380px;box-shadow:var(--sh)}figure.dg svg{width:100%;height:auto;display:block;font-family:inherit;overflow:visible}details.ans figure.dg{margin:8px 0 12px}li figure.dg{margin-left:0}
